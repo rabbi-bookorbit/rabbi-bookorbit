@@ -1,0 +1,1428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Rabbi BookOrbit — Md Fojle Rabbi, Book Promotion Specialist</title>
+<meta name="description" content="Md Fojle Rabbi helps authors publish and promote their books: cover design, editing, formatting, Amazon / KDP publishing, author websites, keyword research, social media promotion and book videos. Books only. Full focus.">
+<meta name="keywords" content="book promotion, book marketing, book promotion specialist, Amazon KDP publishing, Kindle book marketing, book cover design, book editing, book formatting, author marketing, author website, book mockup, book video trailer, audiobook, book advertising, sell more books, Rabbi BookOrbit, Md Fojle Rabbi">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://rabbi-bookorbit.github.io/rabbi-bookorbit/">
+<meta property="og:title" content="Rabbi BookOrbit — Book Promotion Specialist">
+<meta property="og:description" content="Book cover design, editing, formatting, Amazon KDP publishing, book videos and marketing for authors.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rabbi-bookorbit.github.io/rabbi-bookorbit/">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a1628; --bg-deep:#060f1e; --surface:#101f38; --surface-2:#16294a;
+  --text:#eef2f9; --dim:#a9bad2; --muted:#8fa3bf; --border:#24365a;
+  --accent:#c9a24b; --accent-soft:#e6c87a; --on-accent:#1a1405;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+section{scroll-margin-top:6rem}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.875rem;line-height:1.2;margin:0;letter-spacing:.01em}
+@media(min-width:640px){h2{font-size:2.25rem}}
+.gold-bar::after{content:"";display:block;width:3.5rem;height:3px;margin-top:.6rem;border-radius:999px;background:var(--accent)}
+.gold-text{background:linear-gradient(100deg,#e6c87a 0%,#c9a24b 45%,#f3dd9e 80%,#c9a24b 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-ring{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--accent),0 24px 60px rgba(0,0,0,.55)}
+.lead{margin:.5rem 0 0;max-width:42rem;color:var(--dim)}
+.divider{border-top:1px solid var(--border)}
+.pad{padding:3.5rem 0}
+::selection{background:var(--accent);color:var(--on-accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--border);
+  background:rgba(10,22,40,.92);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top,0px)}
+.navrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem .75rem;padding-top:.75rem;padding-bottom:.75rem}
+.logo{font-family:Georgia,serif;font-size:1.125rem;font-weight:700;letter-spacing:.02em;text-decoration:none;padding:.4rem 0}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem}
+nav a{white-space:nowrap;border-radius:999px;padding:.55rem .65rem;font-size:.9rem;color:var(--dim);text-decoration:none}
+nav a:hover{color:var(--accent-soft)}
+.bokeh{background:
+  radial-gradient(circle at 12% 18%,rgba(201,162,75,.22) 0 46px,transparent 90px),
+  radial-gradient(circle at 88% 12%,rgba(80,130,220,.28) 0 60px,transparent 120px),
+  radial-gradient(circle at 78% 72%,rgba(201,162,75,.14) 0 38px,transparent 80px),
+  radial-gradient(circle at 22% 84%,rgba(80,130,220,.18) 0 52px,transparent 110px),
+  radial-gradient(ellipse 70% 55% at 50% -10%,rgba(201,162,75,.16),transparent 70%),
+  linear-gradient(180deg,#0e2142 0%,var(--bg) 100%)}
+.hero{display:grid;align-items:center;gap:2rem;padding-top:2.5rem;padding-bottom:3.5rem}
+@media(min-width:640px){.hero{grid-template-columns:1fr auto;padding-top:4rem}}
+.kicker{margin:0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.25em;color:var(--accent)}
+h1{font-family:Georgia,serif;font-size:2.5rem;line-height:1.15;margin:.75rem 0 0}
+@media(min-width:640px){h1{font-size:3rem}}
+.hero p.intro{margin:1rem 0 0;max-width:36rem;font-size:1.125rem;color:var(--dim)}
+.hero p.intro strong{color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}
+.chip{border:1px solid var(--accent);border-radius:999px;padding:.3rem .75rem;
+  font-size:.72rem;font-weight:700;letter-spacing:.15em;color:var(--accent-soft)}
+.nowbar{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .75rem;margin-top:1.25rem;
+  border:1px solid var(--border);border-radius:1rem;background:rgba(6,15,30,.7);
+  padding:.85rem 1rem;font-size:.9rem;text-decoration:none}
+.nowbar .go{color:var(--accent-soft)}
+.live-dot{width:.65rem;height:.65rem;border-radius:999px;background:#34d399;flex:none;
+  box-shadow:0 0 0 0 rgba(52,211,153,.55);animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;border-radius:999px;padding:.8rem 1.5rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-gold{background:var(--accent);color:var(--on-accent)}
+.btn-line{border-color:var(--accent);color:var(--accent-soft);background:transparent}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:32rem;margin:2.5rem 0 0}
+.stats dd{margin:0}
+.stats .num{font-family:Georgia,serif;font-size:1.875rem;font-weight:700;color:var(--accent-soft)}
+.stats .num small{font-size:1.25rem}
+.stats .cap{font-size:.85rem;color:var(--muted)}
+figure.portrait{margin:0 auto;text-align:center}
+figure.portrait img{width:15rem;height:15rem;border-radius:999px;object-fit:cover;object-position:top}
+@media(min-width:640px){figure.portrait img{width:20rem;height:20rem}}
+@media(min-width:1024px){figure.portrait img{width:24rem;height:24rem}}
+figure.portrait figcaption{margin-top:1.25rem}
+figure.portrait .name{display:block;font-family:Georgia,serif;font-size:1.25rem;font-weight:700}
+figure.portrait .brand{font-size:.85rem;letter-spacing:.2em;color:var(--accent)}
+.grid{display:grid;gap:1rem;margin-top:2rem}
+@media(min-width:640px){.grid.c2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid.c4{grid-template-columns:repeat(4,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{border:1px solid var(--border);border-radius:1rem;background:var(--surface);padding:1.25rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);transition:border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+@media(hover:hover){.card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 18px 42px rgba(0,0,0,.42)}}
+.card .no{margin:0;font-family:Georgia,serif;font-size:.85rem;font-weight:700;letter-spacing:.15em;color:var(--accent)}
+.card h3{font-family:Georgia,serif;font-size:1.25rem;margin:.25rem 0 0}
+.card p{margin:.5rem 0 0;color:var(--dim)}
+.card .svc-link{display:inline-block;margin-top:.75rem;padding:.5rem 0;font-size:.9rem;font-weight:600;
+  color:var(--accent-soft);background:none;border:none;cursor:pointer;text-align:left;font-family:inherit}
+.card .svc-link:hover{text-decoration:underline;text-underline-offset:4px}
+.also{margin-top:1.5rem;color:var(--dim)}
+.why-grid{display:grid;gap:1.5rem;margin-top:2rem}
+@media(min-width:640px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.why-grid{grid-template-columns:repeat(4,1fr)}}
+.why-grid h3{font-family:Georgia,serif;font-size:1.25rem;margin:0;color:var(--accent-soft)}
+.why-grid p{margin:.4rem 0 0;color:var(--dim)}
+.now-grid{display:grid;gap:1.5rem;margin-top:2rem}
+@media(min-width:1024px){.now-grid{grid-template-columns:repeat(2,1fr)}}
+.now-grid h3{display:flex;align-items:center;gap:.65rem;font-size:1.125rem;margin:0}
+.count-badge{border-radius:999px;padding:.1rem .65rem;font-size:.85rem;font-weight:700}
+.count-badge.solid{background:var(--accent);color:var(--on-accent)}
+.count-badge.line{border:1px solid var(--accent);color:var(--accent-soft)}
+.ring-dot{width:.75rem;height:.75rem;border-radius:999px;border:2px solid var(--accent);flex:none}
+.empty{margin-top:1rem;border:1px dashed var(--border);border-radius:1rem;background:var(--surface);
+  padding:1.25rem;color:var(--dim)}
+.empty a{font-weight:600;color:var(--accent-soft);text-underline-offset:4px}
+.earned{margin-top:2.5rem;border:1px solid var(--accent);border-radius:1.5rem;background:var(--bg-deep);
+  padding:2rem 1.5rem;text-align:center}
+.earned .lbl{margin:0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.25em;color:var(--accent)}
+.earned .amt{margin:.5rem 0 0;font-family:Georgia,serif;font-size:3rem;font-weight:700;line-height:1.1}
+.earned .sub{margin:.5rem auto 0;max-width:28rem;font-size:.9rem;color:var(--dim)}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem;align-items:start}
+@media(min-width:640px){.video-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.video-grid{grid-template-columns:repeat(4,1fr);gap:1.25rem}}
+.video-card{border:1px solid var(--border);border-radius:1rem;background:var(--surface);
+  overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:border-color .25s ease}
+@media(hover:hover){.video-card:hover{border-color:var(--accent)}}
+.video-card video{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#000}
+.video-card .vmeta{padding:.85rem 1rem 1rem}
+.video-card h3{font-family:Georgia,serif;font-size:1rem;line-height:1.35;margin:0}
+@media(min-width:640px){.video-card h3{font-size:1.0625rem}}
+.video-card .vauthor{margin:.3rem 0 0;font-size:.875rem;color:var(--accent-soft)}
+.work-block{margin-top:3rem}
+.work-block:first-of-type{margin-top:2.5rem}
+.work-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .85rem}
+.work-head h3{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.25;margin:0}
+@media(min-width:640px){.work-head h3{font-size:1.75rem}}
+.work-head .count{font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.work-sub{margin:.4rem 0 0;max-width:42rem;color:var(--dim)}
+.cover-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.75rem;align-items:start}
+@media(min-width:640px){.cover-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.cover-grid{grid-template-columns:repeat(4,1fr);gap:1.25rem}}
+.cover-card{border:1px solid var(--border);border-radius:1rem;background:var(--surface);
+  overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:border-color .25s ease}
+@media(hover:hover){.cover-card:hover{border-color:var(--accent)}}
+.cover-card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:var(--bg-deep)}
+.cover-card .cmeta{padding:.85rem 1rem 1rem}
+.cover-card h4{font-family:Georgia,serif;font-size:1rem;line-height:1.35;margin:0}
+@media(min-width:640px){.cover-card h4{font-size:1.0625rem}}
+.cover-card .cauthor{margin:.3rem 0 0;font-size:.875rem;color:var(--accent-soft)}
+.mockup-grid .proof-card img{aspect-ratio:4/5;object-fit:contain;background:var(--bg-deep)}
+#mockup-filters{margin-top:1.25rem}
+.mockup-empty{margin-top:1.75rem;border:1px dashed var(--border);border-radius:1rem;background:var(--surface);
+  padding:2rem 1.5rem;text-align:center;color:var(--dim)}
+.mockup-empty p{margin:0}
+.mockup-empty .big{font-family:Georgia,serif;font-size:1.25rem;color:var(--accent-soft);margin-bottom:.4rem}
+.proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.75rem;align-items:start}
+@media(min-width:640px){.proof-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.proof-grid{grid-template-columns:repeat(4,1fr);gap:1.25rem}}
+.proof-card{border:1px solid var(--border);border-radius:1rem;background:var(--surface);
+  overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:border-color .25s ease}
+@media(hover:hover){.proof-card:hover{border-color:var(--accent)}}
+.proof-card button{display:block;width:100%;padding:0;border:none;background:var(--bg-deep);cursor:zoom-in}
+.proof-card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.proof-card .pmeta{padding:.85rem 1rem 1rem}
+.proof-card h4{font-family:Georgia,serif;font-size:1rem;line-height:1.35;margin:0;color:var(--accent-soft)}
+@media(min-width:640px){.proof-card h4{font-size:1.0625rem}}
+.proof-card .psub{margin:.3rem 0 0;font-size:.875rem;color:var(--dim)}
+.proof-grid.single{grid-template-columns:minmax(0,22rem)}
+@media(min-width:640px){.proof-grid.single{grid-template-columns:minmax(0,24rem)}}
+.lightbox{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:.75rem;padding:1rem;background:rgba(3,8,18,.94);
+  padding-bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.lightbox img{max-width:min(100%,34rem);max-height:78vh;width:auto;height:auto;border-radius:.75rem;
+  border:1px solid var(--border);background:#fff}
+.lightbox .lb-cap{margin:0;text-align:center;color:var(--text);font-family:Georgia,serif;font-size:1.0625rem}
+.lightbox .lb-close{border-radius:999px;padding:.65rem 1.4rem;font-weight:600;cursor:pointer;
+  background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);font-size:1rem;font-family:inherit;min-height:2.75rem}
+.more-work{display:grid;gap:1rem;margin-top:3rem}
+@media(min-width:640px){.more-work{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.more-work{grid-template-columns:repeat(3,1fr);gap:1.25rem}}
+.more-card{border:1px dashed var(--border);border-radius:1rem;background:var(--surface);padding:1.25rem}
+.more-card h3{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;line-height:1.3;margin:0}
+.more-card h3::after{content:"";display:block;width:2.5rem;height:3px;margin-top:.55rem;border-radius:999px;background:var(--accent)}
+.more-card p{margin:.75rem 0 0;color:var(--dim);font-size:.95rem}
+.about-grid{display:grid;align-items:start;gap:2rem}
+@media(min-width:640px){.about-grid{grid-template-columns:auto 1fr}}
+.about-grid img{width:11rem;height:11rem;border-radius:999px;object-fit:cover;object-position:top;margin:0 auto;display:block}
+.about-grid p{color:var(--dim)}
+.about-grid p.big{font-size:1.125rem;margin-top:.75rem}
+.about-grid strong{color:var(--text)}
+.quote{font-family:Georgia,serif;font-size:1.25rem;font-style:italic;color:var(--accent-soft)!important;margin-top:1rem}
+.pills{display:flex;flex-wrap:wrap;gap:.65rem;margin:1.75rem 0 0;padding:0;list-style:none}
+.pills li{border:1px solid var(--border);border-radius:999px;background:var(--surface);
+  padding:.55rem 1rem;font-weight:500}
+.pills li.flag{font-size:1rem;padding:.65rem 1rem}
+.pills li.more{border-style:dashed;border-color:var(--accent);color:var(--accent-soft);background:transparent}
+.countries-grid{display:grid;align-items:center;gap:2rem}
+@media(min-width:1024px){.countries-grid{grid-template-columns:auto 1fr}}
+.big25{text-align:center}
+@media(min-width:1024px){.big25{text-align:left}}
+.big25 .n{margin:0;font-family:Georgia,serif;font-size:4.5rem;font-weight:700;line-height:1}
+@media(min-width:640px){.big25 .n{font-size:6rem}}
+.big25 .lbl{margin:.5rem 0 0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.25em;color:var(--accent)}
+.big25 .txt{margin:.75rem auto 0;max-width:20rem;color:var(--dim)}
+@media(min-width:1024px){.big25 .txt{margin-left:0}}
+.reach{margin-top:1.75rem;border:1px solid var(--border);border-radius:1rem;background:var(--surface);padding:1.25rem}
+.reach h3{font-family:Georgia,serif;font-size:1.125rem;margin:0}
+.reach p{margin:.4rem 0 0;color:var(--dim)}
+.reach a{font-weight:600;color:var(--accent-soft);text-underline-offset:4px}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.filters button{border-radius:999px;padding:.6rem .9rem;font-size:.9rem;font-weight:500;cursor:pointer;
+  border:1px solid var(--border);background:transparent;color:var(--dim);min-height:2.75rem;font-family:inherit}
+.filters button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.review .top{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.stars{letter-spacing:.2em;color:var(--accent)}
+.stars .off{color:var(--border)}
+.review .svc{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);text-align:right}
+.review blockquote{margin:.75rem 0 0;font-family:Georgia,serif;font-size:1.125rem;line-height:1.6}
+.review .who{margin:.75rem 0 0;font-size:.9rem;color:var(--dim)}
+.review .who strong{color:var(--text)}
+.form-card{margin-top:2.5rem;border:1px solid var(--border);border-radius:1rem;background:var(--surface);padding:1.25rem}
+@media(min-width:640px){.form-card{padding:1.5rem}}
+.form-card h3{font-family:Georgia,serif;font-size:1.5rem;margin:0}
+.form-card .hint{margin:.25rem 0 0;font-size:.9rem;color:var(--dim)}
+.fgrid{display:grid;gap:1rem;margin-top:1.25rem}
+@media(min-width:640px){.fgrid{grid-template-columns:repeat(2,1fr)}.fgrid .full{grid-column:span 2}}
+label{display:block;font-size:.9rem;font-weight:500;color:var(--dim);margin-bottom:.4rem}
+input,select,textarea{width:100%;border:1px solid var(--border);border-radius:.75rem;background:var(--bg-deep);
+  padding:.7rem .9rem;font-size:1rem;color:var(--text);font-family:inherit;min-height:2.75rem}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
+.star-pick{display:flex;gap:.25rem}
+.star-pick button{background:none;border:none;cursor:pointer;padding:.3rem .5rem;font-size:1.875rem;line-height:1;color:var(--border);min-width:2.75rem;min-height:2.75rem}
+.star-pick button.on{color:var(--accent)}
+.form-err{margin-top:.75rem;font-size:.9rem;color:#fca5a5}
+[hidden]{display:none!important}
+.contact-grid{display:grid;gap:.75rem;margin-top:2rem}
+@media(min-width:640px){.contact-grid{grid-template-columns:repeat(2,1fr)}}
+.contact-card .lbl{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.2em;color:var(--accent)}
+.contact-card .val{display:block;margin-top:.25rem;font-family:Georgia,serif;font-size:1.25rem;font-weight:700;word-break:break-all}
+.contact-card .sub{font-size:.9rem;color:var(--dim)}
+.contact-card .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.75rem}
+.btn-sm{border-radius:999px;padding:.55rem 1rem;font-size:.9rem;font-weight:600;text-decoration:none;
+  background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);cursor:pointer;display:inline-block}
+.copy-btn{border-radius:999px;padding:.55rem .9rem;font-size:.9rem;font-weight:500;cursor:pointer;
+  border:1px solid var(--border);background:transparent;color:var(--dim);min-height:2.5rem;font-family:inherit}
+.wa-float{position:fixed;right:1rem;z-index:30;border-radius:999px;background:#1faa55;color:#fff;
+  padding:.8rem 1.25rem;font-weight:600;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45);
+  bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer{border-top:1px solid var(--border);background:var(--bg-deep);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.foot{padding-top:2rem;padding-bottom:5.5rem;text-align:center}
+.foot .brand{margin:0;font-family:Georgia,serif;font-size:1.125rem;font-weight:700}
+.foot .brand span{color:var(--accent)}
+.foot .tag{margin:.25rem 0 0;font-size:.9rem;color:var(--dim)}
+.foot .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.25rem;margin-top:.75rem;font-size:.9rem}
+.foot .links a{padding:.5rem 0;color:var(--accent-soft);text-decoration:none}
+.foot .links a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .live-dot{animation:none}
+  .card,.video-card{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap navrow">
+    <a class="logo" href="#top">Rabbi <span>BookOrbit</span></a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#now">Current Work</a>
+      <a href="#work">My Work</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="top" class="bokeh">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Book Promotion Specialist</p>
+      <h1>Your book deserves <span class="gold-text">more readers.</span></h1>
+      <p class="intro">I'm <strong>Md Fojle Rabbi</strong> — for <span class="years">6</span>+ years I've helped
+        authors publish and promote their books: covers, editing, formatting, Amazon publishing,
+        videos and honest, organic marketing. Books only. Full focus.</p>
+      <div class="chips" aria-label="Highlights">
+        <span class="chip"><span class="years">6</span>+ YEARS ONLINE</span>
+        <span class="chip">BOOKS ONLY</span>
+        <span class="chip">25 COUNTRIES</span>
+        <span class="chip">ORGANIC FIRST</span>
+      </div>
+      <a class="nowbar" href="#now">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span><strong>Now accepting new book projects</strong>
+        <span class="go"> — see current work ↓</span></span>
+      </a>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#contact">Message me about your book</a>
+        <a class="btn btn-line" href="#reviews">Read client reviews</a>
+      </div>
+      <dl class="stats">
+        <div>
+          <dd class="num"><span class="years">6</span>+ yrs</dd>
+          <dd class="cap">promoting books online</dd>
+        </div>
+        <div>
+          <dd class="num">100%</dd>
+          <dd class="cap">books only, nothing else</dd>
+        </div>
+        <div>
+          <dd class="num">5</dd>
+          <dd class="cap">client reviews here</dd>
+        </div>
+      </dl>
+    </div>
+    <figure class="portrait">
+      <img class="gold-ring" src="assets/4f17cd7af113.jpg" alt="Md Fojle Rabbi, founder of Rabbi BookOrbit">
+      <figcaption>
+        <span class="name">Md Fojle Rabbi</span>
+        <span class="brand">RABBI BOOKORBIT</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section id="services" class="pad">
+    <h2 class="gold-bar">Here's how I help</h2>
+    <p class="lead">From a finished manuscript to a book readers can find, buy and love — every step, under one roof.</p>
+    <div class="grid c2 c4" id="services-grid"></div>
+    <p class="also">Also available: paid ad campaigns, audiobook creation, a custom song for your book, and help with
+      the everyday (and legal) questions that come with publishing.</p>
+  </section>
+
+  <section class="divider pad">
+    <h2 class="gold-bar">Why work with me?</h2>
+    <div class="why-grid">
+      <div><h3>Books only, full focus</h3><p>I don't promote everything. Books are the whole job, so your book gets all of my attention.</p></div>
+      <div><h3>Your book is my book</h3><p>You're not just a client. We work on your book together, like partners, until it reaches its readers.</p></div>
+      <div><h3>Value first, pitch later</h3><p>I start by understanding your book and helping — the selling talk comes later, if it makes sense.</p></div>
+      <div><h3>Organic first</h3><p>Real readers first. Paid ads only when they genuinely make sense for your book and budget.</p></div>
+    </div>
+  </section>
+
+  <section id="now" class="divider pad">
+    <h2 class="gold-bar">Current &amp; upcoming work</h2>
+    <p class="lead">Live from my desk: the projects running right now, and the work coming next. Updated as each
+      project starts and finishes.</p>
+    <div class="now-grid">
+      <div>
+        <h3><span class="live-dot" aria-hidden="true"></span> Running now <span class="count-badge solid">0</span></h3>
+        <p class="empty">New projects are announced here as they start. Yours could be the next one —
+          <a href="#contact">message me about your book</a>.</p>
+      </div>
+      <div>
+        <h3><span class="ring-dot" aria-hidden="true"></span> Upcoming work <span class="count-badge line">0</span></h3>
+        <p class="empty">The next projects in line will be announced here.</p>
+      </div>
+    </div>
+    <div class="earned">
+      <p class="lbl">Author book ad budget</p>
+      <p class="amt gold-text">$80,000 USD</p>
+      <p class="sub">Ad spend managed behind authors' books — book by book, author by author.</p>
+    </div>
+  </section>
+
+  <section id="work" class="divider pad">
+    <h2 class="gold-bar">My work</h2>
+    <p class="lead">Books I've helped publish and promote. Each one started as a manuscript and a conversation.</p>
+
+    <div class="work-block" id="book-videos">
+      <div class="work-head"><h3>Book Videos</h3><span class="count">8 videos</span></div>
+      <p class="work-sub">Promo videos made for authors' books — tap any video to watch.</p>
+    <div class="video-grid">
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/01c12610a9bc.jpg"
+          src="assets/3668c5cf7f2b.mp4" aria-label="Book video: JJ's Journey: Are You OK? by Tiffany James"></video>
+        <div class="vmeta"><h3>JJ's Journey: Are You OK?</h3><p class="vauthor">by Tiffany James</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/5263092cf7f7.jpg"
+          src="assets/401bcc82fe7d.mp4" aria-label="Book video: Warm Friends: Lost in the Valley"></video>
+        <div class="vmeta"><h3>Warm Friends: Lost in the Valley</h3></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/7c1eca3a4c8d.jpg"
+          src="assets/4d0c2d07759c.mp4" aria-label="Book video: From Tragic Childhood to Adventures and Beyond by Michael Creagh"></video>
+        <div class="vmeta"><h3>From Tragic Childhood to Adventures and Beyond</h3><p class="vauthor">by Michael Creagh</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/bb98207e8829.jpg"
+          src="assets/efa0682d89b0.mp4" aria-label="Book video: God Turns Wounds into Wisdom and Pain into Purpose by Dr. Roosevelt Murphy Jr."></video>
+        <div class="vmeta"><h3>God Turns Wounds into Wisdom and Pain into Purpose</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/08ee797849ed.jpg"
+          src="assets/433a8fcc82f1.mp4" aria-label="Book video: The Danger of Familiarity in Leadership by Dr. Roosevelt Murphy Jr."></video>
+        <div class="vmeta"><h3>The Danger of Familiarity in Leadership</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/a43a40821098.jpg"
+          src="assets/3b6f9b66dd48.mp4" aria-label="Book video: The Real Purpose of a Marriage by Dr. Roosevelt Murphy Jr."></video>
+        <div class="vmeta"><h3>The Real Purpose of a Marriage</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/032a8c979902.jpg"
+          src="assets/1784674fb330.mp4" aria-label="Book video: From the Battlefield to Pulpit by Dr. Roosevelt Murphy Jr."></video>
+        <div class="vmeta"><h3>From the Battlefield to Pulpit</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
+      </article>
+      <article class="video-card">
+        <video controls preload="none" playsinline poster="assets/f64a94d8c08f.jpg"
+          src="assets/a8ba1e5df2b3.mp4" aria-label="Book video: Don't Lobotomize the Horse by Elisabeth Johansen"></video>
+        <div class="vmeta"><h3>Don't Lobotomize the Horse</h3><p class="vauthor">by Elisabeth Johansen</p></div>
+      </article>
+    </div>
+    </div>
+
+    <div class="work-block" id="book-covers">
+      <div class="work-head"><h3>Book Covers</h3><span class="count">13 covers</span></div>
+      <p class="work-sub">Cover designs created for authors — children's books, memoirs, faith, fantasy and more.</p>
+      <div class="cover-grid">
+        <article class="cover-card">
+          <img src="assets/5f6c53fa3b97.jpg" loading="lazy" decoding="async" width="900" height="900"
+            alt="Book cover: JJ's Journey: Are You OK? by Tiffany James">
+          <div class="cmeta"><h4>JJ's Journey: Are You OK?</h4><p class="cauthor">by Tiffany James</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/fbb676e0d3e2.jpg" loading="lazy" decoding="async" width="900" height="662"
+            alt="Book cover: Billy's Big Adventures: The Early Years by William Michael">
+          <div class="cmeta"><h4>Billy's Big Adventures: The Early Years</h4><p class="cauthor">by William Michael</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/37ab54f866ab.jpg" loading="lazy" decoding="async" width="900" height="1350"
+            alt="Book cover: The Focus Code by MD Fojle Rabbi">
+          <div class="cmeta"><h4>The Focus Code</h4><p class="cauthor">by MD Fojle Rabbi</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/2d763285762f.jpg" loading="lazy" decoding="async" width="900" height="900"
+            alt="Book cover: Nora Through the Seasons by Areeba Saad">
+          <div class="cmeta"><h4>Nora Through the Seasons</h4><p class="cauthor">by Areeba Saad</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/d9c2a21a87f9.jpg" loading="lazy" decoding="async" width="816" height="1301"
+            alt="Book cover: Shooting Star by Sarah Jenkins">
+          <div class="cmeta"><h4>Shooting Star</h4><p class="cauthor">by Sarah Jenkins</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/2b8d2123d8f8.jpg" loading="lazy" decoding="async" width="178" height="284"
+            alt="Book cover: A Journey to the Moon by Max Born">
+          <div class="cmeta"><h4>A Journey to the Moon</h4><p class="cauthor">by Max Born</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/dad91b0bb8a1.jpg" loading="lazy" decoding="async" width="893" height="1350"
+            alt="Book cover: Fun Poems for Aussie Kids by Mike Friganiotis">
+          <div class="cmeta"><h4>Fun Poems for Aussie Kids</h4><p class="cauthor">by Mike Friganiotis</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/92fe6df7d1be.jpg" loading="lazy" decoding="async" width="900" height="1274"
+            alt="Book cover: Beyond the Horizon">
+          <div class="cmeta"><h4>Beyond the Horizon</h4></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/4a284c4ee6d7.jpg" loading="lazy" decoding="async" width="900" height="600"
+            alt="Book cover: Fatal Seduction by Chaplain FAB C. NWEZAY Snr.">
+          <div class="cmeta"><h4>Fatal Seduction</h4><p class="cauthor">by Chaplain FAB C. NWEZAY Snr.</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/f7efd6c9ea8f.jpg" loading="lazy" decoding="async" width="900" height="1274"
+            alt="Book cover: Under the Gum Tree by Sarah Mitchell">
+          <div class="cmeta"><h4>Under the Gum Tree</h4><p class="cauthor">by Sarah Mitchell</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/ff5ad10d10d3.jpg" loading="lazy" decoding="async" width="512" height="749"
+            alt="Book cover: Be Fruitful and Multiply by P O ISEN">
+          <div class="cmeta"><h4>Be Fruitful and Multiply</h4><p class="cauthor">by P O ISEN</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/3c39d2f98f43.jpg" loading="lazy" decoding="async" width="846" height="1350"
+            alt="Book cover: The Lost Kingdom by Claudia Wilson">
+          <div class="cmeta"><h4>The Lost Kingdom</h4><p class="cauthor">by Claudia Wilson</p></div>
+        </article>
+        <article class="cover-card">
+          <img src="assets/6e28e49393b3.jpg" loading="lazy" decoding="async" width="900" height="1437"
+            alt="Book cover: Start Your Business by Finnegans Wake">
+          <div class="cmeta"><h4>Start Your Business</h4><p class="cauthor">by Finnegans Wake</p></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="work-block" id="book-mockups">
+      <div class="work-head"><h3>Book Mockups</h3><span class="count">40 mockups · 8 books</span></div>
+      <p class="work-sub">Book mockups and promo designs created for authors — ready to share on social media
+        and promote the book. Tap any mockup to see it full size, or pick a book to see only its mockups.</p>
+      <div class="filters" role="group" aria-label="Filter mockups by book" id="mockup-filters">
+                <button type="button" data-mockup-filter="all" aria-pressed="true">All mockups (40)</button>
+        <button type="button" data-mockup-filter="jj" aria-pressed="false">JJ&#x27;s Journey (4)</button>
+        <button type="button" data-mockup-filter="horse" aria-pressed="false">Don&#x27;t Lobotomize the Horse (15)</button>
+        <button type="button" data-mockup-filter="never" aria-pressed="false">It&#x27;s Never Too Late… (9)</button>
+        <button type="button" data-mockup-filter="battlefield" aria-pressed="false">From the Battlefield to Pulpit (7)</button>
+        <button type="button" data-mockup-filter="walking" aria-pressed="false">Walking in Heaven With My Son (2)</button>
+        <button type="button" data-mockup-filter="unlearning" aria-pressed="false">Unlearning Holiness (1)</button>
+        <button type="button" data-mockup-filter="carried" aria-pressed="false">Carried Through It (1)</button>
+        <button type="button" data-mockup-filter="living" aria-pressed="false">Living Past Another Day (1)</button>
+      </div>
+      <div class="proof-grid mockup-grid" id="mockup-grid">
+        <article class="proof-card mockup-card" data-book="jj">
+          <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
+            aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
+            <img src="assets/4bfb59bca660.jpg" loading="lazy" decoding="async" width="1000" height="1000"
+              alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
+          <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/0de4de37882b.jpg" loading="lazy" decoding="async" width="1000" height="746"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/ac235251feeb.jpg" loading="lazy" decoding="async" width="914" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/2f2a98d00b65.jpg" loading="lazy" decoding="async" width="800" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="walking">
+          <button type="button" class="proof-open" data-cap="Walking in Heaven With My Son by Jacqueline Davieau"
+            aria-label="View full size mockup: Walking in Heaven With My Son by Jacqueline Davieau">
+            <img src="assets/5b69fc1602ff.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Walking in Heaven With My Son by Jacqueline Davieau"></button>
+          <div class="pmeta"><h4>Walking in Heaven With My Son</h4><p class="psub">by Jacqueline Davieau</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="unlearning">
+          <button type="button" class="proof-open" data-cap="Unlearning Holiness by Elizabeth Cameron"
+            aria-label="View full size mockup: Unlearning Holiness by Elizabeth Cameron">
+            <img src="assets/90339d3b7772.jpg" loading="lazy" decoding="async" width="800" height="1000"
+              alt="Book mockup: Unlearning Holiness by Elizabeth Cameron"></button>
+          <div class="pmeta"><h4>Unlearning Holiness</h4><p class="psub">by Elizabeth Cameron</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="carried">
+          <button type="button" class="proof-open" data-cap="Carried Through It by Julie Ross"
+            aria-label="View full size mockup: Carried Through It by Julie Ross">
+            <img src="assets/e9505dd97be5.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Carried Through It by Julie Ross"></button>
+          <div class="pmeta"><h4>Carried Through It</h4><p class="psub">by Julie Ross</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="living">
+          <button type="button" class="proof-open" data-cap="Living Past Another Day"
+            aria-label="View full size mockup: Living Past Another Day">
+            <img src="assets/2731ae09369d.jpg" loading="lazy" decoding="async" width="640" height="960"
+              alt="Book mockup: Living Past Another Day"></button>
+          <div class="pmeta"><h4>Living Past Another Day</h4></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="jj">
+          <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
+            aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
+            <img src="assets/fe494b249f7b.jpg" loading="lazy" decoding="async" width="1000" height="1000"
+              alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
+          <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/80c8597ac298.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/a5384a91a28a.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="walking">
+          <button type="button" class="proof-open" data-cap="Walking in Heaven With My Son by Jacqueline Davieau"
+            aria-label="View full size mockup: Walking in Heaven With My Son by Jacqueline Davieau">
+            <img src="assets/611dbfebc0fa.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Walking in Heaven With My Son by Jacqueline Davieau"></button>
+          <div class="pmeta"><h4>Walking in Heaven With My Son</h4><p class="psub">by Jacqueline Davieau</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="jj">
+          <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
+            aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
+            <img src="assets/1578db0af2ca.jpg" loading="lazy" decoding="async" width="1000" height="1000"
+              alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
+          <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/cd229f2c0658.jpg" loading="lazy" decoding="async" width="1000" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/9f574047ca97.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/5c3339a8a400.jpg" loading="lazy" decoding="async" width="800" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="jj">
+          <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
+            aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
+            <img src="assets/51b812e593f4.jpg" loading="lazy" decoding="async" width="773" height="1000"
+              alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
+          <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/cda1fa9a76b1.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/b2e16093fa2c.jpg" loading="lazy" decoding="async" width="668" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/164e5a18a3cb.jpg" loading="lazy" decoding="async" width="558" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/2fa7eeb3f13e.jpg" loading="lazy" decoding="async" width="914" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/de2a3c1357e8.jpg" loading="lazy" decoding="async" width="558" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/903af6eba191.jpg" loading="lazy" decoding="async" width="1000" height="913"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/36cb7399172b.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/d01d4e37b51a.jpg" loading="lazy" decoding="async" width="558" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/0c0bca4d1b61.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="battlefield">
+          <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
+            aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
+            <img src="assets/332280b17809.jpg" loading="lazy" decoding="async" width="558" height="1000"
+              alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
+          <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/498ff3a8da0d.jpg" loading="lazy" decoding="async" width="1000" height="667"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/3568d3ecb02c.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/712f24eef3ef.jpg" loading="lazy" decoding="async" width="562" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="never">
+          <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
+            aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
+            <img src="assets/f915aeab945c.jpg" loading="lazy" decoding="async" width="1000" height="1000"
+              alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
+          <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/0cb2572d1849.jpg" loading="lazy" decoding="async" width="750" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/ab2a4a6e1cc6.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/f8b74952be7f.jpg" loading="lazy" decoding="async" width="512" height="512"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/eaf2c212163b.jpg" loading="lazy" decoding="async" width="1000" height="999"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/412564f8e565.jpg" loading="lazy" decoding="async" width="667" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/4b953e1ec682.jpg" loading="lazy" decoding="async" width="512" height="512"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/7f75caee5c62.jpg" loading="lazy" decoding="async" width="1000" height="706"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/543a7559ccd1.jpg" loading="lazy" decoding="async" width="822" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+        <article class="proof-card mockup-card" data-book="horse">
+          <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
+            aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
+            <img src="assets/2045a5ec46ff.jpg" loading="lazy" decoding="async" width="855" height="1000"
+              alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
+          <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
+        </article>
+      </div>
+      <p style="margin-top:1.75rem;text-align:center">
+        <button type="button" class="btn btn-line" id="mockup-more">Show all 40 mockups</button>
+      </p>
+    </div>
+
+    <div class="work-block" id="sales-results">
+      <div class="work-head"><h3>Sales Results</h3><span class="count">15 dashboards</span></div>
+      <p class="work-sub">Amazon KDP sales dashboards from authors I work with — estimated royalties, orders
+        and pages read. Tap any screenshot to see it full size.</p>
+      <div class="proof-grid">
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$715.96 estimated royalties · 144 orders"
+            aria-label="View full size: KDP dashboard showing $715.96 estimated royalties and 144 orders">
+            <img src="assets/7e52c1571eb0.jpg" loading="lazy" decoding="async" width="663" height="1435"
+              alt="Amazon KDP dashboard: $715.96 estimated royalties, 144 processed orders"></button>
+          <div class="pmeta"><h4>$715.96 royalties</h4><p class="psub">144 orders · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="£509.68 estimated royalties · 126 orders · 624 pages read"
+            aria-label="View full size: KDP dashboard showing £509.68 estimated royalties, 126 orders and 624 pages read">
+            <img src="assets/c85347b66cfb.jpg" loading="lazy" decoding="async" width="662" height="1435"
+              alt="Amazon KDP dashboard: £509.68 estimated royalties, 126 processed orders, 624 pages read"></button>
+          <div class="pmeta"><h4>£509.68 royalties</h4><p class="psub">126 orders · 624 pages read</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$576.71 estimated royalties · 88 orders"
+            aria-label="View full size: KDP dashboard showing $576.71 estimated royalties and 88 orders">
+            <img src="assets/7c0f23b0d8fa.jpg" loading="lazy" decoding="async" width="662" height="1435"
+              alt="Amazon KDP dashboard: $576.71 estimated royalties, 88 processed orders"></button>
+          <div class="pmeta"><h4>$576.71 royalties</h4><p class="psub">88 orders · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$501.65 estimated royalties · 79 orders"
+            aria-label="View full size: KDP dashboard showing $501.65 estimated royalties and 79 orders">
+            <img src="assets/49502de41ded.jpg" loading="lazy" decoding="async" width="662" height="1435"
+              alt="Amazon KDP dashboard: $501.65 estimated royalties, 79 processed orders"></button>
+          <div class="pmeta"><h4>$501.65 royalties</h4><p class="psub">79 orders · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$489.11 estimated royalties · 46 orders"
+            aria-label="View full size: KDP dashboard showing $489.11 estimated royalties and 46 orders">
+            <img src="assets/2f30673a8ee7.jpg" loading="lazy" decoding="async" width="900" height="2001"
+              alt="Amazon KDP dashboard: $489.11 estimated royalties, 46 processed orders"></button>
+          <div class="pmeta"><h4>$489.11 royalties</h4><p class="psub">46 orders · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="883 orders · 772 pages read"
+            aria-label="View full size: KDP dashboard showing 883 orders and 772 pages read">
+            <img src="assets/14bc6ee4876a.jpg" loading="lazy" decoding="async" width="443" height="960"
+              alt="Amazon KDP dashboard: 883 processed orders, 772 pages read"></button>
+          <div class="pmeta"><h4>883 orders</h4><p class="psub">772 pages read · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="234 orders · 1,119 pages read"
+            aria-label="View full size: KDP dashboard showing 234 orders and 1,119 pages read">
+            <img src="assets/3b5315d88466.jpg" loading="lazy" decoding="async" width="662" height="1435"
+              alt="Amazon KDP dashboard: 234 processed orders, 1,119 pages read"></button>
+          <div class="pmeta"><h4>234 orders</h4><p class="psub">1,119 pages read</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$124.42 estimated royalties · 22 orders · 1,111 pages read"
+            aria-label="View full size: KDP dashboard showing $124.42 estimated royalties, 22 orders and 1,111 pages read">
+            <img src="assets/96d014859225.jpg" loading="lazy" decoding="async" width="504" height="1175"
+              alt="Amazon KDP dashboard: $124.42 estimated royalties, 22 processed orders, 1,111 pages read"></button>
+          <div class="pmeta"><h4>$124.42 royalties</h4><p class="psub">22 orders · 1,111 pages read</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="105 orders"
+            aria-label="View full size: KDP dashboard showing 105 orders">
+            <img src="assets/cd919a962377.jpg" loading="lazy" decoding="async" width="900" height="1442"
+              alt="Amazon KDP dashboard: 105 processed orders"></button>
+          <div class="pmeta"><h4>105 orders</h4><p class="psub">Processed orders</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="$75.18 estimated royalties · 42 orders"
+            aria-label="View full size: KDP dashboard showing $75.18 estimated royalties and 42 orders">
+            <img src="assets/bd88e709e4b0.jpg" loading="lazy" decoding="async" width="715" height="986"
+              alt="Amazon KDP dashboard: $75.18 estimated royalties, 42 processed orders"></button>
+          <div class="pmeta"><h4>$75.18 royalties</h4><p class="psub">42 orders · this month</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="6,845 pages read · 2 books · March 2026"
+            aria-label="View full size: KDP report showing 6,845 pages read across 2 books in March 2026">
+            <img src="assets/acf1de8e04be.jpg" loading="lazy" decoding="async" width="688" height="1435"
+              alt="Amazon KDP pages read report: 6,845 pages read across 2 books, March 2026"></button>
+          <div class="pmeta"><h4>6,845 pages read</h4><p class="psub">2 books · March 2026</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="2,660 pages read · 3 books · March 2026"
+            aria-label="View full size: KDP report showing 2,660 pages read across 3 books in March 2026">
+            <img src="assets/5c28c5eb83b8.jpg" loading="lazy" decoding="async" width="662" height="1435"
+              alt="Amazon KDP pages read report: 2,660 pages read across 3 books, March 2026"></button>
+          <div class="pmeta"><h4>2,660 pages read</h4><p class="psub">3 books · March 2026</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="1,158 pages read · 7 books · October 2026"
+            aria-label="View full size: KDP report showing 1,158 pages read across 7 books in October 2026">
+            <img src="assets/5a1d54e771f9.jpg" loading="lazy" decoding="async" width="900" height="1948"
+              alt="Amazon KDP pages read report: 1,158 pages read across 7 books, October 2026"></button>
+          <div class="pmeta"><h4>1,158 pages read</h4><p class="psub">7 books · October 2026</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="158 units sold · 3 books"
+            aria-label="View full size: KDP report showing 158 units across 3 books">
+            <img src="assets/5617997621f9.jpg" loading="lazy" decoding="async" width="598" height="1175"
+              alt="Amazon KDP report: 158 units processed across 3 books"></button>
+          <div class="pmeta"><h4>158 units sold</h4><p class="psub">Across 3 books</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="Daily orders · April 2026"
+            aria-label="View full size: KDP orders chart for April 2026">
+            <img src="assets/d1f4abaa7740.jpg" loading="lazy" decoding="async" width="900" height="2001"
+              alt="Amazon KDP orders chart: daily orders over the last 30 days, April 2026"></button>
+          <div class="pmeta"><h4>Daily orders</h4><p class="psub">Last 30 days · April 2026</p></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="work-block" id="ads-results">
+      <div class="work-head"><h3>Ads Results</h3><span class="count">1 campaign</span></div>
+      <p class="work-sub">Paid promotion results — reach, impressions and reader conversations from ad
+        campaigns. Tap the screenshot to see it full size.</p>
+      <div class="proof-grid single">
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="71,319 reach · 72,783 impressions · 44 messaging conversations"
+            aria-label="View full size: ad results showing 71,319 reach, 72,783 impressions and 44 messaging conversations started">
+            <img src="assets/9b5705080405.jpg" loading="lazy" decoding="async" width="603" height="900"
+              alt="Ad campaign results: 44 messaging conversations started, 71,319 reach, 72,783 impressions"></button>
+          <div class="pmeta"><h4>71,319 reach</h4><p class="psub">72,783 impressions · 44 messaging conversations started</p></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="more-work">
+      <div class="more-card" id="author-websites">
+        <h3>Author Websites</h3>
+        <p>New work is being added here — author websites I've built will appear in this section soon.</p>
+      </div>
+      <div class="more-card" id="book-publishing">
+        <h3>Book Publishing (Amazon KDP)</h3>
+        <p>New work is being added here — books I've published on Amazon KDP will appear in this section soon.</p>
+      </div>
+      <div class="more-card" id="editing-formatting">
+        <h3>Editing &amp; Formatting</h3>
+        <p>New work is being added here — editing and formatting work will appear in this section soon.</p>
+      </div>
+      <div class="more-card" id="audiobooks-songs">
+        <h3>Audiobooks &amp; Book Songs</h3>
+        <p>New work is being added here — audiobooks and custom book songs will appear in this section soon.</p>
+      </div>
+    </div>
+
+    <p class="also">More work is added here as each project finishes — your book could be the next one featured.</p>
+  </section>
+
+  <section id="about" class="divider pad">
+    <div class="about-grid">
+      <img class="gold-ring" src="assets/4f17cd7af113.jpg" alt="Md Fojle Rabbi">
+      <div>
+        <h2 class="gold-bar">About me</h2>
+        <p class="big">I'm Md Fojle Rabbi, founder of <strong>Rabbi BookOrbit</strong>.
+          I've spent <span class="years">6</span>+ years in digital marketing — and now I do one thing only: help authors get their
+          books published, discovered and read.</p>
+        <p>Writing help, editing, cover design, formatting, publishing on Amazon and every major platform,
+          book videos, keyword research, author websites and promotion across Facebook, YouTube, Google,
+          Pinterest, LinkedIn and Amazon — if it helps a book find its readers, it's my work.</p>
+        <p class="quote">“Your book is my book. We succeed together.”</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="divider pad">
+    <h2 class="gold-bar">Skills &amp; expertise</h2>
+    <p class="lead">Everything I bring to your book — and I keep learning. New skills are added here as I master them.</p>
+    <ul class="pills" aria-label="Core skills">
+      <li>Cover Design</li><li>Editing &amp; Proofreading</li><li>Page Formatting</li>
+      <li>Amazon / KDP Publishing</li><li>Author Website</li><li>Keyword Research</li>
+      <li>Social Media Promotion</li><li>Book Videos</li><li>Paid Ad Campaigns</li>
+      <li>Audiobook Creation</li><li>Custom Book Song</li><li>Book Writing Help</li>
+    </ul>
+  </section>
+
+  <section id="countries" class="divider pad">
+    <div class="countries-grid">
+      <div class="big25">
+        <p class="n gold-text">25</p>
+        <p class="lbl">countries &amp; counting</p>
+        <p class="txt">I've worked with authors and clients in around 25 countries — wherever your book is,
+          I can help it travel further.</p>
+      </div>
+      <div>
+        <h2 class="gold-bar">Authors I work with, worldwide</h2>
+        <ul class="pills" aria-label="Countries served">
+          <li class="flag"><span aria-hidden="true">🇺🇸</span> United States (US)</li>
+          <li class="flag"><span aria-hidden="true">🇬🇧</span> United Kingdom (UK)</li>
+          <li class="flag"><span aria-hidden="true">🇨🇦</span> Canada</li>
+          <li class="flag"><span aria-hidden="true">🇦🇪</span> Dubai</li>
+          <li class="flag"><span aria-hidden="true">🇦🇺</span> Australia</li>
+          <li class="flag more">+ around 20 more countries</li>
+        </ul>
+        <div class="reach">
+          <h3>Still to reach</h3>
+          <p>The map keeps growing. Is your country next?
+            <a href="#contact">Be my first author there →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="divider pad">
+    <h2 class="gold-bar">Client reviews</h2>
+    <p class="lead">5 client reviews, in their own words.</p>
+    <div class="filters" role="group" aria-label="Filter reviews by service" id="review-filters"></div>
+    <div class="grid c2 c3" id="reviews-grid"></div>
+    <p class="empty" id="reviews-empty" hidden style="margin-top:2rem"></p>
+
+    <form class="form-card" id="review-form">
+      <h3>Worked with me? Leave a review</h3>
+      <p class="hint">Write your review here and send it to me on WhatsApp — I'll publish it on this page under your service.</p>
+      <div class="fgrid">
+        <div>
+          <label for="r-name">Your name *</label>
+          <input id="r-name" name="name" placeholder="Your name" autocomplete="name">
+        </div>
+        <div>
+          <label for="r-book">Your book title</label>
+          <input id="r-book" name="book" placeholder="Book title">
+        </div>
+        <div>
+          <label for="r-service">Service you used *</label>
+          <select id="r-service" name="service"></select>
+        </div>
+        <div>
+          <label for="r-country">Your country</label>
+          <input id="r-country" name="country" placeholder="e.g. Canada" autocomplete="country-name">
+        </div>
+      </div>
+      <div style="margin-top:1rem">
+        <label id="r-rating-label">Your rating *</label>
+        <div class="star-pick" role="group" aria-labelledby="r-rating-label" id="star-pick"></div>
+      </div>
+      <div style="margin-top:1rem">
+        <label for="r-body">Your review *</label>
+        <textarea id="r-body" name="body" rows="4" placeholder="How did I help your book?"></textarea>
+      </div>
+      <p class="form-err" id="r-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-gold" style="margin-top:1.25rem">Send my review on WhatsApp</button>
+    </form>
+  </section>
+
+  <section id="contact" class="divider pad">
+    <h2 class="gold-bar">Let's talk about your book</h2>
+    <p class="lead">Tell me about your book — where it is now, and where you want it to go. No hard sell, just an honest conversation.</p>
+
+    <div class="contact-grid">
+      <div class="card contact-card">
+        <span class="lbl">WhatsApp</span>
+        <span class="val">01346299326</span>
+        <span class="sub">Fastest way to reach me</span>
+        <div class="actions">
+          <a class="btn-sm" href="https://wa.me/8801346299326" target="_blank" rel="noopener noreferrer"
+             aria-label="Open WhatsApp chat with Md Fojle Rabbi">Chat on WhatsApp →</a>
+          <button type="button" class="copy-btn" data-copy="01346299326" data-label="number">Copy number</button>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <span class="lbl">Email</span>
+        <span class="val">mdrabbiislam4364@gmail.com</span>
+        <span class="sub">Write to me anytime</span>
+        <div class="actions">
+          <a class="btn-sm" href="mailto:mdrabbiislam4364@gmail.com"
+             aria-label="Send an email to Md Fojle Rabbi">Send email →</a>
+          <button type="button" class="copy-btn" data-copy="mdrabbiislam4364@gmail.com" data-label="email">Copy email</button>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <span class="lbl">Facebook</span>
+        <span class="val">Md Fojle Rabbi</span>
+        <span class="sub">Follow me &amp; message me there</span>
+        <div class="actions">
+          <a class="btn-sm" href="https://www.facebook.com/profile.php?id=1216338698238389" target="_blank" rel="noopener noreferrer"
+             aria-label="Open Md Fojle Rabbi on Facebook">Open Facebook →</a>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <span class="lbl">LinkedIn</span>
+        <span class="val">Md Fojle Rabbi</span>
+        <span class="sub">Connect with me</span>
+        <div class="actions">
+          <a class="btn-sm" href="https://www.linkedin.com/in/md-fojle-rabbi-b47b0a3b2" target="_blank" rel="noopener noreferrer"
+             aria-label="Open Md Fojle Rabbi on LinkedIn">Open LinkedIn →</a>
+        </div>
+      </div>
+    </div>
+
+    <form class="form-card" id="contact-form">
+      <h3>Send me a message here</h3>
+      <p class="hint">Write it here, then send it to me on WhatsApp or by email — whichever you prefer.</p>
+      <div class="fgrid">
+        <div>
+          <label for="c-name">Your name *</label>
+          <input id="c-name" name="name" autocomplete="name">
+        </div>
+        <div>
+          <label for="c-email">Your email (so I can reply)</label>
+          <input id="c-email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="full">
+          <label for="c-book">Your book title</label>
+          <input id="c-book" name="book">
+        </div>
+        <div class="full">
+          <label for="c-msg">Your message *</label>
+          <textarea id="c-msg" name="message" rows="4" placeholder="Tell me about your book and what help you need…"></textarea>
+        </div>
+      </div>
+      <p class="form-err" id="c-error" role="alert" hidden></p>
+      <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem">
+        <button type="submit" class="btn btn-gold" data-via="whatsapp">Send on WhatsApp</button>
+        <button type="submit" class="btn btn-line" data-via="email">Send by email</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot full size">
+  <img id="lb-img" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+  <button type="button" class="lb-close" id="lb-close">Close ✕</button>
+</div>
+
+<a class="wa-float" href="https://wa.me/8801346299326" target="_blank" rel="noopener noreferrer"
+   aria-label="Chat with Md Fojle Rabbi on WhatsApp">WhatsApp me</a>
+
+<footer>
+  <div class="wrap foot">
+    <p class="brand">Rabbi <span>BookOrbit</span></p>
+    <p class="tag">Md Fojle Rabbi · Book Promotion Specialist · Your book deserves more readers.</p>
+    <p class="links">
+      <a href="https://wa.me/8801346299326" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="mailto:mdrabbiislam4364@gmail.com">Email</a>
+      <a href="https://www.facebook.com/profile.php?id=1216338698238389" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.linkedin.com/in/md-fojle-rabbi-b47b0a3b2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var YEARS = new Date() >= new Date("2027-01-01T00:00:00") ? 7 : 6;
+  var yearEls = document.querySelectorAll(".years");
+  for (var i = 0; i < yearEls.length; i++) yearEls[i].textContent = YEARS;
+
+  var SERVICES = [
+    "Cover Design","Editing & Proofreading","Page Formatting","Amazon / KDP Publishing",
+    "Author Website","Keyword Research","Social Media Promotion","Book Videos",
+    "Paid Ads","Audiobook","Full Book Launch","Other"
+  ];
+  var CORE = [
+    {name:"Cover Design", blurb:"A cover that stops the scroll and earns the click — designed for your genre and your readers."},
+    {name:"Editing & Proofreading", blurb:"Errors fixed, sentences polished, your voice kept. Your book reads the way you meant it."},
+    {name:"Page Formatting", blurb:"Clean, professional pages for Kindle and print — ready for KDP without rejection headaches."},
+    {name:"Amazon / KDP Publishing", blurb:"Your book published properly on Amazon and other platforms, with the right categories and setup."},
+    {name:"Author Website", blurb:"Your own home on the internet — your books, your story, your readers, in one place."},
+    {name:"Keyword Research", blurb:"The words readers actually search for, so Amazon can put your book in front of them."},
+    {name:"Social Media Promotion", blurb:"Steady, human promotion on Facebook, YouTube, Pinterest, LinkedIn and more — no spam, no shortcuts."},
+    {name:"Book Videos", blurb:"Short promo videos that make readers curious enough to open your book."}
+  ];
+  var REVIEWS = [
+    {name:"Author client", book:"", service:"Full Book Launch", rating:5,
+     body:"he helped me get a great start on my book and I appreciate it, I would recommend this guy to anyone",
+     country:"via Facebook Messenger"},
+    {name:"Tiffany James", book:"", service:"", rating:0,
+     body:"Thank you again! I appreciate all that you have done in such a short period of time! The quality of the work is top tier. I received all of them. I look forward to working with you soon.",
+     country:""},
+    {name:"Mike Friganiotis", book:"", service:"", rating:0,
+     body:"I have been working on promoting my first children's book with Md Rabbi Islam for more than 4 weeks now, and we have made some good progress. Md has made a short promotional video, and we have fine tuned this together - he is always receptive to my suggestions. His command of the English language is excellent! In addition, he is experienced with Amazon/KDP, and has helped me refine my information on the website so that the book will attract more buyers. He is patient, understanding, and co-operative. And above all, his charges are very reasonable. Highly recommended",
+     country:"Cairns, Australia"},
+    {name:"Neaki L. A.", book:"", service:"", rating:0,
+     body:"It's really amazing, you did exactly as you promised. Your words have power.\n\nI asked you to work for seven days, but I want you to market my book for the whole month. You're really doing a great job.\n\nI am very happy that 130 books have been sold.",
+     country:""},
+    {name:"James Walker", book:"", service:"", rating:0,
+     body:"Just an update — in 7 days, I sold 234 copies of my book. Honestly, I didn't expect this kind of result so fast. Your promotion strategy works. I'm impressed!",
+     country:""}
+  ];
+
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function countFor(s){return REVIEWS.filter(function(r){return r.service===s;}).length;}
+
+  var sg = document.getElementById("services-grid");
+  sg.innerHTML = CORE.map(function(s,i){
+    var n = countFor(s.name);
+    return '<article class="card"><p class="no">'+("0"+(i+1)).slice(-2)+'</p>'+
+      '<h3>'+esc(s.name)+'</h3><p>'+esc(s.blurb)+'</p>'+
+      '<button type="button" class="svc-link" data-service="'+esc(s.name)+'">Reviews for this service'+
+      (n ? " ("+n+")" : "")+' →</button></article>';
+  }).join("");
+
+  var filter = "All";
+  var filtersEl = document.getElementById("review-filters");
+  var gridEl = document.getElementById("reviews-grid");
+  var emptyEl = document.getElementById("reviews-empty");
+
+  function stars(r){
+    var out = '<span class="stars" aria-label="'+r+' out of 5 stars">';
+    for (var i=1;i<=5;i++) out += i<=r ? "★" : '<span class="off">★</span>';
+    return out + "</span>";
+  }
+  function renderFilters(){
+    var names = ["All"].concat(SERVICES.filter(function(s){
+      return countFor(s) > 0 || filter === s;
+    }));
+    filtersEl.innerHTML = names.map(function(s){
+      var n = s === "All" ? REVIEWS.length : countFor(s);
+      return '<button type="button" data-filter="'+esc(s)+'" aria-pressed="'+(filter===s)+'">'+
+        esc(s)+" ("+n+")</button>";
+    }).join("");
+  }
+  function renderReviews(){
+    var shown = filter === "All" ? REVIEWS : REVIEWS.filter(function(r){return r.service===filter;});
+    gridEl.innerHTML = shown.map(function(r){
+      var top = (r.rating || r.service)
+        ? '<div class="top">'+(r.rating ? stars(r.rating) : '<span></span>')+
+          (r.service ? '<span class="svc">'+esc(r.service)+'</span>' : '')+'</div>'
+        : '';
+      var quote = r.body.split("\n\n").map(function(p){
+        return '“'+esc(p)+'”';
+      }).join("<br><br>");
+      return '<article class="card review">'+top+
+        '<blockquote>'+quote+'</blockquote>'+
+        '<p class="who"><strong>'+esc(r.name)+'</strong>'+
+        (r.book ? ' · <em>'+esc(r.book)+'</em>' : '')+
+        (r.country ? ' · '+esc(r.country) : '')+'</p></article>';
+    }).join("");
+    if (shown.length === 0) {
+      emptyEl.hidden = false;
+      emptyEl.textContent = "No reviews for " + (filter === "All" ? "this site" : filter) +
+        " yet — worked with me on this? Yours can be the first below.";
+    } else {
+      emptyEl.hidden = true;
+    }
+    renderFilters();
+  }
+  filtersEl.addEventListener("click", function(e){
+    var b = e.target.closest("[data-filter]");
+    if (!b) return;
+    filter = b.getAttribute("data-filter");
+    renderReviews();
+  });
+  sg.addEventListener("click", function(e){
+    var b = e.target.closest("[data-service]");
+    if (!b) return;
+    filter = b.getAttribute("data-service");
+    renderReviews();
+    document.getElementById("reviews").scrollIntoView({behavior:"smooth"});
+  });
+  renderReviews();
+
+  var serviceSel = document.getElementById("r-service");
+  serviceSel.innerHTML = SERVICES.map(function(s){
+    return '<option value="'+esc(s)+'"'+(s==="Full Book Launch"?" selected":"")+'>'+esc(s)+'</option>';
+  }).join("");
+  var rating = 5;
+  var starPick = document.getElementById("star-pick");
+  function renderStars(){
+    starPick.innerHTML = [1,2,3,4,5].map(function(n){
+      return '<button type="button" data-star="'+n+'" aria-label="'+n+' star'+(n===1?"":"s")+
+        '" aria-pressed="'+(rating===n)+'" class="'+(n<=rating?"on":"")+'">★</button>';
+    }).join("");
+  }
+  starPick.addEventListener("click", function(e){
+    var b = e.target.closest("[data-star]");
+    if (!b) return;
+    rating = Number(b.getAttribute("data-star"));
+    renderStars();
+  });
+  renderStars();
+
+  function openExternal(url){
+    var a = document.createElement("a");
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+  document.getElementById("review-form").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("r-name").value.trim();
+    var book = document.getElementById("r-book").value.trim();
+    var country = document.getElementById("r-country").value.trim();
+    var body = document.getElementById("r-body").value.trim();
+    var err = document.getElementById("r-error");
+    if (!name) { err.textContent = "Please add your name."; err.hidden = false; return; }
+    if (body.length < 3) { err.textContent = "Please write a few words about your experience."; err.hidden = false; return; }
+    err.hidden = true;
+    var lines = ["Review for Rabbi BookOrbit", "Name: " + name];
+    if (book) lines.push("Book: " + book);
+    lines.push("Service: " + serviceSel.value);
+    lines.push("Rating: " + rating + "/5");
+    if (country) lines.push("Country: " + country);
+    lines.push("", body);
+    openExternal("https://wa.me/8801346299326?text=" + encodeURIComponent(lines.join("\n")));
+  });
+
+  var via = "whatsapp";
+  var contactForm = document.getElementById("contact-form");
+  contactForm.addEventListener("click", function(e){
+    var b = e.target.closest("[data-via]");
+    if (b) via = b.getAttribute("data-via");
+  });
+  contactForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("c-name").value.trim();
+    var email = document.getElementById("c-email").value.trim();
+    var book = document.getElementById("c-book").value.trim();
+    var msg = document.getElementById("c-msg").value.trim();
+    var err = document.getElementById("c-error");
+    if (!name) { err.textContent = "Please add your name."; err.hidden = false; return; }
+    if (msg.length < 3) { err.textContent = "Please write a short message about your book."; err.hidden = false; return; }
+    err.hidden = true;
+    var lines = ["Hello Rabbi, I'm " + name + "."];
+    if (book) lines.push("My book: " + book);
+    if (email) lines.push("My email: " + email);
+    lines.push("", msg);
+    var text = lines.join("\n");
+    if (via === "email") {
+      openExternal("mailto:mdrabbiislam4364@gmail.com?subject=" +
+        encodeURIComponent("About my book" + (book ? ": " + book : "")) +
+        "&body=" + encodeURIComponent(text));
+    } else {
+      openExternal("https://wa.me/8801346299326?text=" + encodeURIComponent(text));
+    }
+  });
+
+  var videos = document.querySelectorAll(".video-card video");
+  videos.forEach(function(v){
+    v.addEventListener("play", function(){
+      videos.forEach(function(other){ if (other !== v) other.pause(); });
+    });
+  });
+
+  var mockupCards = Array.prototype.slice.call(document.querySelectorAll(".mockup-card"));
+  var mockupMore = document.getElementById("mockup-more");
+  var mockupFilter = "all";
+  var mockupExpanded = false;
+  function renderMockups(){
+    var visible = 0;
+    mockupCards.forEach(function(card){
+      var match = mockupFilter === "all" || card.getAttribute("data-book") === mockupFilter;
+      var show = match && (mockupFilter !== "all" || mockupExpanded || visible < 12);
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    var total = mockupFilter === "all" ? mockupCards.length :
+      mockupCards.filter(function(c){return c.getAttribute("data-book") === mockupFilter;}).length;
+    mockupMore.hidden = mockupFilter !== "all" || mockupExpanded;
+    mockupMore.textContent = "Show all " + total + " mockups";
+    document.querySelectorAll("[data-mockup-filter]").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-mockup-filter") === mockupFilter));
+    });
+  }
+  document.getElementById("mockup-filters").addEventListener("click", function(e){
+    var b = e.target.closest("[data-mockup-filter]");
+    if (!b) return;
+    mockupFilter = b.getAttribute("data-mockup-filter");
+    renderMockups();
+  });
+  mockupMore.addEventListener("click", function(){
+    mockupExpanded = true;
+    renderMockups();
+  });
+  renderMockups();
+
+  var lightbox = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lb-img");
+  var lbCap = document.getElementById("lb-cap");
+  var lbClose = document.getElementById("lb-close");
+  var lbReturn = null;
+  function closeLightbox(){
+    lightbox.hidden = true;
+    lbImg.removeAttribute("src");
+    document.body.style.overflow = "";
+    if (lbReturn) lbReturn.focus();
+  }
+  document.addEventListener("click", function(e){
+    var open = e.target.closest(".proof-open");
+    if (open) {
+      var img = open.querySelector("img");
+      lbReturn = open;
+      lbImg.src = img.getAttribute("src");
+      lbImg.alt = img.getAttribute("alt") || "";
+      lbCap.textContent = open.getAttribute("data-cap") || "";
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+      lbClose.focus();
+      return;
+    }
+    if (!lightbox.hidden && (e.target === lightbox || e.target === lbClose)) closeLightbox();
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
+  });
+
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("[data-copy]");
+    if (!b) return;
+    var value = b.getAttribute("data-copy");
+    var label = b.getAttribute("data-label");
+    function done(){
+      b.textContent = "Copied ✓";
+      setTimeout(function(){ b.textContent = "Copy " + label; }, 2000);
+    }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = value;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (err) {}
+      document.body.removeChild(ta);
+      done();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, fallback);
+    } else fallback();
+  });
+})();
+</script>
+</body>
+</html>
