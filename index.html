@@ -264,6 +264,33 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   .live-dot{animation:none}
   .card,.video-card{transition:none}
 }
+
+/* --- Added features: marquee, reveal, counters, case studies, pricing, back-to-top --- */
+.tools-marquee{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg-deep);padding:.9rem 0}
+.tools-track{display:flex;gap:.75rem;width:max-content;animation:tools-scroll 28s linear infinite}
+.tools-marquee:hover .tools-track{animation-play-state:paused}
+.tool-chip{white-space:nowrap;border:1px solid var(--border);background:var(--surface);color:var(--accent-soft);border-radius:999px;padding:.5rem 1.1rem;font-weight:600;font-size:.95rem}
+@keyframes tools-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.case-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
+@media(min-width:760px){.case-grid{grid-template-columns:repeat(3,1fr)}}
+.case-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;overflow:hidden}
+.case-card img{width:100%;height:220px;object-fit:cover;object-position:top;display:block}
+.case-body{padding:1.1rem 1.25rem 1.35rem}
+.case-body h3{margin:0 0 .4rem;font-size:1.15rem}
+.case-body p{margin:0;color:var(--dim);font-size:.95rem}
+.case-stat{font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:var(--accent-soft);margin:.2rem 0}
+.price-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
+@media(min-width:760px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+.price-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.4rem}
+.price-card.total{border-color:var(--accent)}
+.price-card h3{margin:0 0 .5rem}
+.price-amt{font-family:Georgia,serif;font-size:2.2rem;font-weight:700;color:var(--accent-soft);margin:.3rem 0}
+.price-card p{color:var(--dim);margin:.4rem 0}
+#back-top{position:fixed;left:1rem;bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;width:2.9rem;height:2.9rem;border-radius:999px;border:1px solid var(--accent);background:var(--surface-2);color:var(--accent-soft);font-size:1.25rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+#back-top.show{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){.tools-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -275,6 +302,8 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#services">Services</a>
       <a href="#now">Current Work</a>
       <a href="#work">My Work</a>
+      <a href="#results">Results</a>
+      <a href="#pricing">Pricing</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
@@ -329,6 +358,8 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     </figure>
   </div>
 </section>
+<div class="tools-marquee" aria-label="Platforms I work on"><div class="tools-track"><span class="tool-chip">Amazon KDP</span><span class="tool-chip">Kindle</span><span class="tool-chip">Facebook</span><span class="tool-chip">YouTube</span><span class="tool-chip">Pinterest</span><span class="tool-chip">LinkedIn</span><span class="tool-chip">Twitter / X</span><span class="tool-chip">Goodreads</span><span class="tool-chip">Amazon KDP</span><span class="tool-chip">Kindle</span><span class="tool-chip">Facebook</span><span class="tool-chip">YouTube</span><span class="tool-chip">Pinterest</span><span class="tool-chip">LinkedIn</span><span class="tool-chip">Twitter / X</span><span class="tool-chip">Goodreads</span></div></div>
+
 
 <main class="wrap">
 
@@ -367,7 +398,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     </div>
     <div class="earned">
       <p class="lbl">Author book ad budget</p>
-      <p class="amt gold-text">$80,000 USD</p>
+      <p class="amt gold-text"><span data-count="80000" data-prefix="$">$80,000</span> USD</p>
       <p class="sub">Ad spend managed behind authors' books — book by book, author by author.</p>
     </div>
   </section>
@@ -947,6 +978,46 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     <p class="also">More work is added here as each project finishes — your book could be the next one featured.</p>
   </section>
 
+
+  <section id="results" class="divider pad">
+      <h2 class="gold-bar">Results, up close</h2>
+      <p class="lead">Real screenshots from the Sales Results and Ads Results above — the same proof, shown bigger. Tap any dashboard in My Work to see it full size.</p>
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <img src="assets/7e52c1571eb0.jpg" loading="lazy" alt="Amazon KDP dashboard: $715.96 estimated royalties, 144 processed orders">
+          <div class="case-body"><h3>KDP sales dashboard</h3>
+          <p class="case-stat">$715.96</p>
+          <p>Estimated royalties with 144 orders in the month shown on the dashboard.</p></div>
+        </article>
+        <article class="case-card reveal">
+          <img src="assets/c85347b66cfb.jpg" loading="lazy" alt="Amazon KDP dashboard: £509.68 estimated royalties, 126 processed orders, 624 pages read">
+          <div class="case-body"><h3>KDP sales dashboard</h3>
+          <p class="case-stat">£509.68</p>
+          <p>Estimated royalties with 126 orders and 624 pages read in the month shown.</p></div>
+        </article>
+        <article class="case-card reveal">
+          <img src="assets/9b5705080405.jpg" loading="lazy" alt="Ad campaign results: 44 messaging conversations started, 71,319 reach, 72,783 impressions">
+          <div class="case-body"><h3>Ad campaign</h3>
+          <p class="case-stat">71,319 reach</p>
+          <p>72,783 impressions and 44 messaging conversations started from the campaign shown.</p></div>
+        </article>
+      </div>
+  </section>
+
+  <section id="pricing" class="divider pad">
+      <h2 class="gold-bar">Example package &amp; pricing</h2>
+      <p class="lead">Every book is different, so this is one real example — not a fixed price list. Tell me about your book and I'll give you a custom quote.</p>
+      <div class="price-grid">
+        <div class="price-card reveal"><h3>Formatting &amp; KDP setup</h3>
+          <p class="price-amt">$100</p><p>Page formatting and Amazon KDP setup, from the example package.</p></div>
+        <div class="price-card reveal"><h3>Launch campaign</h3>
+          <p class="price-amt">$200</p><p>1–2 months of launch campaign management, from the example package.</p></div>
+        <div class="price-card total reveal"><h3>Example total</h3>
+          <p class="price-amt">$300</p><p>For one author with two books in this example. Your quote depends on your book and goals.</p>
+          <p><a href="https://wa.me/8801346299326">Ask on WhatsApp</a> · <a href="mailto:mdrabbiislam4364@gmail.com">Email me</a></p></div>
+      </div>
+  </section>
+
   <section id="about" class="divider pad">
     <div class="about-grid">
       <img class="gold-ring" src="assets/4f17cd7af113.jpg" alt="Md Fojle Rabbi">
@@ -977,7 +1048,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   <section id="countries" class="divider pad">
     <div class="countries-grid">
       <div class="big25">
-        <p class="n gold-text">25</p>
+        <p class="n gold-text"><span data-count="25">25</span></p>
         <p class="lbl">countries &amp; counting</p>
         <p class="txt">I've worked with authors and clients in around 25 countries — wherever your book is,
           I can help it travel further.</p>
@@ -1421,6 +1492,51 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(value).then(done, fallback);
     } else fallback();
+  });
+})();
+</script>
+
+<button type="button" id="back-top" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Scroll reveal
+  var revealEls = document.querySelectorAll("section .card, section .work-block, section .more-card, .reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold: 0.08});
+    revealEls.forEach(function(el){ el.classList.add("reveal"); io.observe(el); });
+  }
+  // Animated counters
+  function animateCount(el){
+    var target = parseInt(el.getAttribute("data-count"), 10);
+    var prefix = el.getAttribute("data-prefix") || "";
+    if (reduce || isNaN(target)) return;
+    var start = null, dur = 1400;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var val = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = prefix + val.toLocaleString("en-US");
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll("[data-count]");
+  if ("IntersectionObserver" in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { animateCount(e.target); cio.unobserve(e.target); } });
+    }, {threshold: 0.4});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+  // Back to top
+  var btn = document.getElementById("back-top");
+  window.addEventListener("scroll", function(){
+    btn.classList.toggle("show", window.scrollY > 600);
+  }, {passive: true});
+  btn.addEventListener("click", function(){
+    window.scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
   });
 })();
 </script>
