@@ -1081,7 +1081,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 
     <form class="form-card" id="review-form">
       <h3>Worked with me? Leave a review</h3>
-      <p class="hint">Write your review here and send it to me on WhatsApp — I'll publish it on this page under your service.</p>
+      <p class="hint">Write your review here and submit it — after a quick check, I'll publish it on this page under your service.</p>
       <div class="fgrid">
         <div>
           <label for="r-name">Your name *</label>
@@ -1109,7 +1109,9 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
         <textarea id="r-body" name="body" rows="4" placeholder="How did I help your book?"></textarea>
       </div>
       <p class="form-err" id="r-error" role="alert" hidden></p>
-      <button type="submit" class="btn btn-gold" style="margin-top:1.25rem">Send my review on WhatsApp</button>
+      <p class="hint" id="r-status" role="status" hidden></p>
+      <input type="text" id="r-honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <button type="submit" class="btn btn-gold" id="r-submit" style="margin-top:1.25rem">Submit my review</button>
     </form>
   </section>
 
@@ -1362,13 +1364,41 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     if (!name) { err.textContent = "Please add your name."; err.hidden = false; return; }
     if (body.length < 3) { err.textContent = "Please write a few words about your experience."; err.hidden = false; return; }
     err.hidden = true;
-    var lines = ["Review for Rabbi BookOrbit", "Name: " + name];
-    if (book) lines.push("Book: " + book);
-    lines.push("Service: " + serviceSel.value);
-    lines.push("Rating: " + rating + "/5");
-    if (country) lines.push("Country: " + country);
-    lines.push("", body);
-    openExternal("https://wa.me/8801346299326?text=" + encodeURIComponent(lines.join("\n")));
+    var status = document.getElementById("r-status");
+    var btn = document.getElementById("r-submit");
+    btn.disabled = true;
+    btn.textContent = "Submitting...";
+    status.hidden = true;
+    fetch("https://formsubmit.co/ajax/mdrabbiislam4364@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        _subject: "New website review for Rabbi BookOrbit — " + serviceSel.value,
+        _template: "table",
+        _captcha: "false",
+        _honey: document.getElementById("r-honey").value,
+        Name: name,
+        Book: book || "-",
+        Service: serviceSel.value,
+        Rating: rating + "/5",
+        Country: country || "-",
+        Review: body
+      })
+    }).then(function(res){
+      if (!res.ok) throw new Error("submit failed");
+      return res.json();
+    }).then(function(){
+      status.textContent = "Thank you, " + name + "! Your review has been received. After a quick check, it will be published here under " + serviceSel.value + ".";
+      status.hidden = false;
+      btn.textContent = "Review submitted ✓";
+      document.getElementById("review-form").reset();
+      rating = 5; renderStars();
+    }).catch(function(){
+      err.textContent = "Sorry, your review could not be sent just now. Please try again in a moment.";
+      err.hidden = false;
+      btn.disabled = false;
+      btn.textContent = "Submit my review";
+    });
   });
 
   var via = "whatsapp";
