@@ -371,6 +371,12 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .chat-form{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid var(--border)}
 .chat-form input{flex:1;min-width:0;background:var(--bg-deep);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:.7rem 1rem;font:inherit}
 .chat-form button{background:var(--accent);color:#1a1405;border:none;border-radius:999px;padding:.7rem 1rem;font:inherit;font-weight:800;cursor:pointer}
+.chat-email{display:grid;gap:.5rem;padding:.7rem;border-top:1px solid var(--border)}
+.chat-email strong{font-size:.95rem}.chat-email span{color:var(--dim);font-size:.85rem;line-height:1.4}
+.chat-email input,.chat-email textarea{background:var(--bg-deep);color:var(--text);border:1px solid var(--border);border-radius:.8rem;padding:.65rem .8rem;font:inherit;width:100%;box-sizing:border-box}
+.chat-email button{background:var(--accent);color:#1a1405;border:none;border-radius:999px;padding:.75rem 1rem;font:inherit;font-weight:800;cursor:pointer}
+.chat-email button:disabled{opacity:.6;cursor:wait}
+#chat-email-status{font-size:.88rem;line-height:1.45}
 .chat-human{display:grid;gap:.5rem;padding:0 .7rem .8rem}
 .chat-human a{text-align:center;text-decoration:none;font-weight:800;border-radius:999px;padding:.75rem}
 .chat-human .wa{background:#1faa55;color:#fff}.chat-human .mail{border:1px solid var(--accent);color:var(--accent-soft)}
@@ -379,7 +385,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .langbox{display:flex;align-items:center;gap:.4rem}
 .langbox label{font-size:.85rem;color:var(--dim);white-space:nowrap}
 #language-select{min-height:44px;max-width:11rem;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);padding:.45rem .7rem;font-size:.95rem}
-#google_translate_element{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#google_translate_element{position:absolute;left:-9999px;top:0;width:200px;height:40px;overflow:hidden}
 .goog-te-banner-frame.skiptranslate{display:none!important}
 body{top:0!important}
 .goog-tooltip,.goog-tooltip:hover{display:none!important}
@@ -1592,9 +1598,19 @@ body{top:0!important}
   <div id="chat-log" aria-live="polite"></div>
   <div class="chat-chips" id="chat-chips"></div>
   <form class="chat-form" id="chat-form"><input id="chat-input" type="text" placeholder="Ask about your book…" autocomplete="off" aria-label="Your question"><button type="submit">Send</button></form>
+  <form class="chat-email" id="chat-email-form">
+    <strong>Send this to Md Fojle Rabbi by email</strong>
+    <span>Your message goes to his inbox and he replies to your email in writing. Please wait a little for his reply.</span>
+    <input id="chat-email-name" type="text" placeholder="Your name *" autocomplete="name" aria-label="Your name">
+    <input id="chat-email-from" type="email" placeholder="Your email (so he can reply) *" autocomplete="email" aria-label="Your email">
+    <input id="chat-email-book" type="text" placeholder="Your book title / link" aria-label="Your book title or link">
+    <textarea id="chat-email-msg" rows="3" placeholder="Your message *" aria-label="Your message"></textarea>
+    <p id="chat-email-status" role="status" hidden></p>
+    <button type="submit" id="chat-email-btn">Send email to Md Fojle Rabbi</button>
+  </form>
   <div class="chat-human">
     <a class="wa" id="chat-wa" target="_blank" rel="noopener noreferrer">Talk to Md Fojle Rabbi on WhatsApp</a>
-    <a class="mail" id="chat-mail">Email Md Fojle Rabbi</a>
+    <a class="mail" id="chat-mail">Open your email app instead</a>
   </div>
 </div>
 
@@ -2088,7 +2104,10 @@ function summary(){
 }
 function links(){var m=summary();
  wa.href="https://wa.me/8801346299326?text="+encodeURIComponent(m);
- mail.href="mailto:mdrabbiislam4364@gmail.com?subject="+encodeURIComponent("Question about my book")+"&body="+encodeURIComponent(m);}
+ mail.href="mailto:mdfojlerabbi380@gmail.com?subject="+encodeURIComponent("Website chat question about my book")+"&body="+encodeURIComponent(m);
+ var em=document.getElementById("chat-email-msg");
+ if(em&&history.length&&!em.dataset.touched){em.value="My questions from the website chat: "+history.slice(-4).join(" | ");}
+}
 function add(text,who){var d=document.createElement("div");d.className="chat-msg "+who;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;}
 var rules=[
  [/service|what do you do|offer|help with/i,"Services include book cover design, editing, formatting, Amazon KDP publishing, book videos, custom author and book songs, audiobooks, keyword research, author websites, and book marketing campaigns. Which part does your book need first?"],
@@ -2104,7 +2123,7 @@ var rules=[
  [/website|author site/i,"Author websites are offered too, so readers have one clear place to find you and your books. Send your book link for a written quote."],
  [/edit|proofread/i,"Editing and error fixing are offered, so your book reads clean and professional before publishing or promotion. Send a sample or your book link for a written quote."],
  [/guarantee|bestseller|rank/i,"No sales or ranking guarantee is made — honestly, nobody can promise that. What is promised is honest work, clear updates, and a real plan to help readers discover your book."],
- [/human|real person|talk to|contact|whatsapp|email|call/i,"Of course — use the green WhatsApp button or the email button below. Your questions from this chat are added automatically, so Md Fojle Rabbi can reply to you personally in writing."],
+ [/human|real person|talk to|contact|whatsapp|email|call/i,"Of course — fill the email form below and your message goes straight to Md Fojle Rabbi inbox, or use the green WhatsApp button. Your questions from this chat are added automatically, so he can reply to you personally in writing. Please wait a little for his reply."],
  [/hello|hi\b|hey|salam/i,"Hello, and welcome to Rabbi BookOrbit. Ask me about services, prices, or how to start — or tap a topic below. What is your book about?"],
  [/thank/i,"You are very welcome. If you would like, send your book link using the WhatsApp button below and get a free written first look."]
 ];
@@ -2118,6 +2137,41 @@ function reply(q){
 function ask(q){q=(q||"").trim();if(!q)return;add(q,"me");history.push(q);links();
  setTimeout(function(){add(reply(q),"bot");},250);}
 form.addEventListener("submit",function(e){e.preventDefault();ask(input.value);input.value="";input.focus();});
+var emailForm=document.getElementById("chat-email-form");
+if(emailForm){
+ var emsg=document.getElementById("chat-email-msg");
+ emsg.addEventListener("input",function(){emsg.dataset.touched="1";});
+ emailForm.addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=document.getElementById("chat-email-name").value.trim();
+  var from=document.getElementById("chat-email-from").value.trim();
+  var book=document.getElementById("chat-email-book").value.trim();
+  var msg=emsg.value.trim();
+  var status=document.getElementById("chat-email-status");
+  var btn=document.getElementById("chat-email-btn");
+  function show(t){status.textContent=t;status.hidden=false;}
+  if(!name||!from||msg.length<3){show("Please add your name, your email, and a short message.");return;}
+  btn.disabled=true;btn.textContent="Sending...";status.hidden=true;
+  fetch("https://formsubmit.co/ajax/mdfojlerabbi380@gmail.com",{
+   method:"POST",
+   headers:{"Content-Type":"application/json","Accept":"application/json"},
+   body:JSON.stringify({
+    _subject:"Website chat question for Rabbi BookOrbit — "+name,
+    _template:"table",_captcha:"false",_replyto:from,
+    Name:name,Email:from,Book:book||"-",
+    Chat_questions:history.join(" | ")||"-",
+    Message:msg
+   })
+  }).then(function(res){if(!res.ok)throw new Error("send failed");return res.json();})
+  .then(function(){
+   show("Thank you, "+name+"! Your email has been sent to Md Fojle Rabbi. Please wait a little — he will reply to "+from+" in writing.");
+   btn.textContent="Email sent ✓";emailForm.reset();delete emsg.dataset.touched;
+  }).catch(function(){
+   show("Sorry, the email could not be sent just now. Please use the WhatsApp button below, or tap Open your email app instead.");
+   btn.disabled=false;btn.textContent="Send email to Md Fojle Rabbi";
+  });
+ });
+}
 launcher.addEventListener("click",function(){
  var show=panel.hidden;panel.hidden=!show;launcher.setAttribute("aria-expanded",show?"true":"false");
  launcher.textContent=show?"✕ Close chat":"💬 Ask assistant";
@@ -2130,21 +2184,108 @@ links();
 <script>
 (function(){
 var sel=document.getElementById('language-select');if(!sel)return;
-function cookieLang(){var m=document.cookie.match(/(?:^|; )googtrans=\/en\/([^;]+)/);return m?decodeURIComponent(m[1]):'en';}
-sel.value=cookieLang();
+/* Built-in Bangla for the main text, so Bangla works instantly even if
+   Google Translate is slow or blocked. Google Translate still runs for
+   the rest of the page. */
+var BN={
+"Services":"সার্ভিস","Books":"বই","Current Work":"চলমান কাজ","My Work":"আমার কাজ",
+"Results":"ফলাফল","Stories":"গল্প","Pricing":"দাম","Royalty Calculator":"রয়্যালটি ক্যালকুলেটর",
+"Quiz":"কুইজ","Tips Blog":"টিপস ব্লগ","FAQ":"সাধারণ প্রশ্ন","About":"আমার সম্পর্কে",
+"Reviews":"রিভিউ","Contact":"যোগাযোগ","Book Promotion Specialist":"বই প্রচার বিশেষজ্ঞ",
+"Your book deserves":"আপনার বইয়ের প্রাপ্য","more readers.":"আরও পাঠক।",
+"BOOKS ONLY":"শুধু বই","50 COUNTRIES":"৫০টি দেশ","ORGANIC FIRST":"অর্গানিক আগে",
+"Now accepting new book projects":"এখন নতুন বইয়ের কাজ নিচ্ছি",
+"— see current work ↓":"— চলমান কাজ দেখুন ↓",
+"Here's how I help":"আমি যেভাবে সাহায্য করি","Books I work with":"যেসব বই নিয়ে কাজ করি",
+"Story books":"গল্পের বই","Real life & faith":"বাস্তব জীবন ও বিশ্বাস",
+"Growth & practical":"উন্নতি ও ব্যবহারিক","Why work with me?":"কেন আমার সঙ্গে কাজ করবেন?",
+"Books only, full focus":"শুধু বই, পুরো মনোযোগ","Your book is my book":"আপনার বই মানেই আমার বই",
+"Value first, pitch later":"আগে উপকার, পরে কথা","Organic first":"অর্গানিক আগে",
+"Current & upcoming work":"চলমান ও আসন্ন কাজ","Completed work":"শেষ হওয়া কাজ",
+"Book Videos":"বইয়ের ভিডিও","Book Covers":"বইয়ের কভার","Book Mockups":"বইয়ের মকআপ",
+"Sales Results":"বিক্রির ফলাফল","Ads Results":"বিজ্ঞাপনের ফলাফল",
+"Author Websites":"লেখকের ওয়েবসাইট","Book Publishing (Amazon KDP)":"বই প্রকাশ (Amazon KDP)",
+"Editing & Formatting":"সম্পাদনা ও ফরম্যাটিং",
+"Audiobooks & Custom Author Songs":"অডিওবুক ও লেখকের জন্য গান",
+"Results, up close":"ফলাফল কাছ থেকে","Work stories":"কাজের গল্প",
+"Example package & pricing":"উদাহরণ প্যাকেজ ও দাম","How it works":"যেভাবে কাজ হয়",
+"Send your book":"আপনার বই পাঠান","Written plan":"লিখিত পরিকল্পনা",
+"You approve":"আপনি অনুমোদন দেবেন","Work & reports":"কাজ ও রিপোর্ট",
+"Free written book audit":"ফ্রি লিখিত বই অডিট",
+"Which help does your book need first?":"আপনার বইয়ের আগে কোন সাহায্য দরকার?",
+"Ways we can work together":"যেভাবে একসঙ্গে কাজ করতে পারি","Small start":"ছোট শুরু",
+"Example package":"উদাহরণ প্যাকেজ","Full support":"পুরো সহায়তা",
+"Questions authors ask me":"লেখকরা আমাকে যা জিজ্ঞেস করেন",
+"Author tips blog":"লেখকদের জন্য টিপস ব্লগ","Client reviews":"ক্লায়েন্টদের রিভিউ",
+"Let's talk about your book":"আপনার বই নিয়ে কথা বলি",
+"Send me a message here":"এখানে আমাকে মেসেজ পাঠান","Send on WhatsApp":"WhatsApp-এ পাঠান",
+"Send by email":"ইমেইলে পাঠান","Your name *":"আপনার নাম *","Your book title":"আপনার বইয়ের নাম",
+"Your message *":"আপনার মেসেজ *","💬 Ask assistant":"💬 সহকারীকে জিজ্ঞেস করুন",
+"✕ Close chat":"✕ চ্যাট বন্ধ করুন","Rabbi BookOrbit Assistant":"Rabbi BookOrbit সহকারী",
+"Send this to Md Fojle Rabbi by email":"ইমেইলে Md Fojle Rabbi-কে পাঠান",
+"Send email to Md Fojle Rabbi":"Md Fojle Rabbi-কে ইমেইল পাঠান",
+"Talk to Md Fojle Rabbi on WhatsApp":"WhatsApp-এ Md Fojle Rabbi-র সঙ্গে কথা বলুন",
+"Open your email app instead":"এর বদলে আপনার ইমেইল অ্যাপ খুলুন",
+"Cover Design":"কভার ডিজাইন","Editing & Proofreading":"সম্পাদনা ও প্রুফরিডিং",
+"Page Formatting":"পেজ ফরম্যাটিং","Amazon / KDP Publishing":"Amazon / KDP প্রকাশ",
+"Keyword Research":"কীওয়ার্ড গবেষণা","Social Media Promotion":"সোশ্যাল মিডিয়া প্রচার",
+"Paid Ads":"পেইড বিজ্ঞাপন","Audiobook":"অডিওবুক",
+"Custom Author & Book Songs":"লেখক ও বই নিয়ে গান","Full Book Launch":"পুরো বই লঞ্চ"
+};
+var originals=new WeakMap();
+function applyBangla(){
+ var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+ nodes.forEach(function(n){
+  if(n.parentNode&&n.parentNode.closest&&n.parentNode.closest('.langbox'))return;
+  var raw=n.nodeValue,key=raw.trim();
+  if(BN[key]){if(!originals.has(n))originals.set(n,raw);
+   n.nodeValue=raw.replace(key,BN[key]);}
+ });
+ document.documentElement.lang='bn';
+}
+function cookieLang(){var m=document.cookie.match(/(?:^|; )googtrans=\/en\/([^;]+)/);return m?decodeURIComponent(m[1]):null;}
+function savedLang(){
+ try{var s=localStorage.getItem('rbo-lang');if(s)return s;}catch(e){}
+ return cookieLang()||'en';
+}
 function setCookie(v){
+ document.cookie='googtrans='+v+';path=/;max-age=31536000;SameSite=Lax';
+}
+function clearCookie(){
+ document.cookie='googtrans=;path=/;max-age=0;SameSite=Lax';
  var host=location.hostname;
- document.cookie='googtrans='+v+';path=/;max-age=31536000';
- if(host.indexOf('.')>-1)document.cookie='googtrans='+v+';path=/;domain=.'+host+';max-age=31536000';
+ document.cookie='googtrans=;path=/;domain=.'+host+';max-age=0;SameSite=Lax';
+}
+var current=savedLang();
+sel.value=current;
+if(current==='bn'){applyBangla();setTimeout(applyBangla,600);setTimeout(applyBangla,1800);}
+function driveGoogle(lang,tries){
+ var combo=document.querySelector('.goog-te-combo');
+ if(combo){
+  if(combo.value!==lang){combo.value=lang;
+   combo.dispatchEvent(new Event('change',{bubbles:true}));}
+  return true;
+ }
+ if(tries>0){setTimeout(function(){driveGoogle(lang,tries-1);},400);}
+ return false;
 }
 sel.addEventListener('change',function(){
  var lang=sel.value;
- if(lang==='en'){setCookie('/en/en');}
- else{setCookie('/en/'+lang);}
- location.reload();
+ try{localStorage.setItem('rbo-lang',lang);}catch(e){}
+ if(lang==='en'){clearCookie();location.reload();return;}
+ setCookie('/en/'+lang);
+ if(lang==='bn'){
+  applyBangla();setTimeout(applyBangla,600);setTimeout(applyBangla,1800);
+  driveGoogle('bn',15);
+ }else if(!driveGoogle(lang,2)){
+  location.reload();
+ }
 });
 window.googleTranslateElementInit=function(){
  new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,hi,es,fr,de,ar,no,pt,ur',autoDisplay:false},'google_translate_element');
+ if(current&&current!=='en'){driveGoogle(current,15);
+  if(current==='bn'){setTimeout(applyBangla,1200);setTimeout(applyBangla,3000);}}
 };
 var sc=document.createElement('script');
 sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
