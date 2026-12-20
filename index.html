@@ -309,6 +309,12 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .pkg-card.featured{border-color:var(--accent)}
 .faq-item{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.25rem;margin-top:1rem}
 .faq-item summary{cursor:pointer;font-weight:700}
+.genre-grid{display:grid;gap:1rem;margin-top:1.5rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.genre-grid{grid-template-columns:repeat(4,1fr)}}
+.genre-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.2rem;text-align:center}
+.genre-card h3{margin:.2rem 0 .4rem;font-size:1.05rem}
+.genre-card p{margin:0;color:var(--dim);font-size:.92rem}
+.genre-note{margin-top:1.2rem;color:var(--dim)}
 .tips-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
 @media(min-width:760px){.tips-grid{grid-template-columns:repeat(3,1fr)}}
 .tip-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.25rem}
@@ -341,6 +347,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     <a class="logo" href="#top">Rabbi <span>BookOrbit</span></a>
     <nav aria-label="Sections">
       <a href="#services">Services</a>
+      <a href="#books">Books</a>
       <a href="#now">Current Work</a>
       <a href="#work">My Work</a>
       <a href="#results">Results</a>
@@ -413,6 +420,26 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     <div class="grid c2 c4" id="services-grid"></div>
     <p class="also">Also available: paid ad campaigns, audiobook creation, and help with
       the everyday (and legal) questions that come with publishing.</p>
+  </section>
+
+  <section id="books" class="divider pad">
+    <h2 class="gold-bar">Books I work with</h2>
+    <p class="lead">I work with all kinds of books. Whatever you have written, we start by understanding your readers — then we help them find it.</p>
+    <div class="genre-grid">
+      <div class="genre-card"><h3>Fiction</h3><p>Stories readers cannot put down.</p></div>
+      <div class="genre-card"><h3>Nonfiction</h3><p>Knowledge, ideas and real life.</p></div>
+      <div class="genre-card"><h3>Memoir &amp; Biography</h3><p>Your life, told with heart.</p></div>
+      <div class="genre-card"><h3>Children's Books</h3><p>Stories for young readers and families.</p></div>
+      <div class="genre-card"><h3>Christian &amp; Faith</h3><p>Books of faith, hope and testimony.</p></div>
+      <div class="genre-card"><h3>Self-Help</h3><p>Books that change everyday life.</p></div>
+      <div class="genre-card"><h3>Business</h3><p>Books for builders and professionals.</p></div>
+      <div class="genre-card"><h3>Romance</h3><p>Love stories readers fall for.</p></div>
+      <div class="genre-card"><h3>Thriller &amp; Mystery</h3><p>Page-turners full of suspense.</p></div>
+      <div class="genre-card"><h3>Poetry</h3><p>Words that stay with the reader.</p></div>
+      <div class="genre-card"><h3>Health &amp; Fitness</h3><p>Body, mind and healthy living.</p></div>
+      <div class="genre-card"><h3>Education &amp; How-To</h3><p>Practical guides people can follow.</p></div>
+    </div>
+    <p class="genre-note">Do not see your kind of book here? Send me your book link — if it is a book, I will gladly take a look.</p>
   </section>
 
   <section class="divider pad">
