@@ -310,6 +310,19 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .faq-item{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.25rem;margin-top:1rem}
 .faq-item summary{cursor:pointer;font-weight:700}
 .audit-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.quiz-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.quiz-progress{color:var(--accent-soft);font-weight:700;margin:0 0 .5rem}
+.quiz-q{font-size:1.35rem;line-height:1.35;margin:.2rem 0 1.1rem}
+.quiz-opts{display:grid;gap:.75rem}
+.quiz-opt{width:100%;text-align:left;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:.85rem;padding:1rem 1.1rem;font:inherit;font-size:1rem;cursor:pointer;min-height:3.4rem}
+.quiz-opt:hover,.quiz-opt:focus-visible{border-color:var(--accent);outline:none}
+.quiz-result h3{font-size:1.45rem;margin:.2rem 0 .6rem}
+.quiz-result p{color:var(--dim)}
+.quiz-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem}
+.quiz-cta a{display:inline-block;padding:.85rem 1.2rem;border-radius:999px;font-weight:700;text-decoration:none}
+.quiz-wa{background:var(--accent);color:#1a1405}
+.quiz-mail{border:1px solid var(--accent);color:var(--accent-soft)}
+.quiz-restart{background:none;border:none;color:var(--dim);font:inherit;text-decoration:underline;cursor:pointer;padding:.6rem 0 0}
 @media(prefers-reduced-motion:reduce){.tools-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
@@ -324,6 +337,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#work">My Work</a>
       <a href="#results">Results</a>
       <a href="#pricing">Pricing</a>
+      <a href="#quiz">Quiz</a>
       <a href="#faq">FAQ</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
@@ -1097,6 +1111,16 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     </div>
   </section>
 
+  <section id="quiz" class="divider pad">
+    <h2 class="gold-bar">Which help does your book need first?</h2>
+    <p class="lead">Answer 5 quick questions. I will suggest the best first step for your book — free, in under a minute.</p>
+    <div class="quiz-box" id="quiz-box">
+      <p class="quiz-progress" id="quiz-progress">Question 1 of 5</p>
+      <div id="quiz-body" aria-live="polite"></div>
+      <noscript><p>Please enable JavaScript for the quiz, or message me on <a href="https://wa.me/8801346299326">WhatsApp</a> and tell me about your book.</p></noscript>
+    </div>
+  </section>
+
   <section id="packages" class="divider pad">
     <h2 class="gold-bar">Ways we can work together</h2>
     <p class="lead">Start where you are comfortable. Every quote is custom to your book — the prices below are from one real example package.</p>
@@ -1669,6 +1693,89 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   btn.addEventListener("click", function(){
     window.scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
   });
+})();
+</script>
+<script>
+(function(){
+  var body = document.getElementById("quiz-body");
+  var prog = document.getElementById("quiz-progress");
+  if (!body || !prog) return;
+  var questions = [
+    {q:"Where is your book right now?", opts:[
+      ["Still writing or editing it",{publish:3}],
+      ["Finished, but not published yet",{publish:3}],
+      ["Published, but sales are slow",{marketing:3}],
+      ["Published and selling — I want to grow",{marketing:2,audit:1}]]},
+    {q:"What worries you most?", opts:[
+      ["My cover does not look professional",{cover:3}],
+      ["Formatting and Amazon setup confuse me",{publish:3}],
+      ["Almost nobody knows my book exists",{marketing:3}],
+      ["I post about it, but nobody responds",{video:2,marketing:1}]]},
+    {q:"How does your book cover look?", opts:[
+      ["I have no cover yet",{cover:3}],
+      ["I made it myself and it looks weak",{cover:3}],
+      ["It looks good, but readers still do not click",{audit:2,cover:1}],
+      ["I am happy with my cover",{marketing:1}]]},
+    {q:"What promotion have you tried?", opts:[
+      ["Nothing yet",{marketing:2}],
+      ["Posting on social media, with little result",{video:2,audit:1}],
+      ["Paid ads, but they did not work well",{audit:3}],
+      ["Friends and family only",{marketing:2,video:1}]]},
+    {q:"What would help you most first?", opts:[
+      ["One small, affordable first step",{audit:2}],
+      ["A proper launch plan",{marketing:3}],
+      ["Something shareable that makes my book stand out",{video:3}],
+      ["Honest advice on what is wrong",{audit:3}]]}
+  ];
+  var results = {
+    publish:{title:"Start with editing, formatting & KDP setup",
+      text:"Your book is close. First make it clean and professional inside, then publish it properly on Amazon KDP so readers can actually buy it."},
+    cover:{title:"Start with a professional book cover",
+      text:"Readers judge your book by its cover in seconds. A strong cover is the first step before spending on promotion."},
+    marketing:{title:"Start with a book marketing campaign",
+      text:"Your book is ready — now readers need to discover it. A focused launch or promotion campaign is your best first step."},
+    video:{title:"Start with a book video or custom author song",
+      text:"People stop scrolling for a story, not a link. A short book video — or a custom song about you and your book — can make readers curious and want to know more."},
+    audit:{title:"Start with my free written book audit",
+      text:"Before spending anything, let me look at your cover, title, description, keywords and Amazon page, and tell you honestly in writing what to fix first. It is free."}
+  };
+  var step = 0, scores = {publish:0,cover:0,marketing:0,video:0,audit:0};
+  function render(){
+    if (step >= questions.length) return showResult();
+    prog.textContent = "Question " + (step+1) + " of " + questions.length;
+    body.innerHTML = "";
+    var h = document.createElement("h3"); h.className = "quiz-q"; h.textContent = questions[step].q; body.appendChild(h);
+    var wrap = document.createElement("div"); wrap.className = "quiz-opts";
+    questions[step].opts.forEach(function(opt){
+      var b = document.createElement("button"); b.type = "button"; b.className = "quiz-opt"; b.textContent = opt[0];
+      b.addEventListener("click", function(){
+        Object.keys(opt[1]).forEach(function(k){ scores[k] += opt[1][k]; });
+        step++; render();
+      });
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  function showResult(){
+    var best = "audit", top = -1;
+    Object.keys(scores).forEach(function(k){ if (scores[k] > top) { top = scores[k]; best = k; } });
+    var r = results[best];
+    prog.textContent = "Your result";
+    var msg = "Hi, I took your book quiz. My result was: " + r.title + ". Here is my book: ";
+    body.innerHTML = '<div class="quiz-result"><h3></h3><p></p>' +
+      '<div class="quiz-cta"><a class="quiz-wa" target="_blank" rel="noopener noreferrer">Send my book on WhatsApp</a>' +
+      '<a class="quiz-mail">Email my book link</a></div>' +
+      '<button type="button" class="quiz-restart">Take the quiz again</button></div>';
+    body.querySelector("h3").textContent = r.title;
+    body.querySelector("p").textContent = r.text;
+    body.querySelector(".quiz-wa").href = "https://wa.me/8801346299326?text=" + encodeURIComponent(msg);
+    body.querySelector(".quiz-mail").href = "mailto:mdrabbiislam4364@gmail.com?subject=" +
+      encodeURIComponent("My book quiz result") + "&body=" + encodeURIComponent(msg);
+    body.querySelector(".quiz-restart").addEventListener("click", function(){
+      step = 0; scores = {publish:0,cover:0,marketing:0,video:0,audit:0}; render();
+    });
+  }
+  render();
 })();
 </script>
 </body>
