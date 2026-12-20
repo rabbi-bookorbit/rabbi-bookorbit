@@ -414,6 +414,13 @@ body{top:0!important}
         <option value="en">English</option>
         <option value="bn">বাংলা (Bangla)</option>
         <option value="hi">हिन्दी</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="ar">العربية</option>
+        <option value="no">Norsk</option>
+        <option value="pt">Português</option>
+        <option value="ur">اردو</option>
       </select>
       <div id="google_translate_element" aria-hidden="true"></div>
     </div>
@@ -1602,7 +1609,7 @@ body{top:0!important}
       <a href="https://www.facebook.com/profile.php?id=1216338698238389" target="_blank" rel="noopener noreferrer">Facebook</a>
       <a href="https://www.linkedin.com/in/md-fojle-rabbi-b47b0a3b2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </p>
-    <p class="tag">Use the Language menu at the top to read this site in English, Bangla or Hindi. Translations are automatic, so a few words may not be perfect.</p>
+    <p class="tag">Use the Language menu at the top to read this site in English, Bangla, Hindi, Spanish, French, German, Arabic, Norwegian, Portuguese or Urdu. Translations are automatic, so a few words may not be perfect.</p>
   </div>
 </footer>
 
@@ -2137,7 +2144,7 @@ sel.addEventListener('change',function(){
  location.reload();
 });
 window.googleTranslateElementInit=function(){
- new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,hi',autoDisplay:false},'google_translate_element');
+ new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,hi,es,fr,de,ar,no,pt,ur',autoDisplay:false},'google_translate_element');
 };
 var sc=document.createElement('script');
 sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
