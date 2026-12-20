@@ -260,6 +260,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
 .wa-float{position:fixed;right:1rem;z-index:30;border-radius:999px;background:#1faa55;color:#fff;
   padding:.8rem 1.25rem;font-weight:600;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45);
   bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+/* copy-protection deterrents */
+body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,[contenteditable="true"]{-webkit-user-select:text;-moz-user-select:text;user-select:text}
+img{-webkit-user-drag:none;user-drag:none}
 footer{border-top:1px solid var(--border);background:var(--bg-deep);
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 .foot{padding-top:2rem;padding-bottom:5.5rem;text-align:center}
@@ -1580,6 +1584,7 @@ body{top:0!important}
       <a href="https://www.linkedin.com/in/md-fojle-rabbi-b47b0a3b2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </p>
     <p class="tag">Use the Language menu at the top to read this site in English, Bangla, Hindi, Spanish, French, German, Arabic, Norwegian, Portuguese or Urdu. Translations are automatic, so a few words may not be perfect.</p>
+    <p class="tag">© 2026 Rabbi BookOrbit — Md Fojle Rabbi. All rights reserved. No part of this website, including text, images and designs, may be copied or reused without written permission.</p>
   </div>
 </footer>
 
@@ -2149,6 +2154,29 @@ window.googleTranslateElementInit=function(){
 var sc=document.createElement('script');
 sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
 sc.async=true;document.body.appendChild(sc);
+})();
+</script>
+<script>
+/* Copy-protection deterrents: these discourage casual copying.
+   They cannot fully prevent copying of a public web page. */
+(function(){
+  "use strict";
+  function editable(el){
+    return el && (el.tagName==="INPUT"||el.tagName==="TEXTAREA"||el.tagName==="SELECT"||el.isContentEditable);
+  }
+  document.addEventListener("contextmenu",function(e){e.preventDefault();});
+  document.addEventListener("dragstart",function(e){e.preventDefault();});
+  document.addEventListener("selectstart",function(e){if(!editable(e.target))e.preventDefault();});
+  ["copy","cut"].forEach(function(ev){
+    document.addEventListener(ev,function(e){if(!editable(e.target))e.preventDefault();});
+  });
+  document.addEventListener("keydown",function(e){
+    var k=(e.key||"").toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&["c","x","u","s"].indexOf(k)>-1&&!editable(e.target)){
+      e.preventDefault();
+    }
+  });
+  document.querySelectorAll("img").forEach(function(img){img.setAttribute("draggable","false");});
 })();
 </script>
 </body>
