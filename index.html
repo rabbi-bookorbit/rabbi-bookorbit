@@ -309,6 +309,14 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .pkg-card.featured{border-color:var(--accent)}
 .faq-item{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.25rem;margin-top:1rem}
 .faq-item summary{cursor:pointer;font-weight:700}
+.tips-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
+@media(min-width:760px){.tips-grid{grid-template-columns:repeat(3,1fr)}}
+.tip-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.25rem}
+.tip-card h3{margin:.4rem 0 .6rem}
+.tip-card p,.tip-card li{color:var(--dim)}
+.tip-tag{color:var(--accent-soft);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.tip-card details{margin-top:.8rem}
+.tip-card summary{cursor:pointer;font-weight:700;color:var(--accent-soft)}
 .audit-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
 .quiz-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
 .quiz-progress{color:var(--accent-soft);font-weight:700;margin:0 0 .5rem}
@@ -338,6 +346,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#results">Results</a>
       <a href="#pricing">Pricing</a>
       <a href="#quiz">Quiz</a>
+      <a href="#tips">Tips Blog</a>
       <a href="#faq">FAQ</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
@@ -1140,6 +1149,44 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     <details class="faq-item"><summary>How long does it take?</summary><p>A single task like formatting or a cover is usually quick. A launch campaign in my example package ran 1–2 months. I will tell you the time honestly in your written plan.</p></details>
     <details class="faq-item"><summary>Do I pay for ads separately?</summary><p>Yes. If we run paid ads, the ad spend is separate from my fee and you pay it directly to the platform, so you always see where your money goes.</p></details>
     <details class="faq-item"><summary>What if my budget is small?</summary><p>That is fine. We can start with one small task, or begin with the free written audit above so you know what matters most first.</p></details>
+  </section>
+
+  <section id="tips" class="divider pad">
+    <h2 class="gold-bar">Author tips blog</h2>
+    <p class="lead">Short, honest tips from my daily work with authors. No hype, no promises — just small things you can try this week.</p>
+    <div class="tips-grid">
+      <article class="tip-card reveal">
+        <p class="tip-tag">Tip 1 · Social media</p>
+        <h3>Stop posting only your book link</h3>
+        <p>Most readers scroll past a link from someone they do not know yet. Post the problem your book solves instead, and let readers come to you.</p>
+        <details><summary>Read the full tip</summary>
+          <p>Try this simple shape for your next post: one pain your reader feels, one short story from your book or your life, and one easy question at the end.</p>
+          <p>For example, instead of only sharing the Amazon link, tell readers about the moment that made you write the book, then ask if they have felt the same. When people answer, reply warmly to every comment. The link can go in the comments, or when someone asks for it.</p>
+          <p>Readers buy answers and feelings, not links. Give them a reason to care first.</p>
+        </details>
+      </article>
+      <article class="tip-card reveal">
+        <p class="tip-tag">Tip 2 · Writing posts</p>
+        <h3>Your first line does the heavy work</h3>
+        <p>Your post is probably not boring. Your first line might be. Readers decide in a second or two whether to keep reading.</p>
+        <details><summary>Read the full tip</summary>
+          <p>A strong first line usually has three things: one reader, one secret or pain, and one unfinished question.</p>
+          <p>Weak: <em>My book is now available on Amazon.</em><br>Stronger: <em>She kept the letter hidden for thirty years. What would you have done?</em></p>
+          <p>Write five different first lines for the same post, read them out loud, and keep the one that makes even you want to read the next line.</p>
+        </details>
+      </article>
+      <article class="tip-card reveal">
+        <p class="tip-tag">Tip 3 · New authors</p>
+        <h3>No reviews yet? Post this instead</h3>
+        <p>Every author starts with zero reviews. That does not mean you have nothing to post. You have your story, and that is enough to begin.</p>
+        <details><summary>Read the full tip</summary>
+          <p>Share why you wrote the book. Share a line you love from it and what it means to you. Share what writing it taught you, or a mistake you made on the way.</p>
+          <p>Ask readers one simple question they can answer from their own life. Their answers become a conversation, and conversations are how first readers find you.</p>
+          <p>Reviews come after readers. Readers come after trust. Start with trust.</p>
+        </details>
+      </article>
+    </div>
+    <p class="lead" style="margin-top:1.25rem">Want me to look at your book and tell you which tip fits it first? <a href="https://wa.me/8801346299326?text=Hi%2C%20here%20is%20my%20book%3A%20">Send it on WhatsApp</a> — the first look is free.</p>
   </section>
 
   <section id="about" class="divider pad">
