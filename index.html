@@ -309,11 +309,12 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .pkg-card.featured{border-color:var(--accent)}
 .faq-item{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.25rem;margin-top:1rem}
 .faq-item summary{cursor:pointer;font-weight:700}
-.genre-grid{display:grid;gap:1rem;margin-top:1.5rem;grid-template-columns:repeat(2,1fr)}
-@media(min-width:760px){.genre-grid{grid-template-columns:repeat(4,1fr)}}
-.genre-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.2rem;text-align:center}
-.genre-card h3{margin:.2rem 0 .4rem;font-size:1.05rem}
-.genre-card p{margin:0;color:var(--dim);font-size:.92rem}
+.genre-groups{display:grid;gap:1rem;margin-top:1.5rem}
+@media(min-width:900px){.genre-groups{grid-template-columns:repeat(3,1fr)}}
+.genre-group{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.2rem}
+.genre-group h3{margin:.1rem 0 .9rem;font-size:1.05rem}
+.genre-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.genre-chip{border:1px solid var(--border);border-radius:999px;padding:.45rem .75rem;color:var(--text);font-size:.9rem;line-height:1.25;background:rgba(255,255,255,.03)}
 .genre-note{margin-top:1.2rem;color:var(--dim)}
 .tips-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
 @media(min-width:760px){.tips-grid{grid-template-columns:repeat(3,1fr)}}
@@ -425,19 +426,55 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   <section id="books" class="divider pad">
     <h2 class="gold-bar">Books I work with</h2>
     <p class="lead">I work with all kinds of books. Whatever you have written, we start by understanding your readers — then we help them find it.</p>
-    <div class="genre-grid">
-      <div class="genre-card"><h3>Fiction</h3><p>Stories readers cannot put down.</p></div>
-      <div class="genre-card"><h3>Nonfiction</h3><p>Knowledge, ideas and real life.</p></div>
-      <div class="genre-card"><h3>Memoir &amp; Biography</h3><p>Your life, told with heart.</p></div>
-      <div class="genre-card"><h3>Children's Books</h3><p>Stories for young readers and families.</p></div>
-      <div class="genre-card"><h3>Christian &amp; Faith</h3><p>Books of faith, hope and testimony.</p></div>
-      <div class="genre-card"><h3>Self-Help</h3><p>Books that change everyday life.</p></div>
-      <div class="genre-card"><h3>Business</h3><p>Books for builders and professionals.</p></div>
-      <div class="genre-card"><h3>Romance</h3><p>Love stories readers fall for.</p></div>
-      <div class="genre-card"><h3>Thriller &amp; Mystery</h3><p>Page-turners full of suspense.</p></div>
-      <div class="genre-card"><h3>Poetry</h3><p>Words that stay with the reader.</p></div>
-      <div class="genre-card"><h3>Health &amp; Fitness</h3><p>Body, mind and healthy living.</p></div>
-      <div class="genre-card"><h3>Education &amp; How-To</h3><p>Practical guides people can follow.</p></div>
+    <div class="genre-groups">
+      <div class="genre-group"><h3>Story books</h3><div class="genre-chips">
+        <span class="genre-chip">Literary Fiction</span>
+        <span class="genre-chip">Romance</span>
+        <span class="genre-chip">Thriller</span>
+        <span class="genre-chip">Mystery</span>
+        <span class="genre-chip">Crime</span>
+        <span class="genre-chip">Horror</span>
+        <span class="genre-chip">Science Fiction</span>
+        <span class="genre-chip">Fantasy</span>
+        <span class="genre-chip">Historical Fiction</span>
+        <span class="genre-chip">Adventure</span>
+        <span class="genre-chip">Young Adult</span>
+        <span class="genre-chip">Children's Books</span>
+        <span class="genre-chip">Picture Books</span>
+        <span class="genre-chip">Comics &amp; Graphic Novels</span>
+        <span class="genre-chip">Short Stories</span>
+        <span class="genre-chip">Poetry &amp; Drama</span>
+      </div></div>
+      <div class="genre-group"><h3>Real life &amp; faith</h3><div class="genre-chips">
+        <span class="genre-chip">Memoir</span>
+        <span class="genre-chip">Biography</span>
+        <span class="genre-chip">Autobiography</span>
+        <span class="genre-chip">History</span>
+        <span class="genre-chip">True Crime</span>
+        <span class="genre-chip">Travel</span>
+        <span class="genre-chip">Christian &amp; Faith</span>
+        <span class="genre-chip">Islamic &amp; Spiritual</span>
+        <span class="genre-chip">Philosophy</span>
+        <span class="genre-chip">Psychology</span>
+        <span class="genre-chip">Parenting &amp; Family</span>
+        <span class="genre-chip">Relationships</span>
+      </div></div>
+      <div class="genre-group"><h3>Growth &amp; practical</h3><div class="genre-chips">
+        <span class="genre-chip">Self-Help</span>
+        <span class="genre-chip">Business &amp; Money</span>
+        <span class="genre-chip">Marketing</span>
+        <span class="genre-chip">Health &amp; Fitness</span>
+        <span class="genre-chip">Education</span>
+        <span class="genre-chip">How-To &amp; DIY</span>
+        <span class="genre-chip">Cookbooks</span>
+        <span class="genre-chip">Science &amp; Nature</span>
+        <span class="genre-chip">Technology</span>
+        <span class="genre-chip">Art &amp; Photography</span>
+        <span class="genre-chip">Music</span>
+        <span class="genre-chip">Sports</span>
+        <span class="genre-chip">Humour</span>
+        <span class="genre-chip">Journals &amp; Workbooks</span>
+      </div></div>
     </div>
     <p class="genre-note">Do not see your kind of book here? Send me your book link — if it is a book, I will gladly take a look.</p>
   </section>
