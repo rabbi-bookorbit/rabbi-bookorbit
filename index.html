@@ -355,6 +355,25 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .quiz-mail{border:1px solid var(--accent);color:var(--accent-soft)}
 .quiz-restart{background:none;border:none;color:var(--dim);font:inherit;text-decoration:underline;cursor:pointer;padding:.6rem 0 0}
 @media(prefers-reduced-motion:reduce){.tools-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+
+/* Chat assistant */
+#chat-launcher{position:fixed;right:1rem;bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;border:1px solid var(--accent);background:var(--accent);color:#1a1405;border-radius:999px;padding:.85rem 1.2rem;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+#chat-panel{position:fixed;right:1rem;bottom:calc(4.8rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:61;width:min(24rem,calc(100vw - 2rem));max-height:min(36rem,calc(100dvh - 7rem));display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--accent);border-radius:1.1rem;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+#chat-panel[hidden]{display:none}
+.chat-head{padding:1rem 1.1rem;background:var(--surface-2);border-bottom:1px solid var(--border)}
+.chat-head strong{display:block;font-size:1.05rem}.chat-head span{color:var(--dim);font-size:.85rem;line-height:1.4;display:block;margin-top:.2rem}
+#chat-log{padding:1rem;overflow-y:auto;display:flex;flex-direction:column;gap:.6rem;min-height:10rem}
+.chat-msg{max-width:88%;padding:.7rem .9rem;border-radius:1rem;line-height:1.45;font-size:.95rem;white-space:pre-wrap}
+.chat-msg.bot{background:var(--surface-2);border:1px solid var(--border);align-self:flex-start;border-bottom-left-radius:.25rem}
+.chat-msg.me{background:var(--accent);color:#1a1405;align-self:flex-end;border-bottom-right-radius:.25rem}
+.chat-chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0 1rem .7rem}
+.chat-chip{border:1px solid var(--accent);background:transparent;color:var(--accent-soft);border-radius:999px;padding:.45rem .75rem;font:inherit;font-size:.85rem;cursor:pointer}
+.chat-form{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid var(--border)}
+.chat-form input{flex:1;min-width:0;background:var(--bg-deep);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:.7rem 1rem;font:inherit}
+.chat-form button{background:var(--accent);color:#1a1405;border:none;border-radius:999px;padding:.7rem 1rem;font:inherit;font-weight:800;cursor:pointer}
+.chat-human{display:grid;gap:.5rem;padding:0 .7rem .8rem}
+.chat-human a{text-align:center;text-decoration:none;font-weight:800;border-radius:999px;padding:.75rem}
+.chat-human .wa{background:#1faa55;color:#fff}.chat-human .mail{border:1px solid var(--accent);color:var(--accent-soft)}
 </style>
 </head>
 <body>
@@ -1538,8 +1557,20 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   <button type="button" class="lb-close" id="lb-close">Close ✕</button>
 </div>
 
-<a class="wa-float" href="https://wa.me/8801346299326" target="_blank" rel="noopener noreferrer"
-   aria-label="Chat with Md Fojle Rabbi on WhatsApp">WhatsApp me</a>
+
+<button type="button" id="chat-launcher" aria-expanded="false" aria-controls="chat-panel">💬 Ask assistant</button>
+<div id="chat-panel" hidden role="dialog" aria-label="Rabbi BookOrbit chat assistant">
+  <div class="chat-head"><strong>Rabbi BookOrbit Assistant</strong>
+  <span>Instant answers about services, prices and how we start. I am an automated assistant, not Md Fojle Rabbi himself — for anything personal, I will hand you over to him below.</span></div>
+  <div id="chat-log" aria-live="polite"></div>
+  <div class="chat-chips" id="chat-chips"></div>
+  <form class="chat-form" id="chat-form"><input id="chat-input" type="text" placeholder="Ask about your book…" autocomplete="off" aria-label="Your question"><button type="submit">Send</button></form>
+  <div class="chat-human">
+    <a class="wa" id="chat-wa" target="_blank" rel="noopener noreferrer">Talk to Md Fojle Rabbi on WhatsApp</a>
+    <a class="mail" id="chat-mail">Email Md Fojle Rabbi</a>
+  </div>
+</div>
+
 
 <footer>
   <div class="wrap foot">
@@ -2013,6 +2044,58 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
   }
   [price,rate,copies].forEach(function(el){el.addEventListener("input",calc);});
   calc();
+})();
+</script>
+
+<script>
+(function(){
+"use strict";
+var launcher=document.getElementById("chat-launcher"),panel=document.getElementById("chat-panel"),
+log=document.getElementById("chat-log"),form=document.getElementById("chat-form"),
+input=document.getElementById("chat-input"),chips=document.getElementById("chat-chips"),
+wa=document.getElementById("chat-wa"),mail=document.getElementById("chat-mail"),history=[],opened=false;
+function summary(){
+ var qs=history.slice(-4).join(" | ");
+ return "Hi Md Fojle Rabbi, I was chatting with the assistant on your website."+(qs?" My questions: "+qs:"")+" Here is my book: ";
+}
+function links(){var m=summary();
+ wa.href="https://wa.me/8801346299326?text="+encodeURIComponent(m);
+ mail.href="mailto:mdrabbiislam4364@gmail.com?subject="+encodeURIComponent("Question about my book")+"&body="+encodeURIComponent(m);}
+function add(text,who){var d=document.createElement("div");d.className="chat-msg "+who;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;}
+var rules=[
+ [/service|what do you do|offer|help with/i,"Services include book cover design, editing, formatting, Amazon KDP publishing, book videos, custom author and book songs, audiobooks, keyword research, author websites, and book marketing campaigns. Which part does your book need first?"],
+ [/price|cost|charge|fee|package|how much/i,"One real example on this site: formatting and Amazon KDP setup $100, plus 1–2 months of launch campaign management $200 — $300 in total. Other work is a custom quote, confirmed in writing before anything starts. Ad spend, if we run ads, is separate and paid by you directly to the platform."],
+ [/cover/i,"Yes — professional book cover design is one of the main services, and you can see real covers in the Book Covers section on this page. Send your book link and genre, and Md Fojle Rabbi will quote in writing."],
+ [/format|kdp|publish|amazon/i,"Formatting and Amazon KDP setup is $100 in the example package on this site. That means a clean, professional inside for your book and proper publishing so readers can buy it."],
+ [/video|song|audiobook|music/i,"Yes — book videos, custom songs about the author and their book, and audiobooks are offered. Real book videos are shown in the Book Videos section. Tell us about your book and you will get a written quote."],
+ [/market|promot|advertis|ads|sell|sales|reader/i,"Book marketing and launch campaigns are offered — the example package includes 1–2 months of launch campaign management for $200. Honestly: nobody can guarantee sales or rankings, and you should be careful with anyone who promises that. The work is honest promotion, clear updates, and helping more readers discover your book."],
+ [/audit|free|check my book|review my/i,"There is a free written book audit. Send your book link on WhatsApp or email, and you will get honest first thoughts in writing on your cover, title, description, keywords and Amazon page — no call needed, no pressure."],
+ [/start|begin|how do we|process|next step/i,"Starting is simple: 1) Send your book link. 2) You get first thoughts and a written plan. 3) You approve it first — nothing starts without your say-so. 4) Work begins with clear updates. Use the WhatsApp or email button below and your questions here will be included."],
+ [/how long|time|when|duration/i,"A single task like formatting or a cover is usually quick. A launch campaign in the example package ran 1–2 months. The exact time is told honestly in your written plan before you approve anything."],
+ [/genre|fiction|nonfiction|memoir|children|romance|thriller|poetry|christian|faith/i,"All kinds of books are welcome — fiction, nonfiction, memoir, children's books, Christian and faith, romance, thriller, poetry, self-help, business and many more. There is a full list in the Books section on this page."],
+ [/website|author site/i,"Author websites are offered too, so readers have one clear place to find you and your books. Send your book link for a written quote."],
+ [/edit|proofread/i,"Editing and error fixing are offered, so your book reads clean and professional before publishing or promotion. Send a sample or your book link for a written quote."],
+ [/guarantee|bestseller|rank/i,"No sales or ranking guarantee is made — honestly, nobody can promise that. What is promised is honest work, clear updates, and a real plan to help readers discover your book."],
+ [/human|real person|talk to|contact|whatsapp|email|call/i,"Of course — use the green WhatsApp button or the email button below. Your questions from this chat are added automatically, so Md Fojle Rabbi can reply to you personally in writing."],
+ [/hello|hi\b|hey|salam/i,"Hello, and welcome to Rabbi BookOrbit. Ask me about services, prices, or how to start — or tap a topic below. What is your book about?"],
+ [/thank/i,"You are very welcome. If you would like, send your book link using the WhatsApp button below and get a free written first look."]
+];
+function reply(q){
+ for(var i=0;i<rules.length;i++){if(rules[i][0].test(q))return rules[i][1];}
+ return "That one is better answered by Md Fojle Rabbi himself, so you get a real answer about your book. Tap the WhatsApp or email button below — your question is already added to the message, just add your book link.";
+}
+["What are your prices?","What services do you offer?","How do we start?","Free book audit"].forEach(function(label){
+ var b=document.createElement("button");b.type="button";b.className="chat-chip";b.textContent=label;
+ b.addEventListener("click",function(){ask(label);});chips.appendChild(b);});
+function ask(q){q=(q||"").trim();if(!q)return;add(q,"me");history.push(q);links();
+ setTimeout(function(){add(reply(q),"bot");},250);}
+form.addEventListener("submit",function(e){e.preventDefault();ask(input.value);input.value="";input.focus();});
+launcher.addEventListener("click",function(){
+ var show=panel.hidden;panel.hidden=!show;launcher.setAttribute("aria-expanded",show?"true":"false");
+ launcher.textContent=show?"✕ Close chat":"💬 Ask assistant";
+ if(show&&!opened){opened=true;add("Hello! I am the Rabbi BookOrbit assistant. I can answer instantly about services, prices and how we start. What would you like to know about your book?","bot");}
+ if(show)input.focus();});
+links();
 })();
 </script>
 </body>
