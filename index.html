@@ -374,6 +374,17 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .chat-human{display:grid;gap:.5rem;padding:0 .7rem .8rem}
 .chat-human a{text-align:center;text-decoration:none;font-weight:800;border-radius:999px;padding:.75rem}
 .chat-human .wa{background:#1faa55;color:#fff}.chat-human .mail{border:1px solid var(--accent);color:var(--accent-soft)}
+
+/* Language selector (Google Translate) */
+.langbox{display:flex;align-items:center;gap:.4rem}
+.langbox label{font-size:.85rem;color:var(--dim);white-space:nowrap}
+#language-select{min-height:44px;max-width:11rem;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);padding:.45rem .7rem;font-size:.95rem}
+#google_translate_element{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.goog-te-banner-frame.skiptranslate{display:none!important}
+body{top:0!important}
+.goog-tooltip,.goog-tooltip:hover{display:none!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+@media(max-width:640px){.langbox{order:3;width:100%}.langbox select{flex:1;max-width:none}}
 </style>
 </head>
 <body>
@@ -397,6 +408,15 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="langbox notranslate">
+      <label for="language-select">🌐 Language</label>
+      <select id="language-select" aria-label="Choose website language">
+        <option value="en">English</option>
+        <option value="bn">বাংলা (Bangla)</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+      <div id="google_translate_element" aria-hidden="true"></div>
+    </div>
   </div>
 </header>
 
@@ -1582,6 +1602,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="https://www.facebook.com/profile.php?id=1216338698238389" target="_blank" rel="noopener noreferrer">Facebook</a>
       <a href="https://www.linkedin.com/in/md-fojle-rabbi-b47b0a3b2" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </p>
+    <p class="tag">Use the Language menu at the top to read this site in English, Bangla or Hindi. Translations are automatic, so a few words may not be perfect.</p>
   </div>
 </footer>
 
@@ -2096,6 +2117,31 @@ launcher.addEventListener("click",function(){
  if(show&&!opened){opened=true;add("Hello! I am the Rabbi BookOrbit assistant. I can answer instantly about services, prices and how we start. What would you like to know about your book?","bot");}
  if(show)input.focus();});
 links();
+})();
+</script>
+
+<script>
+(function(){
+var sel=document.getElementById('language-select');if(!sel)return;
+function cookieLang(){var m=document.cookie.match(/(?:^|; )googtrans=\/en\/([^;]+)/);return m?decodeURIComponent(m[1]):'en';}
+sel.value=cookieLang();
+function setCookie(v){
+ var host=location.hostname;
+ document.cookie='googtrans='+v+';path=/;max-age=31536000';
+ if(host.indexOf('.')>-1)document.cookie='googtrans='+v+';path=/;domain=.'+host+';max-age=31536000';
+}
+sel.addEventListener('change',function(){
+ var lang=sel.value;
+ if(lang==='en'){setCookie('/en/en');}
+ else{setCookie('/en/'+lang);}
+ location.reload();
+});
+window.googleTranslateElementInit=function(){
+ new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,bn,hi',autoDisplay:false},'google_translate_element');
+};
+var sc=document.createElement('script');
+sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+sc.async=true;document.body.appendChild(sc);
 })();
 </script>
 </body>
