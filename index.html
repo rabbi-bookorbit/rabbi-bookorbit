@@ -299,6 +299,16 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .price-card p{color:var(--dim);margin:.4rem 0}
 #back-top{position:fixed;left:1rem;bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;width:2.9rem;height:2.9rem;border-radius:999px;border:1px solid var(--accent);background:var(--surface-2);color:var(--accent-soft);font-size:1.25rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
 #back-top.show{opacity:1;pointer-events:auto}
+
+.steps-grid,.pkg-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
+@media(min-width:760px){.steps-grid{grid-template-columns:repeat(4,1fr)}.pkg-grid{grid-template-columns:repeat(3,1fr)}}
+.step-card,.pkg-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.4rem}
+.step-num{font-family:Georgia,serif;font-size:2rem;font-weight:700;color:var(--accent-soft)}
+.step-card p,.pkg-card p,.faq-item p{color:var(--dim)}
+.pkg-card.featured{border-color:var(--accent)}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.1rem 1.25rem;margin-top:1rem}
+.faq-item summary{cursor:pointer;font-weight:700}
+.audit-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
 @media(prefers-reduced-motion:reduce){.tools-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
@@ -313,6 +323,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#work">My Work</a>
       <a href="#results">Results</a>
       <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
@@ -1054,6 +1065,47 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
           <p class="price-amt">$300</p><p>For one author with two books in this example. Your quote depends on your book and goals.</p>
           <p><a href="https://wa.me/8801346299326">Ask on WhatsApp</a> · <a href="mailto:mdrabbiislam4364@gmail.com">Email me</a></p></div>
       </div>
+  </section>
+
+
+  <section id="how" class="divider pad">
+    <h2 class="gold-bar">How it works</h2>
+    <p class="lead">Simple, honest, and in writing — so you always know what is happening with your book.</p>
+    <div class="steps-grid">
+      <div class="step-card reveal"><div class="step-num">1</div><h3>Send your book</h3><p>Share your book link or files and tell me your goal and where you feel stuck.</p></div>
+      <div class="step-card reveal"><div class="step-num">2</div><h3>Written plan</h3><p>I reply in writing with what I would do for your book, the time it needs, and a clear quote.</p></div>
+      <div class="step-card reveal"><div class="step-num">3</div><h3>You approve</h3><p>Nothing starts until you are happy with the plan. We can start small and grow from there.</p></div>
+      <div class="step-card reveal"><div class="step-num">4</div><h3>Work &amp; reports</h3><p>I do the work and send you regular updates, so you can see progress with your own eyes.</p></div>
+    </div>
+  </section>
+
+  <section id="audit" class="divider pad">
+    <h2 class="gold-bar">Free written book audit</h2>
+    <div class="audit-box reveal">
+      <p class="lead">Not sure why your book is not reaching readers? Send me your book link and I will look at your cover, title, description, keywords and Amazon page, then reply in writing with honest first thoughts — free, and with no pressure to buy anything.</p>
+      <p><a href="https://wa.me/8801346299326?text=Hi%2C%20please%20audit%20my%20book%3A%20">Ask for my free audit on WhatsApp</a> · <a href="mailto:mdrabbiislam4364@gmail.com?subject=Free%20book%20audit">Email my book link</a></p>
+    </div>
+  </section>
+
+  <section id="packages" class="divider pad">
+    <h2 class="gold-bar">Ways we can work together</h2>
+    <p class="lead">Start where you are comfortable. Every quote is custom to your book — the prices below are from one real example package.</p>
+    <div class="pkg-grid">
+      <div class="pkg-card reveal"><h3>Small start</h3><p>One focused task first — for example a cover, formatting, a book video or keyword research. Custom quote, no long commitment.</p></div>
+      <div class="pkg-card featured reveal"><h3>Example package</h3><p class="price-amt">$300</p><p>Formatting &amp; Amazon KDP setup ($100) plus 1–2 months of launch campaign management ($200), from the example above.</p></div>
+      <div class="pkg-card reveal"><h3>Full support</h3><p>Publishing, promotion, ads, videos and an author website together, planned around your book and budget. Custom quote.</p></div>
+    </div>
+    <p class="lead" style="margin-top:1rem">Ad spend, if we run ads, is separate from my fee and is paid by you directly to the platform.</p>
+  </section>
+
+  <section id="faq" class="divider pad">
+    <h2 class="gold-bar">Questions authors ask me</h2>
+    <details class="faq-item"><summary>How much does it cost?</summary><p>It depends on your book and what it needs. One real example: formatting and KDP setup $100, plus 1–2 months of launch campaign management $200 — $300 in total. Send me your book and I will give you a custom quote in writing before anything starts.</p></details>
+    <details class="faq-item"><summary>Can you guarantee sales or rankings?</summary><p>No — and please be careful with anyone who promises that. Nobody can guarantee sales. What I can promise is honest work, clear updates, and a real plan to help more readers discover your book.</p></details>
+    <details class="faq-item"><summary>How do we start?</summary><p>Send me your book link on WhatsApp or email. I will reply in writing with first thoughts and a plan. You approve it first — nothing starts without your say-so.</p></details>
+    <details class="faq-item"><summary>How long does it take?</summary><p>A single task like formatting or a cover is usually quick. A launch campaign in my example package ran 1–2 months. I will tell you the time honestly in your written plan.</p></details>
+    <details class="faq-item"><summary>Do I pay for ads separately?</summary><p>Yes. If we run paid ads, the ad spend is separate from my fee and you pay it directly to the platform, so you always see where your money goes.</p></details>
+    <details class="faq-item"><summary>What if my budget is small?</summary><p>That is fine. We can start with one small task, or begin with the free written audit above so you know what matters most first.</p></details>
   </section>
 
   <section id="about" class="divider pad">
