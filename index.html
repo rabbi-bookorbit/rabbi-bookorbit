@@ -345,6 +345,17 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .tip-card details{margin-top:.8rem}
 .tip-card summary{cursor:pointer;font-weight:700;color:var(--accent-soft)}
 .audit-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.report-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.report-head{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:1rem;margin-bottom:1rem}
+.report-head p{margin:.2rem 0;color:var(--dim)}
+.sample-badge{display:inline-block;border:1px solid var(--accent);color:var(--accent-soft);border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.report-rows{display:grid;gap:1rem}
+@media(min-width:760px){.report-rows{grid-template-columns:repeat(2,1fr)}}
+.report-row{border:1px solid var(--border);border-radius:.85rem;padding:1.1rem 1.2rem}
+.report-row h3{margin:.1rem 0 .5rem}
+.report-row p,.report-row li{color:var(--dim)}
+.report-row ul{margin:.4rem 0 0;padding-left:1.15rem}
+.report-note{margin-top:1.2rem;color:var(--dim)}
 .quiz-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
 .quiz-progress{color:var(--accent-soft);font-weight:700;margin:0 0 .5rem}
 .quiz-q{font-size:1.35rem;line-height:1.35;margin:.2rem 0 1.1rem}
@@ -1274,6 +1285,46 @@ body{top:0!important}
     </div>
   </section>
 
+  <section id="sample-report" class="divider pad">
+    <h2 class="gold-bar">Sample weekly report</h2>
+    <p class="lead">This is a sample only — it shows the format of the weekly update you receive when we work together. It is not a real client report, and it has no invented numbers or results.</p>
+    <div class="report-box reveal">
+      <div class="report-head">
+        <div><span class="sample-badge">Sample — not a real client</span>
+        <p><strong>Book:</strong> [Your book title] &nbsp;·&nbsp; <strong>Week:</strong> [Start date – end date]</p></div>
+        <p>Sent to you in writing, every week</p>
+      </div>
+      <div class="report-rows">
+        <div class="report-row"><h3>1. What I did this week</h3>
+          <ul>
+            <li>Posts published for your book, with links so you can see each one</li>
+            <li>Any video, mockup, cover or page work finished this week</li>
+            <li>Keywords, categories or book-page details checked or fixed</li>
+          </ul></div>
+        <div class="report-row"><h3>2. What readers did</h3>
+          <ul>
+            <li>Reach, clicks, comments and messages — copied from the platform</li>
+            <li>Page reads or orders, only if your Amazon dashboard shows them</li>
+            <li>Written as: [number from your own dashboard] — never guessed</li>
+          </ul></div>
+        <div class="report-row"><h3>3. What I learned</h3>
+          <ul>
+            <li>Which post or first line readers responded to most</li>
+            <li>What did not work, said honestly</li>
+            <li>What I will change because of it</li>
+          </ul></div>
+        <div class="report-row"><h3>4. Next week&rsquo;s plan</h3>
+          <ul>
+            <li>The next posts or work I will do for your book</li>
+            <li>One small test we will try, and why</li>
+            <li>Anything I need from you — or &ldquo;nothing this week&rdquo;</li>
+          </ul></div>
+      </div>
+      <p class="report-note">In your real report, every number comes from your own Amazon or ad dashboard, with a screenshot where possible. If a platform does not show something, I write &ldquo;not shown&rdquo; instead of making a number up. No report can promise sales — it shows the work, the real response, and the next step.</p>
+      <p><a href="https://wa.me/8801346299326?text=Hi%2C%20I%20saw%20the%20sample%20weekly%20report.%20Here%20is%20my%20book%3A%20">Ask about working together on WhatsApp</a></p>
+    </div>
+  </section>
+
   <section id="audit" class="divider pad">
     <h2 class="gold-bar">Free written book audit</h2>
     <div class="audit-box reveal">
@@ -2080,6 +2131,13 @@ var BN={
 "Example package & pricing":"উদাহরণ প্যাকেজ ও দাম","How it works":"যেভাবে কাজ হয়",
 "Send your book":"আপনার বই পাঠান","Written plan":"লিখিত পরিকল্পনা",
 "You approve":"আপনি অনুমোদন দেবেন","Work & reports":"কাজ ও রিপোর্ট",
+"Sample weekly report":"নমুনা সাপ্তাহিক রিপোর্ট",
+"Sample — not a real client":"নমুনা — আসল ক্লায়েন্ট নয়",
+"Sent to you in writing, every week":"প্রতি সপ্তাহে লিখিতভাবে পাঠানো হয়",
+"1. What I did this week":"১. এই সপ্তাহে আমি যা করেছি",
+"2. What readers did":"২. পাঠকরা যা করেছেন",
+"3. What I learned":"৩. আমি যা শিখেছি",
+"4. Next week’s plan":"৪. আগামী সপ্তাহের পরিকল্পনা",
 "Free written book audit":"ফ্রি লিখিত বই অডিট",
 "Which help does your book need first?":"আপনার বইয়ের আগে কোন সাহায্য দরকার?",
 "Ways we can work together":"যেভাবে একসঙ্গে কাজ করতে পারি","Small start":"ছোট শুরু",
