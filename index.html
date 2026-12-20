@@ -269,6 +269,22 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .foot .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.25rem;margin-top:.75rem;font-size:.9rem}
 .foot .links a{padding:.5rem 0;color:var(--accent-soft);text-decoration:none}
 .foot .links a:hover{text-decoration:underline;text-underline-offset:4px}
+.story-grid{display:grid;gap:1.25rem;margin-top:1.5rem}
+@media(min-width:760px){.story-grid{grid-template-columns:repeat(3,1fr)}}
+.story-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.25rem}
+.story-card h3{margin:.4rem 0 .6rem}.story-card p{color:var(--dim)}
+.calc-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.calc-grid{display:grid;gap:1rem}
+@media(min-width:760px){.calc-grid{grid-template-columns:repeat(3,1fr)}}
+.calc-field label{display:block;font-weight:700;margin-bottom:.45rem}
+.calc-field input{width:100%;box-sizing:border-box;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:.8rem;padding:.95rem 1rem;font:inherit;font-size:1.05rem}
+.calc-field input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.calc-out{display:grid;gap:1rem;margin-top:1.4rem}
+@media(min-width:760px){.calc-out{grid-template-columns:repeat(2,1fr)}}
+.calc-result{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:1rem;padding:1.2rem}
+.calc-result .lbl{margin:0;color:var(--dim);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+.calc-result .amt{font-family:Georgia,serif;font-size:2rem;font-weight:700;color:var(--accent-soft);margin:.3rem 0 0}
+.calc-note{color:var(--dim);margin-top:1.2rem}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .live-dot{animation:none}
@@ -352,7 +368,9 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       <a href="#now">Current Work</a>
       <a href="#work">My Work</a>
       <a href="#results">Results</a>
+      <a href="#stories">Stories</a>
       <a href="#pricing">Pricing</a>
+      <a href="#calculator">Royalty Calculator</a>
       <a href="#quiz">Quiz</a>
       <a href="#tips">Tips Blog</a>
       <a href="#faq">FAQ</a>
@@ -1150,6 +1168,21 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       </div>
   </section>
 
+
+  <section id="stories" class="divider pad">
+    <h2 class="gold-bar">Work stories</h2>
+    <p class="lead">Short stories from real work already shown on this page. I only write what the proof above shows — no invented sales, no invented results.</p>
+    <div class="story-grid">
+      <article class="story-card reveal"><p class="tip-tag">Book video · Cover · Mockups</p><h3>JJ's Journey: Are You OK?</h3><p>For Tiffany James, this page shows a book video, the book cover, and mockups together, so readers can meet the book in more than one place. Her review is also published in the Reviews section below.</p></article>
+      <article class="story-card reveal"><p class="tip-tag">Four book videos</p><h3>Dr. Roosevelt Murphy Jr.</h3><p>Four of his books have videos on this page, including <em>From the Battlefield to Pulpit</em> and <em>God Turns Wounds into Wisdom and Pain into Purpose</em>. One author, several books, one clear message for each book.</p></article>
+      <article class="story-card reveal"><p class="tip-tag">Book video · Mockup</p><h3>Don't Lobotomize the Horse</h3><p>Elisabeth Johansen's book is shown here with a promo video and a mockup. The title is unusual, so the video gives readers a reason to stop, look, and ask what the book is about.</p></article>
+      <article class="story-card reveal"><p class="tip-tag">Book video</p><h3>From Tragic Childhood to Adventures and Beyond</h3><p>Michael Creagh's life story has a book video on this page. For a memoir like this, readers first need to feel the journey — the video is there to open that door.</p></article>
+      <article class="story-card reveal"><p class="tip-tag">Completed · December 2026</p><h3>Treasury of Scriptures</h3><p>Front and back cover mockups were made for this book and are shown in Book Mockups above. The work is listed under Completed work, with its start and finish month.</p></article>
+      <article class="story-card reveal"><p class="tip-tag">Running now · December 2026</p><h3>Oh, Winnie! You're Mad?</h3><p>Book mockup and promotion work for William (Bill) Philpott is running now. The mockup is already in Book Mockups above, and the work stays listed under Current Work while it continues.</p></article>
+    </div>
+    <p class="genre-note">Want your book here one day? Send me your book link and tell me where you feel stuck.</p>
+  </section>
+
   <section id="pricing" class="divider pad">
       <h2 class="gold-bar">Example package &amp; pricing</h2>
       <p class="lead">Every book is different, so this is one real example — not a fixed price list. Tell me about your book and I'll give you a custom quote.</p>
@@ -1164,6 +1197,24 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
       </div>
   </section>
 
+
+
+  <section id="calculator" class="divider pad">
+    <h2 class="gold-bar">Royalty calculator</h2>
+    <p class="lead">A simple estimate of what you could earn from your book. Put in your book price, your royalty percentage, and how many copies you hope to sell.</p>
+    <div class="calc-box reveal">
+      <div class="calc-grid">
+        <div class="calc-field"><label for="calc-price">Book price (USD)</label><input id="calc-price" type="number" min="0" step="0.01" value="9.99" inputmode="decimal"></div>
+        <div class="calc-field"><label for="calc-rate">Royalty (%)</label><input id="calc-rate" type="number" min="0" max="100" step="1" value="70" inputmode="decimal"></div>
+        <div class="calc-field"><label for="calc-copies">Copies sold</label><input id="calc-copies" type="number" min="0" step="1" value="100" inputmode="numeric"></div>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <div class="calc-result"><p class="lbl">You earn per copy</p><p class="amt" id="calc-per">$6.99</p></div>
+        <div class="calc-result"><p class="lbl">Estimated total earnings</p><p class="amt" id="calc-total">$699.30</p></div>
+      </div>
+      <p class="calc-note">This is only an estimate to help you plan. Your real royalty can be different because of printing costs, delivery fees, taxes, refunds, page reads, and the rules of Amazon KDP or your publishing platform. It is not a promise of sales or income.</p>
+    </div>
+  </section>
 
   <section id="how" class="divider pad">
     <h2 class="gold-bar">How it works</h2>
@@ -1927,6 +1978,25 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
     });
   }
   render();
+})();
+</script>
+
+<script>
+(function(){
+  var price=document.getElementById("calc-price"),rate=document.getElementById("calc-rate"),copies=document.getElementById("calc-copies");
+  var per=document.getElementById("calc-per"),total=document.getElementById("calc-total");
+  if(!price||!rate||!copies||!per||!total)return;
+  function money(n){return "$"+n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var p=Math.max(0,parseFloat(price.value)||0);
+    var r=Math.min(100,Math.max(0,parseFloat(rate.value)||0));
+    var c=Math.max(0,parseFloat(copies.value)||0);
+    var each=p*r/100;
+    per.textContent=money(each);
+    total.textContent=money(each*c);
+  }
+  [price,rate,copies].forEach(function(el){el.addEventListener("input",calc);});
+  calc();
 })();
 </script>
 </body>
