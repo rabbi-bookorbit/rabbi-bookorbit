@@ -374,7 +374,7 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 /* Meeting booking */
 .meeting-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
 .meeting-types{display:grid;gap:.75rem;margin-top:1rem}
-@media(min-width:640px){.meeting-types{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:760px){.meeting-types{grid-template-columns:repeat(3,1fr)}}
 .meeting-type{position:relative}
 .meeting-type input{position:absolute;opacity:0;inset:0;cursor:pointer}
 .meeting-type span{display:block;border:1px solid var(--border);border-radius:.9rem;padding:1rem 1.1rem;background:rgba(255,255,255,.03);min-height:3.4rem}
@@ -1600,7 +1600,7 @@ body{top:0!important}
 
   <section id="meeting" class="divider pad">
     <h2 class="gold-bar">Book a meeting with me</h2>
-    <p class="lead">Want to talk about your book first? Choose a written chat or a video meeting, pick a date and time that suits you, and send your request on WhatsApp or by email. I will reply to confirm.</p>
+    <p class="lead">Want to talk about your book first? Choose a written chat, an audio meeting, or a video meeting, pick a date and time that suits you, and send your request on WhatsApp or by email. I will reply to confirm.</p>
     <form class="meeting-box reveal" id="meeting-form">
       <h3 style="margin:0;font-family:Georgia,serif;font-size:1.5rem">Request a 30-minute meeting</h3>
       <p class="hint" style="color:var(--dim);margin:.35rem 0 0">Free first conversation about your book. No pressure, and nothing starts without your approval.</p>
@@ -1609,6 +1609,10 @@ body{top:0!important}
         <label class="meeting-type">
           <input type="radio" name="m-type" value="Written chat meeting" checked>
           <span><strong>✍️ Written chat</strong><small>We talk in writing on WhatsApp or email, at the time you choose. Best if you like everything written down.</small></span>
+        </label>
+        <label class="meeting-type">
+          <input type="radio" name="m-type" value="Audio meeting">
+          <span><strong>🎙️ Audio meeting</strong><small>We talk by voice on an audio call, without video. I will send the meeting link when I confirm.</small></span>
         </label>
         <label class="meeting-type">
           <input type="radio" name="m-type" value="Video meeting">
