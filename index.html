@@ -371,6 +371,21 @@ footer{border-top:1px solid var(--border);background:var(--bg-deep);
 .quiz-restart{background:none;border:none;color:var(--dim);font:inherit;text-decoration:underline;cursor:pointer;padding:.6rem 0 0}
 @media(prefers-reduced-motion:reduce){.tools-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 
+/* Meeting booking */
+.meeting-box{background:var(--surface);border:1px solid var(--accent);border-radius:1rem;padding:1.6rem;margin-top:1.5rem}
+.meeting-types{display:grid;gap:.75rem;margin-top:1rem}
+@media(min-width:640px){.meeting-types{grid-template-columns:repeat(2,1fr)}}
+.meeting-type{position:relative}
+.meeting-type input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.meeting-type span{display:block;border:1px solid var(--border);border-radius:.9rem;padding:1rem 1.1rem;background:rgba(255,255,255,.03);min-height:3.4rem}
+.meeting-type strong{display:block;font-size:1.05rem;color:var(--text)}
+.meeting-type small{display:block;margin-top:.25rem;color:var(--dim);font-size:.9rem;line-height:1.45}
+.meeting-type input:checked+span{border-color:var(--accent);background:rgba(212,175,55,.10)}
+.meeting-type input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.meeting-note{color:var(--dim);margin-top:1rem}
+.meeting-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+@media(max-width:640px){.meeting-box{padding:1.25rem}.meeting-actions .btn{flex:1;text-align:center}}
+
 /* Language selector (Google Translate) */
 .langbox{display:flex;align-items:center;gap:.4rem}
 .langbox label{font-size:.85rem;color:var(--dim);white-space:nowrap}
@@ -402,6 +417,7 @@ body{top:0!important}
       <a href="#faq">FAQ</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
+      <a href="#meeting">Book a Meeting</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="langbox notranslate">
@@ -444,6 +460,7 @@ body{top:0!important}
       </a>
       <div class="ctas">
         <a class="btn btn-gold" href="#contact">Message me about your book</a>
+        <a class="btn btn-line" href="#meeting">Book a meeting</a>
         <a class="btn btn-line" href="#reviews">Read client reviews</a>
       </div>
       <dl class="stats">
@@ -1581,6 +1598,61 @@ body{top:0!important}
     </form>
   </section>
 
+  <section id="meeting" class="divider pad">
+    <h2 class="gold-bar">Book a meeting with me</h2>
+    <p class="lead">Want to talk about your book first? Choose a written chat or a video meeting, pick a date and time that suits you, and send your request on WhatsApp or by email. I will reply to confirm.</p>
+    <form class="meeting-box reveal" id="meeting-form">
+      <h3 style="margin:0;font-family:Georgia,serif;font-size:1.5rem">Request a 30-minute meeting</h3>
+      <p class="hint" style="color:var(--dim);margin:.35rem 0 0">Free first conversation about your book. No pressure, and nothing starts without your approval.</p>
+
+      <div class="meeting-types" role="radiogroup" aria-label="Meeting type">
+        <label class="meeting-type">
+          <input type="radio" name="m-type" value="Written chat meeting" checked>
+          <span><strong>✍️ Written chat</strong><small>We talk in writing on WhatsApp or email, at the time you choose. Best if you like everything written down.</small></span>
+        </label>
+        <label class="meeting-type">
+          <input type="radio" name="m-type" value="Video meeting">
+          <span><strong>🎥 Video meeting</strong><small>We meet face to face on a video call. I will send the meeting link when I confirm.</small></span>
+        </label>
+      </div>
+
+      <div class="fgrid">
+        <div>
+          <label for="m-date">Preferred date *</label>
+          <input id="m-date" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="m-time">Preferred time *</label>
+          <input id="m-time" name="time" type="time" required>
+        </div>
+        <div>
+          <label for="m-name">Your name *</label>
+          <input id="m-name" name="name" autocomplete="name" placeholder="Your name">
+        </div>
+        <div>
+          <label for="m-email">Your email *</label>
+          <input id="m-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="full">
+          <label for="m-book">Your book title</label>
+          <input id="m-book" name="book" placeholder="Book title (or working title)">
+        </div>
+        <div class="full">
+          <label for="m-note">What would you like to discuss?</label>
+          <textarea id="m-note" name="note" rows="3" placeholder="For example: my book is published but readers are not finding it…"></textarea>
+        </div>
+      </div>
+      <p class="meeting-note" id="m-tz"></p>
+      <p class="form-err" id="m-error" role="alert" hidden></p>
+      <div class="meeting-actions">
+        <button type="submit" class="btn btn-gold" data-mvia="whatsapp">Send request on WhatsApp</button>
+        <button type="submit" class="btn btn-line" data-mvia="email">Send request by email</button>
+      </div>
+      <p class="meeting-note">Your meeting is confirmed only when I reply. If your chosen time falls in my prayer time or another meeting, I will suggest the closest time instead.</p>
+      <noscript><p class="meeting-note">Please enable JavaScript to use this form, or message me on <a href="https://wa.me/8801346299326">WhatsApp</a> with your preferred date and time.</p></noscript>
+    </form>
+  </section>
+
   <section id="contact" class="divider pad">
     <h2 class="gold-bar">Let's talk about your book</h2>
     <p class="lead">Tell me about your book — where it is now, and where you want it to go. No hard sell, just an honest conversation.</p>
@@ -1900,6 +1972,63 @@ body{top:0!important}
       openExternal("https://wa.me/8801346299326?text=" + encodeURIComponent(text));
     }
   });
+
+
+  var mVia = "whatsapp";
+  var meetingForm = document.getElementById("meeting-form");
+  if (meetingForm) {
+    var tzName = "";
+    try { tzName = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+    var tzEl = document.getElementById("m-tz");
+    if (tzEl) tzEl.textContent = tzName ? ("Times are in your timezone: " + tzName + ". I am in Bangladesh (Asia/Dhaka) and will confirm in your time.") : "I am in Bangladesh (Asia/Dhaka) and will confirm the time with you.";
+    var dateInput = document.getElementById("m-date");
+    var today = new Date();
+    var pad2 = function(n){ return (n < 10 ? "0" : "") + n; };
+    dateInput.min = today.getFullYear() + "-" + pad2(today.getMonth() + 1) + "-" + pad2(today.getDate());
+    meetingForm.addEventListener("click", function(e){
+      var b = e.target.closest("[data-mvia]");
+      if (b) mVia = b.getAttribute("data-mvia");
+    });
+    meetingForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var typeEl = meetingForm.querySelector('input[name="m-type"]:checked');
+      var type = typeEl ? typeEl.value : "Written chat meeting";
+      var dateVal = dateInput.value;
+      var timeVal = document.getElementById("m-time").value;
+      var name = document.getElementById("m-name").value.trim();
+      var email = document.getElementById("m-email").value.trim();
+      var book = document.getElementById("m-book").value.trim();
+      var note = document.getElementById("m-note").value.trim();
+      var err = document.getElementById("m-error");
+      function fail(msg){ err.textContent = msg; err.hidden = false; }
+      if (!name) return fail("Please add your name.");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("Please add a valid email so I can reply and confirm.");
+      if (!dateVal || !timeVal) return fail("Please choose a date and time for the meeting.");
+      var when = new Date(dateVal + "T" + timeVal);
+      if (isNaN(when.getTime()) || when.getTime() < Date.now() - 60000) return fail("Please choose a future date and time.");
+      err.hidden = true;
+      var niceDate = when.toLocaleDateString(undefined, {weekday:"long", year:"numeric", month:"long", day:"numeric"});
+      var niceTime = when.toLocaleTimeString(undefined, {hour:"numeric", minute:"2-digit"});
+      var lines = ["Hello Rabbi, I would like to book a meeting with you.", "",
+        "Meeting type: " + type,
+        "Preferred date: " + niceDate,
+        "Preferred time: " + niceTime + (tzName ? " (" + tzName + ")" : ""),
+        "Duration: 30 minutes", "",
+        "My name: " + name,
+        "My email: " + email];
+      if (book) lines.push("My book: " + book);
+      if (note) lines.push("", "I would like to discuss: " + note);
+      lines.push("", "Please confirm if this time works for you, or suggest another time. Thank you!");
+      var text = lines.join("\n");
+      if (mVia === "email") {
+        openExternal("mailto:mdrabbiislam4364@gmail.com?subject=" +
+          encodeURIComponent("Meeting request" + (book ? " about " + book : "") + " - " + niceDate) +
+          "&body=" + encodeURIComponent(text));
+      } else {
+        openExternal("https://wa.me/8801346299326?text=" + encodeURIComponent(text));
+      }
+    });
+  }
 
   var videos = document.querySelectorAll(".video-card video");
   videos.forEach(function(v){
