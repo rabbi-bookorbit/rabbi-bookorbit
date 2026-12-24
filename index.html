@@ -207,6 +207,15 @@ figure.portrait .brand{font-size:.85rem;letter-spacing:.2em;color:var(--accent)}
   padding:.55rem 1rem;font-weight:500}
 .pills li.flag{font-size:1rem;padding:.65rem 1rem}
 .pills li.more{border-style:dashed;border-color:var(--accent);color:var(--accent-soft);background:transparent}
+.cert-badge{display:flex;gap:1rem;align-items:flex-start;margin-top:2rem;border:1px solid var(--accent);
+  border-radius:1rem;background:linear-gradient(135deg,rgba(201,162,75,.14),var(--surface) 55%);
+  padding:1.25rem;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.cert-seal{flex:none;width:3.5rem;height:3.5rem;border-radius:999px;border:2px solid var(--accent);
+  display:grid;place-items:center;font-family:Georgia,serif;font-size:1.5rem;color:var(--accent-soft);
+  background:rgba(6,15,30,.65)}
+.cert-badge h3{font-family:Georgia,serif;font-size:1.35rem;margin:0;color:var(--accent-soft)}
+.cert-badge p{margin:.35rem 0 0;color:var(--dim)}
+.cert-badge .cert-meta{font-size:.9rem;color:var(--muted)}
 .countries-grid{display:grid;align-items:center;gap:2rem}
 @media(min-width:1024px){.countries-grid{grid-template-columns:auto 1fr}}
 .big25{text-align:center}
@@ -1526,6 +1535,14 @@ body{top:0!important}
       <li>Social Media Promotion</li><li>Book Videos</li><li>Paid Ad Campaigns</li>
       <li>Audiobook Creation</li><li>Custom Author &amp; Book Songs</li><li>Book Writing Help</li>
     </ul>
+    <div class="cert-badge" id="amazon-certification">
+      <div class="cert-seal" aria-hidden="true">✓</div>
+      <div>
+        <h3>Amazon Sponsored Ads Certified</h3>
+        <p>Certified in planning and managing Amazon sponsored ads with clear goals, careful targeting and honest budget control for authors.</p>
+        <p class="cert-meta">Passed December 24, 2026 · Expires December 24, 2028 · Certificate issued to MD Rabbi Islam</p>
+      </div>
+    </div>
   </section>
 
   <section id="countries" class="divider pad">
