@@ -161,6 +161,9 @@ figure.portrait .brand{font-size:.85rem;letter-spacing:.2em;color:var(--accent)}
 @media(min-width:640px){.cover-card h4{font-size:1.0625rem}}
 .cover-card .cauthor{margin:.3rem 0 0;font-size:.875rem;color:var(--accent-soft)}
 .mockup-grid .proof-card img{aspect-ratio:4/5;object-fit:contain;background:var(--bg-deep)}
+[hidden]{display:none!important}
+.see-more-wrap{margin-top:1.75rem;text-align:center}
+.see-more-btn{min-height:3rem;min-width:min(100%,17rem)}
 .illus-grid .proof-card img{aspect-ratio:4/3;object-fit:contain;background:var(--bg-deep)}
 #mockup-filters{margin-top:1.25rem}
 .mockup-empty{margin-top:1.75rem;border:1px dashed var(--border);border-radius:1rem;background:var(--surface);
@@ -620,7 +623,7 @@ body{top:0!important}
     <div class="work-block" id="book-videos">
       <div class="work-head"><h3>Book Videos</h3><span class="count">8 videos</span></div>
       <p class="work-sub">Promo videos made for authors' books — tap any video to watch.</p>
-    <div class="video-grid">
+    <div class="video-grid" id="video-grid">
       <article class="video-card">
         <video controls preload="none" playsinline poster="assets/01c12610a9bc.jpg"
           src="assets/3668c5cf7f2b.mp4" aria-label="Book video: JJ's Journey: Are You OK? by Tiffany James"></video>
@@ -641,33 +644,34 @@ body{top:0!important}
           src="assets/efa0682d89b0.mp4" aria-label="Book video: God Turns Wounds into Wisdom and Pain into Purpose by Dr. Roosevelt Murphy Jr."></video>
         <div class="vmeta"><h3>God Turns Wounds into Wisdom and Pain into Purpose</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
       </article>
-      <article class="video-card">
+      <article class="video-card" hidden>
         <video controls preload="none" playsinline poster="assets/08ee797849ed.jpg"
           src="assets/433a8fcc82f1.mp4" aria-label="Book video: The Danger of Familiarity in Leadership by Dr. Roosevelt Murphy Jr."></video>
         <div class="vmeta"><h3>The Danger of Familiarity in Leadership</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
       </article>
-      <article class="video-card">
+      <article class="video-card" hidden>
         <video controls preload="none" playsinline poster="assets/a43a40821098.jpg"
           src="assets/3b6f9b66dd48.mp4" aria-label="Book video: The Real Purpose of a Marriage by Dr. Roosevelt Murphy Jr."></video>
         <div class="vmeta"><h3>The Real Purpose of a Marriage</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
       </article>
-      <article class="video-card">
+      <article class="video-card" hidden>
         <video controls preload="none" playsinline poster="assets/032a8c979902.jpg"
           src="assets/1784674fb330.mp4" aria-label="Book video: From the Battlefield to Pulpit by Dr. Roosevelt Murphy Jr."></video>
         <div class="vmeta"><h3>From the Battlefield to Pulpit</h3><p class="vauthor">by Dr. Roosevelt Murphy Jr.</p></div>
       </article>
-      <article class="video-card">
+      <article class="video-card" hidden>
         <video controls preload="none" playsinline poster="assets/f64a94d8c08f.jpg"
           src="assets/a8ba1e5df2b3.mp4" aria-label="Book video: Don't Lobotomize the Horse by Elisabeth Johansen"></video>
         <div class="vmeta"><h3>Don't Lobotomize the Horse</h3><p class="vauthor">by Elisabeth Johansen</p></div>
       </article>
     </div>
+      <p class="see-more-wrap"><button type="button" class="btn btn-line see-more-btn" data-see-more="video-grid" data-show="4" aria-expanded="false" aria-controls="video-grid"><span>See more</span> (4 more)</button></p>
     </div>
 
     <div class="work-block" id="book-covers">
       <div class="work-head"><h3>Book Covers</h3><span class="count">13 covers</span></div>
       <p class="work-sub">Cover designs created for authors — children's books, memoirs, faith, fantasy and more.</p>
-      <div class="cover-grid">
+      <div class="cover-grid" id="cover-grid">
         <article class="cover-card">
           <img src="assets/5f6c53fa3b97.jpg" loading="lazy" decoding="async" width="900" height="900"
             alt="Book cover: JJ's Journey: Are You OK? by Tiffany James">
@@ -698,180 +702,55 @@ body{top:0!important}
             alt="Book cover: A Journey to the Moon by Max Born">
           <div class="cmeta"><h4>A Journey to the Moon</h4><p class="cauthor">by Max Born</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/dad91b0bb8a1.jpg" loading="lazy" decoding="async" width="893" height="1350"
             alt="Book cover: Fun Poems for Aussie Kids by Mike Friganiotis">
           <div class="cmeta"><h4>Fun Poems for Aussie Kids</h4><p class="cauthor">by Mike Friganiotis</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/92fe6df7d1be.jpg" loading="lazy" decoding="async" width="900" height="1274"
             alt="Book cover: Beyond the Horizon">
           <div class="cmeta"><h4>Beyond the Horizon</h4></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/4a284c4ee6d7.jpg" loading="lazy" decoding="async" width="900" height="600"
             alt="Book cover: Fatal Seduction by Chaplain FAB C. NWEZAY Snr.">
           <div class="cmeta"><h4>Fatal Seduction</h4><p class="cauthor">by Chaplain FAB C. NWEZAY Snr.</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/f7efd6c9ea8f.jpg" loading="lazy" decoding="async" width="900" height="1274"
             alt="Book cover: Under the Gum Tree by Sarah Mitchell">
           <div class="cmeta"><h4>Under the Gum Tree</h4><p class="cauthor">by Sarah Mitchell</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/ff5ad10d10d3.jpg" loading="lazy" decoding="async" width="512" height="749"
             alt="Book cover: Be Fruitful and Multiply by P O ISEN">
           <div class="cmeta"><h4>Be Fruitful and Multiply</h4><p class="cauthor">by P O ISEN</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/3c39d2f98f43.jpg" loading="lazy" decoding="async" width="846" height="1350"
             alt="Book cover: The Lost Kingdom by Claudia Wilson">
           <div class="cmeta"><h4>The Lost Kingdom</h4><p class="cauthor">by Claudia Wilson</p></div>
         </article>
-        <article class="cover-card">
+        <article class="cover-card" hidden>
           <img src="assets/6e28e49393b3.jpg" loading="lazy" decoding="async" width="900" height="1437"
             alt="Book cover: Start Your Business by Finnegans Wake">
           <div class="cmeta"><h4>Start Your Business</h4><p class="cauthor">by Finnegans Wake</p></div>
         </article>
       </div>
+      <p class="see-more-wrap"><button type="button" class="btn btn-line see-more-btn" data-see-more="cover-grid" data-show="6" aria-expanded="false" aria-controls="cover-grid"><span>See more</span> (7 more)</button></p>
     </div>
 
     <div class="work-block" id="book-illustrations">
       <div class="work-head"><h3>Book Illustrations</h3><span class="count">60 illustration samples</span></div>
       <p class="work-sub">Sample interior scenes in a clean flat style — pictures for inside the book pages, made to match the mood of your story. Children's books, fantasy, adventure, mystery and more. Tap any sample to see it full size.</p>
-      <div class="proof-grid illus-grid">
+      <div class="proof-grid illus-grid" id="illus-grid">
         <article class="proof-card">
           <button type="button" class="proof-open" data-cap="Red Kite — interior illustration sample"
             aria-label="View full size illustration sample: Red Kite">
             <img src="assets/illustrations/illus-01-red-kite.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Red Kite"></button>
           <div class="pmeta"><h4>Red Kite</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Mountain Castle — interior illustration sample"
-            aria-label="View full size illustration sample: Mountain Castle">
-            <img src="assets/illustrations/illus-02-mountain-castle.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Mountain Castle"></button>
-          <div class="pmeta"><h4>Mountain Castle</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Detective Streetlamp — interior illustration sample"
-            aria-label="View full size illustration sample: Detective Streetlamp">
-            <img src="assets/illustrations/illus-03-detective-streetlamp.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Detective Streetlamp"></button>
-          <div class="pmeta"><h4>Detective Streetlamp</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Sunset Pier — interior illustration sample"
-            aria-label="View full size illustration sample: Sunset Pier">
-            <img src="assets/illustrations/illus-04-sunset-pier.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Sunset Pier"></button>
-          <div class="pmeta"><h4>Sunset Pier</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Sleepy Moon — interior illustration sample"
-            aria-label="View full size illustration sample: Sleepy Moon">
-            <img src="assets/illustrations/illus-05-sleepy-moon.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Sleepy Moon"></button>
-          <div class="pmeta"><h4>Sleepy Moon</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Sky Ship — interior illustration sample"
-            aria-label="View full size illustration sample: Sky Ship">
-            <img src="assets/illustrations/illus-06-sky-ship.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Sky Ship"></button>
-          <div class="pmeta"><h4>Sky Ship</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Astronaut — interior illustration sample"
-            aria-label="View full size illustration sample: Astronaut">
-            <img src="assets/illustrations/illus-07-astronaut.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Astronaut"></button>
-          <div class="pmeta"><h4>Astronaut</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Lighthouse Boat — interior illustration sample"
-            aria-label="View full size illustration sample: Lighthouse Boat">
-            <img src="assets/illustrations/illus-08-lighthouse-boat.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Lighthouse Boat"></button>
-          <div class="pmeta"><h4>Lighthouse Boat</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Porch Swing — interior illustration sample"
-            aria-label="View full size illustration sample: Porch Swing">
-            <img src="assets/illustrations/illus-09-porch-swing.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Porch Swing"></button>
-          <div class="pmeta"><h4>Porch Swing</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Sunrise Stretch — interior illustration sample"
-            aria-label="View full size illustration sample: Sunrise Stretch">
-            <img src="assets/illustrations/illus-10-sunrise-stretch.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Sunrise Stretch"></button>
-          <div class="pmeta"><h4>Sunrise Stretch</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Sailor Map — interior illustration sample"
-            aria-label="View full size illustration sample: Sailor Map">
-            <img src="assets/illustrations/illus-11-sailor-map.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Sailor Map"></button>
-          <div class="pmeta"><h4>Sailor Map</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Cherry Picnic — interior illustration sample"
-            aria-label="View full size illustration sample: Cherry Picnic">
-            <img src="assets/illustrations/illus-12-cherry-picnic.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Cherry Picnic"></button>
-          <div class="pmeta"><h4>Cherry Picnic</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Young Owl — interior illustration sample"
-            aria-label="View full size illustration sample: Young Owl">
-            <img src="assets/illustrations/illus-13-young-owl.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Young Owl"></button>
-          <div class="pmeta"><h4>Young Owl</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Floating Islands — interior illustration sample"
-            aria-label="View full size illustration sample: Floating Islands">
-            <img src="assets/illustrations/illus-14-floating-islands.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Floating Islands"></button>
-          <div class="pmeta"><h4>Floating Islands</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Robot Plant — interior illustration sample"
-            aria-label="View full size illustration sample: Robot Plant">
-            <img src="assets/illustrations/illus-15-robot-plant.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Robot Plant"></button>
-          <div class="pmeta"><h4>Robot Plant</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Colony Dome — interior illustration sample"
-            aria-label="View full size illustration sample: Colony Dome">
-            <img src="assets/illustrations/illus-16-colony-dome.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Colony Dome"></button>
-          <div class="pmeta"><h4>Colony Dome</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Lone Suitcase — interior illustration sample"
-            aria-label="View full size illustration sample: Lone Suitcase">
-            <img src="assets/illustrations/illus-17-lone-suitcase.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Lone Suitcase"></button>
-          <div class="pmeta"><h4>Lone Suitcase</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Stopped Clock — interior illustration sample"
-            aria-label="View full size illustration sample: Stopped Clock">
-            <img src="assets/illustrations/illus-18-stopped-clock.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Stopped Clock"></button>
-          <div class="pmeta"><h4>Stopped Clock</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Hidden Key — interior illustration sample"
-            aria-label="View full size illustration sample: Hidden Key">
-            <img src="assets/illustrations/illus-19-hidden-key.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Hidden Key"></button>
-          <div class="pmeta"><h4>Hidden Key</h4><p class="psub">Interior scene sample</p></div>
         </article>
         <article class="proof-card">
           <button type="button" class="proof-open" data-cap="Friendly Whale — interior illustration sample"
@@ -881,39 +760,11 @@ body{top:0!important}
           <div class="pmeta"><h4>Friendly Whale</h4><p class="psub">Interior scene sample</p></div>
         </article>
         <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Mouse Strawberry — interior illustration sample"
-            aria-label="View full size illustration sample: Mouse Strawberry">
-            <img src="assets/illustrations/illus-21-mouse-strawberry.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Mouse Strawberry"></button>
-          <div class="pmeta"><h4>Mouse Strawberry</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Shy Elephant — interior illustration sample"
-            aria-label="View full size illustration sample: Shy Elephant">
-            <img src="assets/illustrations/illus-22-shy-elephant.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Shy Elephant"></button>
-          <div class="pmeta"><h4>Shy Elephant</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Turtle Wins — interior illustration sample"
-            aria-label="View full size illustration sample: Turtle Wins">
-            <img src="assets/illustrations/illus-23-turtle-wins.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Turtle Wins"></button>
-          <div class="pmeta"><h4>Turtle Wins</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Puppy Puddle — interior illustration sample"
-            aria-label="View full size illustration sample: Puppy Puddle">
-            <img src="assets/illustrations/illus-24-puppy-puddle.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Puppy Puddle"></button>
-          <div class="pmeta"><h4>Puppy Puddle</h4><p class="psub">Interior scene sample</p></div>
-        </article>
-        <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Cardboard Rocket — interior illustration sample"
-            aria-label="View full size illustration sample: Cardboard Rocket">
-            <img src="assets/illustrations/illus-25-cardboard-rocket.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Cardboard Rocket"></button>
-          <div class="pmeta"><h4>Cardboard Rocket</h4><p class="psub">Interior scene sample</p></div>
+          <button type="button" class="proof-open" data-cap="Phoenix — interior illustration sample"
+            aria-label="View full size illustration sample: Phoenix">
+            <img src="assets/illustrations/illus-27-phoenix.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Phoenix"></button>
+          <div class="pmeta"><h4>Phoenix</h4><p class="psub">Interior scene sample</p></div>
         </article>
         <article class="proof-card">
           <button type="button" class="proof-open" data-cap="Dragon Tower — interior illustration sample"
@@ -923,237 +774,391 @@ body{top:0!important}
           <div class="pmeta"><h4>Dragon Tower</h4><p class="psub">Interior scene sample</p></div>
         </article>
         <article class="proof-card">
-          <button type="button" class="proof-open" data-cap="Phoenix — interior illustration sample"
-            aria-label="View full size illustration sample: Phoenix">
-            <img src="assets/illustrations/illus-27-phoenix.jpg" loading="lazy" decoding="async" width="1000" height="750"
-              alt="Book illustration sample: Phoenix"></button>
-          <div class="pmeta"><h4>Phoenix</h4><p class="psub">Interior scene sample</p></div>
+          <button type="button" class="proof-open" data-cap="Floating Islands — interior illustration sample"
+            aria-label="View full size illustration sample: Floating Islands">
+            <img src="assets/illustrations/illus-14-floating-islands.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Floating Islands"></button>
+          <div class="pmeta"><h4>Floating Islands</h4><p class="psub">Interior scene sample</p></div>
         </article>
         <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="Young Owl — interior illustration sample"
+            aria-label="View full size illustration sample: Young Owl">
+            <img src="assets/illustrations/illus-13-young-owl.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Young Owl"></button>
+          <div class="pmeta"><h4>Young Owl</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="Astronaut — interior illustration sample"
+            aria-label="View full size illustration sample: Astronaut">
+            <img src="assets/illustrations/illus-07-astronaut.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Astronaut"></button>
+          <div class="pmeta"><h4>Astronaut</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="Cherry Picnic — interior illustration sample"
+            aria-label="View full size illustration sample: Cherry Picnic">
+            <img src="assets/illustrations/illus-12-cherry-picnic.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Cherry Picnic"></button>
+          <div class="pmeta"><h4>Cherry Picnic</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Mountain Castle — interior illustration sample"
+            aria-label="View full size illustration sample: Mountain Castle">
+            <img src="assets/illustrations/illus-02-mountain-castle.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Mountain Castle"></button>
+          <div class="pmeta"><h4>Mountain Castle</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Detective Streetlamp — interior illustration sample"
+            aria-label="View full size illustration sample: Detective Streetlamp">
+            <img src="assets/illustrations/illus-03-detective-streetlamp.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Detective Streetlamp"></button>
+          <div class="pmeta"><h4>Detective Streetlamp</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Sunset Pier — interior illustration sample"
+            aria-label="View full size illustration sample: Sunset Pier">
+            <img src="assets/illustrations/illus-04-sunset-pier.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Sunset Pier"></button>
+          <div class="pmeta"><h4>Sunset Pier</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Sleepy Moon — interior illustration sample"
+            aria-label="View full size illustration sample: Sleepy Moon">
+            <img src="assets/illustrations/illus-05-sleepy-moon.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Sleepy Moon"></button>
+          <div class="pmeta"><h4>Sleepy Moon</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Sky Ship — interior illustration sample"
+            aria-label="View full size illustration sample: Sky Ship">
+            <img src="assets/illustrations/illus-06-sky-ship.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Sky Ship"></button>
+          <div class="pmeta"><h4>Sky Ship</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Lighthouse Boat — interior illustration sample"
+            aria-label="View full size illustration sample: Lighthouse Boat">
+            <img src="assets/illustrations/illus-08-lighthouse-boat.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Lighthouse Boat"></button>
+          <div class="pmeta"><h4>Lighthouse Boat</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Porch Swing — interior illustration sample"
+            aria-label="View full size illustration sample: Porch Swing">
+            <img src="assets/illustrations/illus-09-porch-swing.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Porch Swing"></button>
+          <div class="pmeta"><h4>Porch Swing</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Sunrise Stretch — interior illustration sample"
+            aria-label="View full size illustration sample: Sunrise Stretch">
+            <img src="assets/illustrations/illus-10-sunrise-stretch.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Sunrise Stretch"></button>
+          <div class="pmeta"><h4>Sunrise Stretch</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Sailor Map — interior illustration sample"
+            aria-label="View full size illustration sample: Sailor Map">
+            <img src="assets/illustrations/illus-11-sailor-map.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Sailor Map"></button>
+          <div class="pmeta"><h4>Sailor Map</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Robot Plant — interior illustration sample"
+            aria-label="View full size illustration sample: Robot Plant">
+            <img src="assets/illustrations/illus-15-robot-plant.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Robot Plant"></button>
+          <div class="pmeta"><h4>Robot Plant</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Colony Dome — interior illustration sample"
+            aria-label="View full size illustration sample: Colony Dome">
+            <img src="assets/illustrations/illus-16-colony-dome.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Colony Dome"></button>
+          <div class="pmeta"><h4>Colony Dome</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Lone Suitcase — interior illustration sample"
+            aria-label="View full size illustration sample: Lone Suitcase">
+            <img src="assets/illustrations/illus-17-lone-suitcase.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Lone Suitcase"></button>
+          <div class="pmeta"><h4>Lone Suitcase</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Stopped Clock — interior illustration sample"
+            aria-label="View full size illustration sample: Stopped Clock">
+            <img src="assets/illustrations/illus-18-stopped-clock.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Stopped Clock"></button>
+          <div class="pmeta"><h4>Stopped Clock</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Hidden Key — interior illustration sample"
+            aria-label="View full size illustration sample: Hidden Key">
+            <img src="assets/illustrations/illus-19-hidden-key.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Hidden Key"></button>
+          <div class="pmeta"><h4>Hidden Key</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Mouse Strawberry — interior illustration sample"
+            aria-label="View full size illustration sample: Mouse Strawberry">
+            <img src="assets/illustrations/illus-21-mouse-strawberry.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Mouse Strawberry"></button>
+          <div class="pmeta"><h4>Mouse Strawberry</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Shy Elephant — interior illustration sample"
+            aria-label="View full size illustration sample: Shy Elephant">
+            <img src="assets/illustrations/illus-22-shy-elephant.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Shy Elephant"></button>
+          <div class="pmeta"><h4>Shy Elephant</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Turtle Wins — interior illustration sample"
+            aria-label="View full size illustration sample: Turtle Wins">
+            <img src="assets/illustrations/illus-23-turtle-wins.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Turtle Wins"></button>
+          <div class="pmeta"><h4>Turtle Wins</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Puppy Puddle — interior illustration sample"
+            aria-label="View full size illustration sample: Puppy Puddle">
+            <img src="assets/illustrations/illus-24-puppy-puddle.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Puppy Puddle"></button>
+          <div class="pmeta"><h4>Puppy Puddle</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
+          <button type="button" class="proof-open" data-cap="Cardboard Rocket — interior illustration sample"
+            aria-label="View full size illustration sample: Cardboard Rocket">
+            <img src="assets/illustrations/illus-25-cardboard-rocket.jpg" loading="lazy" decoding="async" width="1000" height="750"
+              alt="Book illustration sample: Cardboard Rocket"></button>
+          <div class="pmeta"><h4>Cardboard Rocket</h4><p class="psub">Interior scene sample</p></div>
+        </article>
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Dragon Egg — interior illustration sample"
             aria-label="View full size illustration sample: Dragon Egg">
             <img src="assets/illustrations/illus-28-dragon-egg.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Dragon Egg"></button>
           <div class="pmeta"><h4>Dragon Egg</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Half Open Door — interior illustration sample"
             aria-label="View full size illustration sample: Half Open Door">
             <img src="assets/illustrations/illus-29-half-open-door.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Half Open Door"></button>
           <div class="pmeta"><h4>Half Open Door</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Ringing Phone — interior illustration sample"
             aria-label="View full size illustration sample: Ringing Phone">
             <img src="assets/illustrations/illus-30-ringing-phone.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Ringing Phone"></button>
           <div class="pmeta"><h4>Ringing Phone</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Storm Road — interior illustration sample"
             aria-label="View full size illustration sample: Storm Road">
             <img src="assets/illustrations/illus-31-storm-road.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Storm Road"></button>
           <div class="pmeta"><h4>Storm Road</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Locked Box — interior illustration sample"
             aria-label="View full size illustration sample: Locked Box">
             <img src="assets/illustrations/illus-32-locked-box.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Locked Box"></button>
           <div class="pmeta"><h4>Locked Box</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Foggy Bridge — interior illustration sample"
             aria-label="View full size illustration sample: Foggy Bridge">
             <img src="assets/illustrations/illus-33-foggy-bridge.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Foggy Bridge"></button>
           <div class="pmeta"><h4>Foggy Bridge</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Shared Umbrella — interior illustration sample"
             aria-label="View full size illustration sample: Shared Umbrella">
             <img src="assets/illustrations/illus-34-shared-umbrella.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Shared Umbrella"></button>
           <div class="pmeta"><h4>Shared Umbrella</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Writer Desk — interior illustration sample"
             aria-label="View full size illustration sample: Writer Desk">
             <img src="assets/illustrations/illus-35-writer-desk.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Writer Desk"></button>
           <div class="pmeta"><h4>Writer Desk</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Planting Tree — interior illustration sample"
             aria-label="View full size illustration sample: Planting Tree">
             <img src="assets/illustrations/illus-36-planting-tree.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Planting Tree"></button>
           <div class="pmeta"><h4>Planting Tree</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Forest Path — interior illustration sample"
             aria-label="View full size illustration sample: Forest Path">
             <img src="assets/illustrations/illus-37-forest-path.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Forest Path"></button>
           <div class="pmeta"><h4>Forest Path</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="High Ridge — interior illustration sample"
             aria-label="View full size illustration sample: High Ridge">
             <img src="assets/illustrations/illus-38-high-ridge.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: High Ridge"></button>
           <div class="pmeta"><h4>High Ridge</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Rooftop Fire — interior illustration sample"
             aria-label="View full size illustration sample: Rooftop Fire">
             <img src="assets/illustrations/illus-39-rooftop-fire.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Rooftop Fire"></button>
           <div class="pmeta"><h4>Rooftop Fire</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Healthy Meal — interior illustration sample"
             aria-label="View full size illustration sample: Healthy Meal">
             <img src="assets/illustrations/illus-40-healthy-meal.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Healthy Meal"></button>
           <div class="pmeta"><h4>Healthy Meal</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Sound Sleep — interior illustration sample"
             aria-label="View full size illustration sample: Sound Sleep">
             <img src="assets/illustrations/illus-41-sound-sleep.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Sound Sleep"></button>
           <div class="pmeta"><h4>Sound Sleep</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Ancient Harbor — interior illustration sample"
             aria-label="View full size illustration sample: Ancient Harbor">
             <img src="assets/illustrations/illus-42-ancient-harbor.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Ancient Harbor"></button>
           <div class="pmeta"><h4>Ancient Harbor</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Neon Market — interior illustration sample"
             aria-label="View full size illustration sample: Neon Market">
             <img src="assets/illustrations/illus-43-neon-market.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Neon Market"></button>
           <div class="pmeta"><h4>Neon Market</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Old Radio — interior illustration sample"
             aria-label="View full size illustration sample: Old Radio">
             <img src="assets/illustrations/illus-44-old-radio.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Old Radio"></button>
           <div class="pmeta"><h4>Old Radio</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Broken Crown — interior illustration sample"
             aria-label="View full size illustration sample: Broken Crown">
             <img src="assets/illustrations/illus-45-broken-crown.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Broken Crown"></button>
           <div class="pmeta"><h4>Broken Crown</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Waterfall City — interior illustration sample"
             aria-label="View full size illustration sample: Waterfall City">
             <img src="assets/illustrations/illus-46-waterfall-city.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Waterfall City"></button>
           <div class="pmeta"><h4>Waterfall City</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Clue Wall — interior illustration sample"
             aria-label="View full size illustration sample: Clue Wall">
             <img src="assets/illustrations/illus-47-clue-wall.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Clue Wall"></button>
           <div class="pmeta"><h4>Clue Wall</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Countdown — interior illustration sample"
             aria-label="View full size illustration sample: Countdown">
             <img src="assets/illustrations/illus-48-countdown.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Countdown"></button>
           <div class="pmeta"><h4>Countdown</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Space Docking — interior illustration sample"
             aria-label="View full size illustration sample: Space Docking">
             <img src="assets/illustrations/illus-49-space-docking.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Space Docking"></button>
           <div class="pmeta"><h4>Space Docking</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Cafe Flowers — interior illustration sample"
             aria-label="View full size illustration sample: Cafe Flowers">
             <img src="assets/illustrations/illus-50-cafe-flowers.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Cafe Flowers"></button>
           <div class="pmeta"><h4>Cafe Flowers</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Bread Kitchen — interior illustration sample"
             aria-label="View full size illustration sample: Bread Kitchen">
             <img src="assets/illustrations/illus-51-bread-kitchen.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Bread Kitchen"></button>
           <div class="pmeta"><h4>Bread Kitchen</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="First Shop — interior illustration sample"
             aria-label="View full size illustration sample: First Shop">
             <img src="assets/illustrations/illus-52-first-shop.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: First Shop"></button>
           <div class="pmeta"><h4>First Shop</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Secret Council — interior illustration sample"
             aria-label="View full size illustration sample: Secret Council">
             <img src="assets/illustrations/illus-53-secret-council.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Secret Council"></button>
           <div class="pmeta"><h4>Secret Council</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Wizard Workshop — interior illustration sample"
             aria-label="View full size illustration sample: Wizard Workshop">
             <img src="assets/illustrations/illus-54-wizard-workshop.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Wizard Workshop"></button>
           <div class="pmeta"><h4>Wizard Workshop</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Lantern Market — interior illustration sample"
             aria-label="View full size illustration sample: Lantern Market">
             <img src="assets/illustrations/illus-55-lantern-market.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Lantern Market"></button>
           <div class="pmeta"><h4>Lantern Market</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Footprints Window — interior illustration sample"
             aria-label="View full size illustration sample: Footprints Window">
             <img src="assets/illustrations/illus-56-footprints-window.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Footprints Window"></button>
           <div class="pmeta"><h4>Footprints Window</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Bicycle Lesson — interior illustration sample"
             aria-label="View full size illustration sample: Bicycle Lesson">
             <img src="assets/illustrations/illus-57-bicycle-lesson.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Bicycle Lesson"></button>
           <div class="pmeta"><h4>Bicycle Lesson</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Leaving Village — interior illustration sample"
             aria-label="View full size illustration sample: Leaving Village">
             <img src="assets/illustrations/illus-58-leaving-village.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Leaving Village"></button>
           <div class="pmeta"><h4>Leaving Village</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Graduation Day — interior illustration sample"
             aria-label="View full size illustration sample: Graduation Day">
             <img src="assets/illustrations/illus-59-graduation-day.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book illustration sample: Graduation Day"></button>
           <div class="pmeta"><h4>Graduation Day</h4><p class="psub">Interior scene sample</p></div>
         </article>
-        <article class="proof-card">
+        <article class="proof-card" hidden>
           <button type="button" class="proof-open" data-cap="Park Cleanup — interior illustration sample"
             aria-label="View full size illustration sample: Park Cleanup">
             <img src="assets/illustrations/illus-60-park-cleanup.jpg" loading="lazy" decoding="async" width="1000" height="750"
@@ -1161,6 +1166,7 @@ body{top:0!important}
           <div class="pmeta"><h4>Park Cleanup</h4><p class="psub">Interior scene sample</p></div>
         </article>
       </div>
+      <p class="see-more-wrap"><button type="button" class="btn btn-line see-more-btn" data-see-more="illus-grid" data-show="8" aria-expanded="false" aria-controls="illus-grid"><span>See more</span> (52 more)</button></p>
     </div>
 
     <div class="work-block" id="book-mockups">
@@ -1237,245 +1243,245 @@ body{top:0!important}
               alt="Book mockup: Walking in Heaven With My Son by Jacqueline Davieau"></button>
           <div class="pmeta"><h4>Walking in Heaven With My Son</h4><p class="psub">by Jacqueline Davieau</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="unlearning">
+        <article class="proof-card mockup-card" data-book="unlearning" hidden>
           <button type="button" class="proof-open" data-cap="Unlearning Holiness by Elizabeth Cameron"
             aria-label="View full size mockup: Unlearning Holiness by Elizabeth Cameron">
             <img src="assets/90339d3b7772.jpg" loading="lazy" decoding="async" width="800" height="1000"
               alt="Book mockup: Unlearning Holiness by Elizabeth Cameron"></button>
           <div class="pmeta"><h4>Unlearning Holiness</h4><p class="psub">by Elizabeth Cameron</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="carried">
+        <article class="proof-card mockup-card" data-book="carried" hidden>
           <button type="button" class="proof-open" data-cap="Carried Through It by Julie Ross"
             aria-label="View full size mockup: Carried Through It by Julie Ross">
             <img src="assets/e9505dd97be5.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: Carried Through It by Julie Ross"></button>
           <div class="pmeta"><h4>Carried Through It</h4><p class="psub">by Julie Ross</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="living">
+        <article class="proof-card mockup-card" data-book="living" hidden>
           <button type="button" class="proof-open" data-cap="Living Past Another Day"
             aria-label="View full size mockup: Living Past Another Day">
             <img src="assets/2731ae09369d.jpg" loading="lazy" decoding="async" width="640" height="960"
               alt="Book mockup: Living Past Another Day"></button>
           <div class="pmeta"><h4>Living Past Another Day</h4></div>
         </article>
-        <article class="proof-card mockup-card" data-book="jj">
+        <article class="proof-card mockup-card" data-book="jj" hidden>
           <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
             aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
             <img src="assets/fe494b249f7b.jpg" loading="lazy" decoding="async" width="1000" height="1000"
               alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
           <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/80c8597ac298.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/a5384a91a28a.jpg" loading="lazy" decoding="async" width="1000" height="750"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="walking">
+        <article class="proof-card mockup-card" data-book="walking" hidden>
           <button type="button" class="proof-open" data-cap="Walking in Heaven With My Son by Jacqueline Davieau"
             aria-label="View full size mockup: Walking in Heaven With My Son by Jacqueline Davieau">
             <img src="assets/611dbfebc0fa.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: Walking in Heaven With My Son by Jacqueline Davieau"></button>
           <div class="pmeta"><h4>Walking in Heaven With My Son</h4><p class="psub">by Jacqueline Davieau</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="jj">
+        <article class="proof-card mockup-card" data-book="jj" hidden>
           <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
             aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
             <img src="assets/1578db0af2ca.jpg" loading="lazy" decoding="async" width="1000" height="1000"
               alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
           <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/cd229f2c0658.jpg" loading="lazy" decoding="async" width="1000" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/9f574047ca97.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/5c3339a8a400.jpg" loading="lazy" decoding="async" width="800" height="1000"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="jj">
+        <article class="proof-card mockup-card" data-book="jj" hidden>
           <button type="button" class="proof-open" data-cap="JJ&#x27;s Journey: Are You OK? by Tiffany James"
             aria-label="View full size mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James">
             <img src="assets/51b812e593f4.jpg" loading="lazy" decoding="async" width="773" height="1000"
               alt="Book mockup: JJ&#x27;s Journey: Are You OK? by Tiffany James"></button>
           <div class="pmeta"><h4>JJ&#x27;s Journey: Are You OK?</h4><p class="psub">by Tiffany James</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/cda1fa9a76b1.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/b2e16093fa2c.jpg" loading="lazy" decoding="async" width="668" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/164e5a18a3cb.jpg" loading="lazy" decoding="async" width="558" height="1000"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/2fa7eeb3f13e.jpg" loading="lazy" decoding="async" width="914" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/de2a3c1357e8.jpg" loading="lazy" decoding="async" width="558" height="1000"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/903af6eba191.jpg" loading="lazy" decoding="async" width="1000" height="913"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/36cb7399172b.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/d01d4e37b51a.jpg" loading="lazy" decoding="async" width="558" height="1000"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/0c0bca4d1b61.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="battlefield">
+        <article class="proof-card mockup-card" data-book="battlefield" hidden>
           <button type="button" class="proof-open" data-cap="From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."
             aria-label="View full size mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr.">
             <img src="assets/332280b17809.jpg" loading="lazy" decoding="async" width="558" height="1000"
               alt="Book mockup: From the Battlefield to Pulpit by Chief Apostle Dr. Roosevelt Murphy Jr."></button>
           <div class="pmeta"><h4>From the Battlefield to Pulpit</h4><p class="psub">by Chief Apostle Dr. Roosevelt Murphy Jr.</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/498ff3a8da0d.jpg" loading="lazy" decoding="async" width="1000" height="667"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/3568d3ecb02c.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/712f24eef3ef.jpg" loading="lazy" decoding="async" width="562" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="never">
+        <article class="proof-card mockup-card" data-book="never" hidden>
           <button type="button" class="proof-open" data-cap="It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"
             aria-label="View full size mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert">
             <img src="assets/f915aeab945c.jpg" loading="lazy" decoding="async" width="1000" height="1000"
               alt="Book mockup: It&#x27;s Never Too Late for a New Beginning by Tatjana Ruppert"></button>
           <div class="pmeta"><h4>It&#x27;s Never Too Late for a New Beginning</h4><p class="psub">by Tatjana Ruppert</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/0cb2572d1849.jpg" loading="lazy" decoding="async" width="750" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/ab2a4a6e1cc6.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/f8b74952be7f.jpg" loading="lazy" decoding="async" width="512" height="512"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/eaf2c212163b.jpg" loading="lazy" decoding="async" width="1000" height="999"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/412564f8e565.jpg" loading="lazy" decoding="async" width="667" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/4b953e1ec682.jpg" loading="lazy" decoding="async" width="512" height="512"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/7f75caee5c62.jpg" loading="lazy" decoding="async" width="1000" height="706"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/543a7559ccd1.jpg" loading="lazy" decoding="async" width="822" height="1000"
               alt="Book mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"></button>
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
-        <article class="proof-card mockup-card" data-book="horse">
+        <article class="proof-card mockup-card" data-book="horse" hidden>
           <button type="button" class="proof-open" data-cap="Don&#x27;t Lobotomize the Horse by Elisabeth Johansen"
             aria-label="View full size mockup: Don&#x27;t Lobotomize the Horse by Elisabeth Johansen">
             <img src="assets/2045a5ec46ff.jpg" loading="lazy" decoding="async" width="855" height="1000"
@@ -1483,9 +1489,7 @@ body{top:0!important}
           <div class="pmeta"><h4>Don&#x27;t Lobotomize the Horse</h4><p class="psub">by Elisabeth Johansen</p></div>
         </article>
       </div>
-      <p style="margin-top:1.75rem;text-align:center">
-        <button type="button" class="btn btn-line" id="mockup-more">Show all 42 mockups</button>
-      </p>
+      <p class="see-more-wrap"><button type="button" class="btn btn-line see-more-btn" id="mockup-more" aria-expanded="false" aria-controls="mockup-grid"><span>See more</span> (35 more)</button></p>
     </div>
 
     <div class="work-block" id="sales-results">
@@ -2487,22 +2491,51 @@ body{top:0!important}
     });
   });
 
+  function seeMoreLabel(expanded, more){
+    var bn = document.documentElement.lang === "bn";
+    return expanded ? "<span>" + (bn ? "কম দেখুন" : "Show less") + "</span>"
+      : "<span>" + (bn ? "আরো দেখুন" : "See more") + "</span> (" + more + " more)";
+  }
+  document.querySelectorAll("[data-see-more]").forEach(function(btn){
+    var grid = document.getElementById(btn.getAttribute("data-see-more"));
+    if (!grid) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(":scope > article"));
+    var showCount = parseInt(btn.getAttribute("data-show"), 10) || cards.length;
+    var expanded = false;
+    function render(){
+      cards.forEach(function(card, i){
+        card.hidden = !expanded && i >= showCount;
+        if (card.hidden) {
+          var v = card.querySelector("video");
+          if (v) v.pause();
+        }
+      });
+      btn.setAttribute("aria-expanded", String(expanded));
+      btn.innerHTML = seeMoreLabel(expanded, cards.length - showCount);
+    }
+    btn.addEventListener("click", function(){
+      expanded = !expanded;
+      render();
+    });
+    render();
+  });
+
   var mockupCards = Array.prototype.slice.call(document.querySelectorAll(".mockup-card"));
   var mockupMore = document.getElementById("mockup-more");
   var mockupFilter = "all";
   var mockupExpanded = false;
+  var MOCKUP_SHOW = 8;
   function renderMockups(){
     var visible = 0;
     mockupCards.forEach(function(card){
       var match = mockupFilter === "all" || card.getAttribute("data-book") === mockupFilter;
-      var show = match && (mockupFilter !== "all" || mockupExpanded || visible < 12);
+      var show = match && (mockupFilter !== "all" || mockupExpanded || visible < MOCKUP_SHOW);
       card.hidden = !show;
       if (show) visible++;
     });
-    var total = mockupFilter === "all" ? mockupCards.length :
-      mockupCards.filter(function(c){return c.getAttribute("data-book") === mockupFilter;}).length;
-    mockupMore.hidden = mockupFilter !== "all" || mockupExpanded;
-    mockupMore.textContent = "Show all " + total + " mockups";
+    mockupMore.hidden = mockupFilter !== "all";
+    mockupMore.setAttribute("aria-expanded", String(mockupExpanded));
+    mockupMore.innerHTML = seeMoreLabel(mockupExpanded, mockupCards.length - MOCKUP_SHOW);
     document.querySelectorAll("[data-mockup-filter]").forEach(function(b){
       b.setAttribute("aria-pressed", String(b.getAttribute("data-mockup-filter") === mockupFilter));
     });
@@ -2511,10 +2544,11 @@ body{top:0!important}
     var b = e.target.closest("[data-mockup-filter]");
     if (!b) return;
     mockupFilter = b.getAttribute("data-mockup-filter");
+    if (mockupFilter === "all") mockupExpanded = false;
     renderMockups();
   });
   mockupMore.addEventListener("click", function(){
-    mockupExpanded = true;
+    mockupExpanded = !mockupExpanded;
     renderMockups();
   });
   renderMockups();
@@ -2743,6 +2777,7 @@ var BN={
 "Books only, full focus":"শুধু বই, পুরো মনোযোগ","Your book is my book":"আপনার বই মানেই আমার বই",
 "Value first, pitch later":"আগে উপকার, পরে কথা","Organic first":"অর্গানিক আগে",
 "Current & upcoming work":"চলমান ও আসন্ন কাজ","Completed work":"শেষ হওয়া কাজ",
+"See more":"আরো দেখুন","Show less":"কম দেখুন",
 "Book Videos":"বইয়ের ভিডিও","Book Covers":"বইয়ের কভার","Book Illustrations":"বইয়ের চিত্র","Book Mockups":"বইয়ের মকআপ",
 "Sales Results":"বিক্রির ফলাফল","Ads Results":"বিজ্ঞাপনের ফলাফল",
 "Facebook Promotion":"Facebook প্রমোশন","Twitter Promotion":"Twitter প্রমোশন","LinkedIn Promotion":"LinkedIn প্রমোশন",
