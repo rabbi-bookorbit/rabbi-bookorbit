@@ -2391,7 +2391,7 @@ body{top:0!important}
           (r.service ? '<span class="svc">'+esc(r.service)+'</span>' : '')+'</div>'
         : '';
       var quote = r.body.split("\n\n").map(function(p){
-        return '“'+esc(p)+'”';
+        return esc(p);
       }).join("<br><br>");
       return '<article class="card review">'+top+
         '<blockquote>'+quote+'</blockquote>'+
