@@ -163,6 +163,12 @@ h1{font-family:Georgia,serif;font-size:2.5rem;line-height:1.15;margin:.75rem 0 0
   border:1px solid var(--border);border-radius:1rem;background:rgba(6,15,30,.7);
   padding:.85rem 1rem;font-size:.9rem;text-decoration:none}
 .nowbar .go{color:var(--accent-soft)}
+.newyear{display:block;margin-top:1rem;border:1px solid var(--accent);border-radius:1rem;
+  background:linear-gradient(135deg,rgba(201,162,75,.22),rgba(6,15,30,.85));padding:1rem;text-decoration:none}
+.newyear .ny-kicker{display:block;font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
+.newyear .ny-title{display:block;margin-top:.35rem;font-family:Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--text)}
+.newyear .ny-text{display:block;margin-top:.35rem;color:var(--dim);font-size:.95rem}
+.newyear .ny-go{display:inline-block;margin-top:.65rem;font-weight:700;color:var(--accent-soft)}
 .live-dot{width:.65rem;height:.65rem;border-radius:999px;background:#34d399;flex:none;
   box-shadow:0 0 0 0 rgba(52,211,153,.55);animation:pulse 2s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
@@ -561,6 +567,12 @@ body{top:0!important}
         <span class="live-dot" aria-hidden="true"></span>
         <span><strong>Now accepting new book projects</strong>
         <span class="go"> — see current work ↓</span></span>
+      </a>
+      <a class="newyear" href="#packages" aria-label="New Year 2027 offer: 20 percent off all book promotion packages until 10 January 2027">
+        <span class="ny-kicker">New Year 2027 Offer</span>
+        <span class="ny-title">20% off all book promotion packages</span>
+        <span class="ny-text">A New Year gift for authors starting 2027 with a clear plan for their book. Offer ends 10 January 2027.</span>
+        <span class="ny-go">See packages ↓</span>
       </a>
       <div class="ctas">
         <a class="btn btn-gold" href="#contact">Message me about your book</a>
@@ -1984,6 +1996,7 @@ body{top:0!important}
   <section id="packages" class="divider pad">
     <h2 class="gold-bar">Ways we can work together</h2>
     <p class="lead">Start where you are comfortable. Every quote is custom to your book — the prices below are from one real example package.</p>
+    <p class="lead"><strong>New Year 2027: 20% off all book promotion packages until 10 January 2027.</strong></p>
     <div class="pkg-grid">
       <div class="pkg-card reveal"><h3>Small start</h3><p>One focused task first — for example a cover, formatting, a book video or keyword research. Custom quote, no long commitment.</p></div>
       <div class="pkg-card featured reveal"><h3>Example package</h3><p class="price-amt">$300</p><p>Formatting &amp; Amazon KDP setup ($100) plus 1–2 months of launch campaign management ($200), from the example above.</p></div>
