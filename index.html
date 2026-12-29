@@ -270,6 +270,9 @@ figure.portrait .brand{font-size:.85rem;letter-spacing:.2em;color:var(--accent)}
 .proof-card h4{font-family:Georgia,serif;font-size:1rem;line-height:1.35;margin:0;color:var(--accent-soft)}
 @media(min-width:640px){.proof-card h4{font-size:1.0625rem}}
 .proof-card .psub{margin:.3rem 0 0;font-size:.875rem;color:var(--dim)}
+.proof-grid.ads-grid{grid-template-columns:1fr}
+@media(min-width:640px){.proof-grid.ads-grid{grid-template-columns:repeat(2,1fr)}}
+.ads-grid .proof-card img{aspect-ratio:8/3;object-fit:contain;background:#fff}
 .proof-grid.single{grid-template-columns:minmax(0,22rem)}
 @media(min-width:640px){.proof-grid.single{grid-template-columns:minmax(0,24rem)}}
 .lightbox{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;
@@ -1696,10 +1699,54 @@ body{top:0!important}
     </div>
 
     <div class="work-block" id="ads-results">
-      <div class="work-head"><h3>Ads Results</h3><span class="count">1 campaign</span></div>
-      <p class="work-sub">Paid promotion results — reach, impressions and reader conversations from ad
-        campaigns. Tap the screenshot to see it full size.</p>
-      <div class="proof-grid single">
+      <div class="work-head"><h3>Ads Results</h3><span class="count">7 screenshots</span></div>
+      <p class="work-sub">Facebook paid ads results, shown as separate campaign screenshots — website purchases,
+        cost per purchase and amount spent, exactly as Ads Manager reports them. Each card is one screenshot;
+        they are not added together into a single total. Tap any screenshot to see it full size.</p>
+      <div class="proof-grid ads-grid">
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="542 website purchases · $1.86 per purchase · $1,010.25 spent"
+            aria-label="View full size: Facebook ads result showing 542 website purchases, $1.86 per purchase and $1,010.25 spent">
+            <img src="assets/facebook-ads-542-purchases.jpg" loading="lazy" decoding="async" width="1200" height="436"
+              alt="Facebook Ads Manager result: 542 website purchases, $1.86 per purchase, $1,010.25 amount spent"></button>
+          <div class="pmeta"><h4>542 website purchases</h4><p class="psub">$1.86 per purchase · $1,010.25 spent</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="432 website purchases · $0.37 per purchase · $160.35 spent"
+            aria-label="View full size: Facebook ads result showing 432 website purchases, $0.37 per purchase and $160.35 spent">
+            <img src="assets/facebook-ads-432-purchases.jpg" loading="lazy" decoding="async" width="1013" height="422"
+              alt="Facebook Ads Manager result: 432 website purchases, $0.37 per purchase, $160.35 amount spent"></button>
+          <div class="pmeta"><h4>432 website purchases</h4><p class="psub">$0.37 per purchase · $160.35 spent</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="190 website purchases · $2.17 per purchase · $412.90 spent"
+            aria-label="View full size: Facebook ads result showing 190 website purchases, $2.17 per purchase and $412.90 spent">
+            <img src="assets/facebook-ads-190-purchases.jpg" loading="lazy" decoding="async" width="1057" height="422"
+              alt="Facebook Ads Manager result: 190 website purchases, $2.17 per purchase, $412.90 amount spent"></button>
+          <div class="pmeta"><h4>190 website purchases</h4><p class="psub">$2.17 per purchase · $412.90 spent</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="114 website purchases · $1.51 per purchase · $172.49 spent"
+            aria-label="View full size: Facebook ads result showing 114 website purchases, $1.51 per purchase and $172.49 spent">
+            <img src="assets/facebook-ads-114-purchases.jpg" loading="lazy" decoding="async" width="1124" height="385"
+              alt="Facebook Ads Manager result: 114 website purchases, $1.51 per purchase, $172.49 amount spent"></button>
+          <div class="pmeta"><h4>114 website purchases</h4><p class="psub">$1.51 per purchase · $172.49 spent</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="107 website purchases · $1.85 per purchase · $197.44 spent"
+            aria-label="View full size: Facebook ads result showing 107 website purchases, $1.85 per purchase and $197.44 spent">
+            <img src="assets/facebook-ads-107-purchases.jpg" loading="lazy" decoding="async" width="1046" height="439"
+              alt="Facebook Ads Manager result: 107 website purchases, $1.85 per purchase, $197.44 amount spent"></button>
+          <div class="pmeta"><h4>107 website purchases</h4><p class="psub">$1.85 per purchase · $197.44 spent</p></div>
+        </article>
+        <article class="proof-card">
+          <button type="button" class="proof-open" data-cap="87 website purchases · $1.70 per purchase · $147.85 spent"
+            aria-label="View full size: Facebook ads result showing 87 website purchases, $1.70 per purchase and $147.85 spent">
+            <img src="assets/facebook-ads-87-purchases.jpg" loading="lazy" decoding="async" width="1200" height="338"
+              alt="Facebook Ads Manager result: 87 website purchases, $1.70 per purchase, $147.85 amount spent"></button>
+          <div class="pmeta"><h4>87 website purchases</h4><p class="psub">$1.70 per purchase · $147.85 spent</p></div>
+        </article>
+
         <article class="proof-card">
           <button type="button" class="proof-open" data-cap="71,319 reach · 72,783 impressions · 44 messaging conversations"
             aria-label="View full size: ad results showing 71,319 reach, 72,783 impressions and 44 messaging conversations started">
